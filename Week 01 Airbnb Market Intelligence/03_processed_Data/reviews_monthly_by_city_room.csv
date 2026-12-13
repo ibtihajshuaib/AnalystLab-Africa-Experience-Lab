@@ -1,0 +1,4345 @@
+city,room_type,month,reviews
+Bangkok,Entire place,2010-09-01,1
+Bangkok,Entire place,2010-12-01,1
+Bangkok,Entire place,2011-02-01,1
+Bangkok,Entire place,2011-08-01,1
+Bangkok,Entire place,2011-10-01,2
+Bangkok,Entire place,2011-12-01,2
+Bangkok,Entire place,2012-01-01,7
+Bangkok,Entire place,2012-02-01,9
+Bangkok,Entire place,2012-03-01,11
+Bangkok,Entire place,2012-04-01,7
+Bangkok,Entire place,2012-05-01,15
+Bangkok,Entire place,2012-06-01,20
+Bangkok,Entire place,2012-07-01,22
+Bangkok,Entire place,2012-08-01,19
+Bangkok,Entire place,2012-09-01,24
+Bangkok,Entire place,2012-10-01,27
+Bangkok,Entire place,2012-11-01,42
+Bangkok,Entire place,2012-12-01,63
+Bangkok,Entire place,2013-01-01,66
+Bangkok,Entire place,2013-02-01,70
+Bangkok,Entire place,2013-03-01,65
+Bangkok,Entire place,2013-04-01,70
+Bangkok,Entire place,2013-05-01,51
+Bangkok,Entire place,2013-06-01,52
+Bangkok,Entire place,2013-07-01,65
+Bangkok,Entire place,2013-08-01,76
+Bangkok,Entire place,2013-09-01,70
+Bangkok,Entire place,2013-10-01,70
+Bangkok,Entire place,2013-11-01,143
+Bangkok,Entire place,2013-12-01,153
+Bangkok,Entire place,2014-01-01,195
+Bangkok,Entire place,2014-02-01,142
+Bangkok,Entire place,2014-03-01,157
+Bangkok,Entire place,2014-04-01,150
+Bangkok,Entire place,2014-05-01,136
+Bangkok,Entire place,2014-06-01,124
+Bangkok,Entire place,2014-07-01,187
+Bangkok,Entire place,2014-08-01,221
+Bangkok,Entire place,2014-09-01,232
+Bangkok,Entire place,2014-10-01,271
+Bangkok,Entire place,2014-11-01,369
+Bangkok,Entire place,2014-12-01,506
+Bangkok,Entire place,2015-01-01,589
+Bangkok,Entire place,2015-02-01,505
+Bangkok,Entire place,2015-03-01,525
+Bangkok,Entire place,2015-04-01,514
+Bangkok,Entire place,2015-05-01,538
+Bangkok,Entire place,2015-06-01,554
+Bangkok,Entire place,2015-07-01,632
+Bangkok,Entire place,2015-08-01,760
+Bangkok,Entire place,2015-09-01,612
+Bangkok,Entire place,2015-10-01,658
+Bangkok,Entire place,2015-11-01,843
+Bangkok,Entire place,2015-12-01,1146
+Bangkok,Entire place,2016-01-01,1345
+Bangkok,Entire place,2016-02-01,1447
+Bangkok,Entire place,2016-03-01,1223
+Bangkok,Entire place,2016-04-01,1181
+Bangkok,Entire place,2016-05-01,1204
+Bangkok,Entire place,2016-06-01,1230
+Bangkok,Entire place,2016-07-01,1487
+Bangkok,Entire place,2016-08-01,1584
+Bangkok,Entire place,2016-09-01,1394
+Bangkok,Entire place,2016-10-01,1375
+Bangkok,Entire place,2016-11-01,1661
+Bangkok,Entire place,2016-12-01,2020
+Bangkok,Entire place,2017-01-01,2564
+Bangkok,Entire place,2017-02-01,2245
+Bangkok,Entire place,2017-03-01,2075
+Bangkok,Entire place,2017-04-01,2152
+Bangkok,Entire place,2017-05-01,2009
+Bangkok,Entire place,2017-06-01,2172
+Bangkok,Entire place,2017-07-01,2679
+Bangkok,Entire place,2017-08-01,2752
+Bangkok,Entire place,2017-09-01,2285
+Bangkok,Entire place,2017-10-01,2312
+Bangkok,Entire place,2017-11-01,2589
+Bangkok,Entire place,2017-12-01,3176
+Bangkok,Entire place,2018-01-01,3756
+Bangkok,Entire place,2018-02-01,3726
+Bangkok,Entire place,2018-03-01,3378
+Bangkok,Entire place,2018-04-01,3317
+Bangkok,Entire place,2018-05-01,3183
+Bangkok,Entire place,2018-06-01,3404
+Bangkok,Entire place,2018-07-01,3981
+Bangkok,Entire place,2018-08-01,4130
+Bangkok,Entire place,2018-09-01,3707
+Bangkok,Entire place,2018-10-01,3670
+Bangkok,Entire place,2018-11-01,4561
+Bangkok,Entire place,2018-12-01,5306
+Bangkok,Entire place,2019-01-01,6107
+Bangkok,Entire place,2019-02-01,5761
+Bangkok,Entire place,2019-03-01,5458
+Bangkok,Entire place,2019-04-01,5358
+Bangkok,Entire place,2019-05-01,5121
+Bangkok,Entire place,2019-06-01,5541
+Bangkok,Entire place,2019-07-01,5969
+Bangkok,Entire place,2019-08-01,6580
+Bangkok,Entire place,2019-09-01,6174
+Bangkok,Entire place,2019-10-01,6255
+Bangkok,Entire place,2019-11-01,7301
+Bangkok,Entire place,2019-12-01,8324
+Bangkok,Entire place,2020-01-01,9613
+Bangkok,Entire place,2020-02-01,6789
+Bangkok,Entire place,2020-03-01,4291
+Bangkok,Entire place,2020-04-01,879
+Bangkok,Entire place,2020-05-01,550
+Bangkok,Entire place,2020-06-01,705
+Bangkok,Entire place,2020-07-01,788
+Bangkok,Entire place,2020-08-01,709
+Bangkok,Entire place,2020-09-01,681
+Bangkok,Entire place,2020-10-01,543
+Bangkok,Entire place,2020-11-01,545
+Bangkok,Entire place,2020-12-01,564
+Bangkok,Entire place,2021-01-01,524
+Bangkok,Entire place,2021-02-01,239
+Bangkok,Hotel room,2011-02-01,1
+Bangkok,Hotel room,2011-08-01,2
+Bangkok,Hotel room,2011-10-01,1
+Bangkok,Hotel room,2011-11-01,1
+Bangkok,Hotel room,2011-12-01,2
+Bangkok,Hotel room,2012-01-01,4
+Bangkok,Hotel room,2012-02-01,2
+Bangkok,Hotel room,2012-03-01,4
+Bangkok,Hotel room,2012-04-01,2
+Bangkok,Hotel room,2012-05-01,2
+Bangkok,Hotel room,2012-06-01,12
+Bangkok,Hotel room,2012-07-01,5
+Bangkok,Hotel room,2012-08-01,4
+Bangkok,Hotel room,2012-09-01,3
+Bangkok,Hotel room,2012-10-01,5
+Bangkok,Hotel room,2012-11-01,2
+Bangkok,Hotel room,2012-12-01,6
+Bangkok,Hotel room,2013-01-01,12
+Bangkok,Hotel room,2013-02-01,6
+Bangkok,Hotel room,2013-03-01,4
+Bangkok,Hotel room,2013-04-01,6
+Bangkok,Hotel room,2013-05-01,6
+Bangkok,Hotel room,2013-06-01,4
+Bangkok,Hotel room,2013-07-01,9
+Bangkok,Hotel room,2013-08-01,6
+Bangkok,Hotel room,2013-09-01,3
+Bangkok,Hotel room,2013-10-01,6
+Bangkok,Hotel room,2013-11-01,5
+Bangkok,Hotel room,2013-12-01,10
+Bangkok,Hotel room,2014-01-01,12
+Bangkok,Hotel room,2014-02-01,8
+Bangkok,Hotel room,2014-03-01,5
+Bangkok,Hotel room,2014-04-01,8
+Bangkok,Hotel room,2014-05-01,3
+Bangkok,Hotel room,2014-06-01,2
+Bangkok,Hotel room,2014-07-01,2
+Bangkok,Hotel room,2014-08-01,4
+Bangkok,Hotel room,2014-09-01,4
+Bangkok,Hotel room,2014-10-01,3
+Bangkok,Hotel room,2014-11-01,15
+Bangkok,Hotel room,2014-12-01,9
+Bangkok,Hotel room,2015-01-01,8
+Bangkok,Hotel room,2015-02-01,10
+Bangkok,Hotel room,2015-03-01,10
+Bangkok,Hotel room,2015-04-01,4
+Bangkok,Hotel room,2015-05-01,6
+Bangkok,Hotel room,2015-06-01,20
+Bangkok,Hotel room,2015-07-01,41
+Bangkok,Hotel room,2015-08-01,39
+Bangkok,Hotel room,2015-09-01,55
+Bangkok,Hotel room,2015-10-01,52
+Bangkok,Hotel room,2015-11-01,58
+Bangkok,Hotel room,2015-12-01,80
+Bangkok,Hotel room,2016-01-01,106
+Bangkok,Hotel room,2016-02-01,122
+Bangkok,Hotel room,2016-03-01,127
+Bangkok,Hotel room,2016-04-01,148
+Bangkok,Hotel room,2016-05-01,147
+Bangkok,Hotel room,2016-06-01,124
+Bangkok,Hotel room,2016-07-01,141
+Bangkok,Hotel room,2016-08-01,189
+Bangkok,Hotel room,2016-09-01,150
+Bangkok,Hotel room,2016-10-01,141
+Bangkok,Hotel room,2016-11-01,148
+Bangkok,Hotel room,2016-12-01,197
+Bangkok,Hotel room,2017-01-01,243
+Bangkok,Hotel room,2017-02-01,217
+Bangkok,Hotel room,2017-03-01,223
+Bangkok,Hotel room,2017-04-01,227
+Bangkok,Hotel room,2017-05-01,212
+Bangkok,Hotel room,2017-06-01,236
+Bangkok,Hotel room,2017-07-01,269
+Bangkok,Hotel room,2017-08-01,268
+Bangkok,Hotel room,2017-09-01,253
+Bangkok,Hotel room,2017-10-01,251
+Bangkok,Hotel room,2017-11-01,235
+Bangkok,Hotel room,2017-12-01,308
+Bangkok,Hotel room,2018-01-01,333
+Bangkok,Hotel room,2018-02-01,312
+Bangkok,Hotel room,2018-03-01,274
+Bangkok,Hotel room,2018-04-01,263
+Bangkok,Hotel room,2018-05-01,225
+Bangkok,Hotel room,2018-06-01,277
+Bangkok,Hotel room,2018-07-01,299
+Bangkok,Hotel room,2018-08-01,272
+Bangkok,Hotel room,2018-09-01,252
+Bangkok,Hotel room,2018-10-01,227
+Bangkok,Hotel room,2018-11-01,373
+Bangkok,Hotel room,2018-12-01,469
+Bangkok,Hotel room,2019-01-01,526
+Bangkok,Hotel room,2019-02-01,544
+Bangkok,Hotel room,2019-03-01,431
+Bangkok,Hotel room,2019-04-01,452
+Bangkok,Hotel room,2019-05-01,392
+Bangkok,Hotel room,2019-06-01,436
+Bangkok,Hotel room,2019-07-01,488
+Bangkok,Hotel room,2019-08-01,492
+Bangkok,Hotel room,2019-09-01,498
+Bangkok,Hotel room,2019-10-01,442
+Bangkok,Hotel room,2019-11-01,467
+Bangkok,Hotel room,2019-12-01,519
+Bangkok,Hotel room,2020-01-01,598
+Bangkok,Hotel room,2020-02-01,436
+Bangkok,Hotel room,2020-03-01,247
+Bangkok,Hotel room,2020-04-01,25
+Bangkok,Hotel room,2020-05-01,9
+Bangkok,Hotel room,2020-06-01,16
+Bangkok,Hotel room,2020-07-01,17
+Bangkok,Hotel room,2020-08-01,10
+Bangkok,Hotel room,2020-09-01,21
+Bangkok,Hotel room,2020-10-01,18
+Bangkok,Hotel room,2020-11-01,14
+Bangkok,Hotel room,2020-12-01,14
+Bangkok,Hotel room,2021-01-01,21
+Bangkok,Hotel room,2021-02-01,11
+Bangkok,Private room,2011-03-01,1
+Bangkok,Private room,2011-06-01,2
+Bangkok,Private room,2011-12-01,3
+Bangkok,Private room,2012-01-01,1
+Bangkok,Private room,2012-02-01,2
+Bangkok,Private room,2012-03-01,1
+Bangkok,Private room,2012-04-01,4
+Bangkok,Private room,2012-05-01,1
+Bangkok,Private room,2012-06-01,1
+Bangkok,Private room,2012-07-01,3
+Bangkok,Private room,2012-10-01,1
+Bangkok,Private room,2012-11-01,1
+Bangkok,Private room,2012-12-01,4
+Bangkok,Private room,2013-01-01,3
+Bangkok,Private room,2013-02-01,3
+Bangkok,Private room,2013-03-01,12
+Bangkok,Private room,2013-04-01,8
+Bangkok,Private room,2013-05-01,2
+Bangkok,Private room,2013-07-01,3
+Bangkok,Private room,2013-08-01,4
+Bangkok,Private room,2013-09-01,5
+Bangkok,Private room,2013-10-01,8
+Bangkok,Private room,2013-11-01,15
+Bangkok,Private room,2013-12-01,27
+Bangkok,Private room,2014-01-01,26
+Bangkok,Private room,2014-02-01,22
+Bangkok,Private room,2014-03-01,23
+Bangkok,Private room,2014-04-01,33
+Bangkok,Private room,2014-05-01,12
+Bangkok,Private room,2014-06-01,11
+Bangkok,Private room,2014-07-01,19
+Bangkok,Private room,2014-08-01,32
+Bangkok,Private room,2014-09-01,31
+Bangkok,Private room,2014-10-01,36
+Bangkok,Private room,2014-11-01,56
+Bangkok,Private room,2014-12-01,72
+Bangkok,Private room,2015-01-01,124
+Bangkok,Private room,2015-02-01,155
+Bangkok,Private room,2015-03-01,129
+Bangkok,Private room,2015-04-01,133
+Bangkok,Private room,2015-05-01,149
+Bangkok,Private room,2015-06-01,171
+Bangkok,Private room,2015-07-01,239
+Bangkok,Private room,2015-08-01,249
+Bangkok,Private room,2015-09-01,171
+Bangkok,Private room,2015-10-01,237
+Bangkok,Private room,2015-11-01,298
+Bangkok,Private room,2015-12-01,356
+Bangkok,Private room,2016-01-01,442
+Bangkok,Private room,2016-02-01,470
+Bangkok,Private room,2016-03-01,349
+Bangkok,Private room,2016-04-01,386
+Bangkok,Private room,2016-05-01,332
+Bangkok,Private room,2016-06-01,314
+Bangkok,Private room,2016-07-01,401
+Bangkok,Private room,2016-08-01,481
+Bangkok,Private room,2016-09-01,435
+Bangkok,Private room,2016-10-01,417
+Bangkok,Private room,2016-11-01,484
+Bangkok,Private room,2016-12-01,703
+Bangkok,Private room,2017-01-01,956
+Bangkok,Private room,2017-02-01,891
+Bangkok,Private room,2017-03-01,739
+Bangkok,Private room,2017-04-01,772
+Bangkok,Private room,2017-05-01,723
+Bangkok,Private room,2017-06-01,772
+Bangkok,Private room,2017-07-01,920
+Bangkok,Private room,2017-08-01,992
+Bangkok,Private room,2017-09-01,811
+Bangkok,Private room,2017-10-01,745
+Bangkok,Private room,2017-11-01,851
+Bangkok,Private room,2017-12-01,1030
+Bangkok,Private room,2018-01-01,1372
+Bangkok,Private room,2018-02-01,1231
+Bangkok,Private room,2018-03-01,1160
+Bangkok,Private room,2018-04-01,1019
+Bangkok,Private room,2018-05-01,977
+Bangkok,Private room,2018-06-01,1101
+Bangkok,Private room,2018-07-01,1203
+Bangkok,Private room,2018-08-01,1214
+Bangkok,Private room,2018-09-01,1010
+Bangkok,Private room,2018-10-01,986
+Bangkok,Private room,2018-11-01,1348
+Bangkok,Private room,2018-12-01,1578
+Bangkok,Private room,2019-01-01,2129
+Bangkok,Private room,2019-02-01,1920
+Bangkok,Private room,2019-03-01,1688
+Bangkok,Private room,2019-04-01,1569
+Bangkok,Private room,2019-05-01,1402
+Bangkok,Private room,2019-06-01,1517
+Bangkok,Private room,2019-07-01,1573
+Bangkok,Private room,2019-08-01,1632
+Bangkok,Private room,2019-09-01,1456
+Bangkok,Private room,2019-10-01,1355
+Bangkok,Private room,2019-11-01,1650
+Bangkok,Private room,2019-12-01,2171
+Bangkok,Private room,2020-01-01,2621
+Bangkok,Private room,2020-02-01,1617
+Bangkok,Private room,2020-03-01,914
+Bangkok,Private room,2020-04-01,102
+Bangkok,Private room,2020-05-01,49
+Bangkok,Private room,2020-06-01,60
+Bangkok,Private room,2020-07-01,80
+Bangkok,Private room,2020-08-01,81
+Bangkok,Private room,2020-09-01,94
+Bangkok,Private room,2020-10-01,56
+Bangkok,Private room,2020-11-01,59
+Bangkok,Private room,2020-12-01,63
+Bangkok,Private room,2021-01-01,52
+Bangkok,Private room,2021-02-01,26
+Bangkok,Shared room,2013-11-01,2
+Bangkok,Shared room,2013-12-01,1
+Bangkok,Shared room,2014-01-01,1
+Bangkok,Shared room,2014-02-01,2
+Bangkok,Shared room,2014-03-01,2
+Bangkok,Shared room,2014-04-01,1
+Bangkok,Shared room,2014-05-01,2
+Bangkok,Shared room,2014-06-01,1
+Bangkok,Shared room,2014-07-01,2
+Bangkok,Shared room,2014-08-01,6
+Bangkok,Shared room,2014-09-01,2
+Bangkok,Shared room,2014-10-01,3
+Bangkok,Shared room,2014-11-01,8
+Bangkok,Shared room,2014-12-01,12
+Bangkok,Shared room,2015-01-01,19
+Bangkok,Shared room,2015-02-01,6
+Bangkok,Shared room,2015-03-01,6
+Bangkok,Shared room,2015-04-01,13
+Bangkok,Shared room,2015-05-01,12
+Bangkok,Shared room,2015-06-01,17
+Bangkok,Shared room,2015-07-01,34
+Bangkok,Shared room,2015-08-01,45
+Bangkok,Shared room,2015-09-01,20
+Bangkok,Shared room,2015-10-01,29
+Bangkok,Shared room,2015-11-01,47
+Bangkok,Shared room,2015-12-01,46
+Bangkok,Shared room,2016-01-01,65
+Bangkok,Shared room,2016-02-01,44
+Bangkok,Shared room,2016-03-01,39
+Bangkok,Shared room,2016-04-01,50
+Bangkok,Shared room,2016-05-01,53
+Bangkok,Shared room,2016-06-01,56
+Bangkok,Shared room,2016-07-01,49
+Bangkok,Shared room,2016-08-01,77
+Bangkok,Shared room,2016-09-01,58
+Bangkok,Shared room,2016-10-01,43
+Bangkok,Shared room,2016-11-01,60
+Bangkok,Shared room,2016-12-01,63
+Bangkok,Shared room,2017-01-01,99
+Bangkok,Shared room,2017-02-01,89
+Bangkok,Shared room,2017-03-01,62
+Bangkok,Shared room,2017-04-01,75
+Bangkok,Shared room,2017-05-01,69
+Bangkok,Shared room,2017-06-01,87
+Bangkok,Shared room,2017-07-01,109
+Bangkok,Shared room,2017-08-01,147
+Bangkok,Shared room,2017-09-01,101
+Bangkok,Shared room,2017-10-01,80
+Bangkok,Shared room,2017-11-01,87
+Bangkok,Shared room,2017-12-01,105
+Bangkok,Shared room,2018-01-01,106
+Bangkok,Shared room,2018-02-01,119
+Bangkok,Shared room,2018-03-01,125
+Bangkok,Shared room,2018-04-01,99
+Bangkok,Shared room,2018-05-01,94
+Bangkok,Shared room,2018-06-01,75
+Bangkok,Shared room,2018-07-01,88
+Bangkok,Shared room,2018-08-01,98
+Bangkok,Shared room,2018-09-01,79
+Bangkok,Shared room,2018-10-01,66
+Bangkok,Shared room,2018-11-01,101
+Bangkok,Shared room,2018-12-01,111
+Bangkok,Shared room,2019-01-01,132
+Bangkok,Shared room,2019-02-01,118
+Bangkok,Shared room,2019-03-01,79
+Bangkok,Shared room,2019-04-01,114
+Bangkok,Shared room,2019-05-01,59
+Bangkok,Shared room,2019-06-01,65
+Bangkok,Shared room,2019-07-01,83
+Bangkok,Shared room,2019-08-01,78
+Bangkok,Shared room,2019-09-01,54
+Bangkok,Shared room,2019-10-01,54
+Bangkok,Shared room,2019-11-01,81
+Bangkok,Shared room,2019-12-01,76
+Bangkok,Shared room,2020-01-01,101
+Bangkok,Shared room,2020-02-01,61
+Bangkok,Shared room,2020-03-01,26
+Bangkok,Shared room,2020-04-01,1
+Bangkok,Shared room,2020-07-01,4
+Bangkok,Shared room,2020-10-01,1
+Bangkok,Shared room,2020-11-01,2
+Bangkok,Shared room,2020-12-01,1
+Cape Town,Entire place,2010-06-01,3
+Cape Town,Entire place,2010-07-01,2
+Cape Town,Entire place,2011-03-01,1
+Cape Town,Entire place,2011-06-01,1
+Cape Town,Entire place,2011-07-01,1
+Cape Town,Entire place,2011-08-01,1
+Cape Town,Entire place,2011-10-01,3
+Cape Town,Entire place,2011-11-01,2
+Cape Town,Entire place,2011-12-01,3
+Cape Town,Entire place,2012-01-01,9
+Cape Town,Entire place,2012-02-01,7
+Cape Town,Entire place,2012-03-01,11
+Cape Town,Entire place,2012-04-01,6
+Cape Town,Entire place,2012-05-01,3
+Cape Town,Entire place,2012-06-01,4
+Cape Town,Entire place,2012-07-01,7
+Cape Town,Entire place,2012-08-01,8
+Cape Town,Entire place,2012-09-01,6
+Cape Town,Entire place,2012-10-01,15
+Cape Town,Entire place,2012-11-01,19
+Cape Town,Entire place,2012-12-01,30
+Cape Town,Entire place,2013-01-01,36
+Cape Town,Entire place,2013-02-01,32
+Cape Town,Entire place,2013-03-01,40
+Cape Town,Entire place,2013-04-01,23
+Cape Town,Entire place,2013-05-01,26
+Cape Town,Entire place,2013-06-01,15
+Cape Town,Entire place,2013-07-01,18
+Cape Town,Entire place,2013-08-01,27
+Cape Town,Entire place,2013-09-01,34
+Cape Town,Entire place,2013-10-01,60
+Cape Town,Entire place,2013-11-01,99
+Cape Town,Entire place,2013-12-01,97
+Cape Town,Entire place,2014-01-01,176
+Cape Town,Entire place,2014-02-01,149
+Cape Town,Entire place,2014-03-01,169
+Cape Town,Entire place,2014-04-01,163
+Cape Town,Entire place,2014-05-01,94
+Cape Town,Entire place,2014-06-01,79
+Cape Town,Entire place,2014-07-01,101
+Cape Town,Entire place,2014-08-01,130
+Cape Town,Entire place,2014-09-01,152
+Cape Town,Entire place,2014-10-01,233
+Cape Town,Entire place,2014-11-01,353
+Cape Town,Entire place,2014-12-01,365
+Cape Town,Entire place,2015-01-01,553
+Cape Town,Entire place,2015-02-01,528
+Cape Town,Entire place,2015-03-01,615
+Cape Town,Entire place,2015-04-01,539
+Cape Town,Entire place,2015-05-01,355
+Cape Town,Entire place,2015-06-01,276
+Cape Town,Entire place,2015-07-01,341
+Cape Town,Entire place,2015-08-01,440
+Cape Town,Entire place,2015-09-01,475
+Cape Town,Entire place,2015-10-01,733
+Cape Town,Entire place,2015-11-01,973
+Cape Town,Entire place,2015-12-01,1159
+Cape Town,Entire place,2016-01-01,1671
+Cape Town,Entire place,2016-02-01,1638
+Cape Town,Entire place,2016-03-01,1879
+Cape Town,Entire place,2016-04-01,1485
+Cape Town,Entire place,2016-05-01,969
+Cape Town,Entire place,2016-06-01,688
+Cape Town,Entire place,2016-07-01,913
+Cape Town,Entire place,2016-08-01,1188
+Cape Town,Entire place,2016-09-01,1341
+Cape Town,Entire place,2016-10-01,2038
+Cape Town,Entire place,2016-11-01,2564
+Cape Town,Entire place,2016-12-01,2716
+Cape Town,Entire place,2017-01-01,3804
+Cape Town,Entire place,2017-02-01,3467
+Cape Town,Entire place,2017-03-01,3978
+Cape Town,Entire place,2017-04-01,3546
+Cape Town,Entire place,2017-05-01,2145
+Cape Town,Entire place,2017-06-01,1487
+Cape Town,Entire place,2017-07-01,1911
+Cape Town,Entire place,2017-08-01,2231
+Cape Town,Entire place,2017-09-01,2634
+Cape Town,Entire place,2017-10-01,3452
+Cape Town,Entire place,2017-11-01,4061
+Cape Town,Entire place,2017-12-01,4571
+Cape Town,Entire place,2018-01-01,5565
+Cape Town,Entire place,2018-02-01,5179
+Cape Town,Entire place,2018-03-01,5474
+Cape Town,Entire place,2018-04-01,4302
+Cape Town,Entire place,2018-05-01,2713
+Cape Town,Entire place,2018-06-01,2174
+Cape Town,Entire place,2018-07-01,2705
+Cape Town,Entire place,2018-08-01,3503
+Cape Town,Entire place,2018-09-01,3823
+Cape Town,Entire place,2018-10-01,5078
+Cape Town,Entire place,2018-11-01,6195
+Cape Town,Entire place,2018-12-01,6719
+Cape Town,Entire place,2019-01-01,7687
+Cape Town,Entire place,2019-02-01,7651
+Cape Town,Entire place,2019-03-01,8822
+Cape Town,Entire place,2019-04-01,7418
+Cape Town,Entire place,2019-05-01,4464
+Cape Town,Entire place,2019-06-01,3925
+Cape Town,Entire place,2019-07-01,4267
+Cape Town,Entire place,2019-08-01,5400
+Cape Town,Entire place,2019-09-01,6531
+Cape Town,Entire place,2019-10-01,7224
+Cape Town,Entire place,2019-11-01,8520
+Cape Town,Entire place,2019-12-01,9872
+Cape Town,Entire place,2020-01-01,11252
+Cape Town,Entire place,2020-02-01,11314
+Cape Town,Entire place,2020-03-01,8312
+Cape Town,Entire place,2020-04-01,477
+Cape Town,Entire place,2020-05-01,381
+Cape Town,Entire place,2020-06-01,749
+Cape Town,Entire place,2020-07-01,1115
+Cape Town,Entire place,2020-08-01,2052
+Cape Town,Entire place,2020-09-01,3022
+Cape Town,Entire place,2020-10-01,3730
+Cape Town,Entire place,2020-11-01,4289
+Cape Town,Entire place,2020-12-01,6693
+Cape Town,Entire place,2021-01-01,6408
+Cape Town,Entire place,2021-02-01,2475
+Cape Town,Hotel room,2013-05-01,1
+Cape Town,Hotel room,2013-08-01,1
+Cape Town,Hotel room,2013-11-01,2
+Cape Town,Hotel room,2014-01-01,1
+Cape Town,Hotel room,2014-03-01,1
+Cape Town,Hotel room,2014-04-01,1
+Cape Town,Hotel room,2014-11-01,4
+Cape Town,Hotel room,2014-12-01,1
+Cape Town,Hotel room,2015-01-01,5
+Cape Town,Hotel room,2015-02-01,3
+Cape Town,Hotel room,2015-03-01,1
+Cape Town,Hotel room,2015-04-01,1
+Cape Town,Hotel room,2015-06-01,1
+Cape Town,Hotel room,2015-08-01,2
+Cape Town,Hotel room,2015-09-01,1
+Cape Town,Hotel room,2015-10-01,3
+Cape Town,Hotel room,2015-11-01,2
+Cape Town,Hotel room,2015-12-01,2
+Cape Town,Hotel room,2016-01-01,5
+Cape Town,Hotel room,2016-02-01,8
+Cape Town,Hotel room,2016-03-01,7
+Cape Town,Hotel room,2016-04-01,2
+Cape Town,Hotel room,2016-05-01,2
+Cape Town,Hotel room,2016-06-01,1
+Cape Town,Hotel room,2016-07-01,4
+Cape Town,Hotel room,2016-09-01,1
+Cape Town,Hotel room,2016-10-01,3
+Cape Town,Hotel room,2016-11-01,4
+Cape Town,Hotel room,2016-12-01,4
+Cape Town,Hotel room,2017-01-01,14
+Cape Town,Hotel room,2017-02-01,15
+Cape Town,Hotel room,2017-03-01,14
+Cape Town,Hotel room,2017-04-01,11
+Cape Town,Hotel room,2017-05-01,4
+Cape Town,Hotel room,2017-06-01,7
+Cape Town,Hotel room,2017-07-01,3
+Cape Town,Hotel room,2017-08-01,5
+Cape Town,Hotel room,2017-09-01,7
+Cape Town,Hotel room,2017-10-01,11
+Cape Town,Hotel room,2017-11-01,4
+Cape Town,Hotel room,2017-12-01,18
+Cape Town,Hotel room,2018-01-01,23
+Cape Town,Hotel room,2018-02-01,17
+Cape Town,Hotel room,2018-03-01,18
+Cape Town,Hotel room,2018-04-01,11
+Cape Town,Hotel room,2018-05-01,10
+Cape Town,Hotel room,2018-06-01,12
+Cape Town,Hotel room,2018-07-01,14
+Cape Town,Hotel room,2018-08-01,5
+Cape Town,Hotel room,2018-09-01,21
+Cape Town,Hotel room,2018-10-01,20
+Cape Town,Hotel room,2018-11-01,38
+Cape Town,Hotel room,2018-12-01,42
+Cape Town,Hotel room,2019-01-01,54
+Cape Town,Hotel room,2019-02-01,39
+Cape Town,Hotel room,2019-03-01,50
+Cape Town,Hotel room,2019-04-01,30
+Cape Town,Hotel room,2019-05-01,31
+Cape Town,Hotel room,2019-06-01,27
+Cape Town,Hotel room,2019-07-01,24
+Cape Town,Hotel room,2019-08-01,38
+Cape Town,Hotel room,2019-09-01,36
+Cape Town,Hotel room,2019-10-01,22
+Cape Town,Hotel room,2019-11-01,39
+Cape Town,Hotel room,2019-12-01,61
+Cape Town,Hotel room,2020-01-01,49
+Cape Town,Hotel room,2020-02-01,43
+Cape Town,Hotel room,2020-03-01,35
+Cape Town,Hotel room,2020-04-01,10
+Cape Town,Hotel room,2020-05-01,2
+Cape Town,Hotel room,2020-06-01,7
+Cape Town,Hotel room,2020-07-01,22
+Cape Town,Hotel room,2020-08-01,14
+Cape Town,Hotel room,2020-09-01,27
+Cape Town,Hotel room,2020-10-01,26
+Cape Town,Hotel room,2020-11-01,29
+Cape Town,Hotel room,2020-12-01,39
+Cape Town,Hotel room,2021-01-01,17
+Cape Town,Hotel room,2021-02-01,7
+Cape Town,Private room,2010-12-01,1
+Cape Town,Private room,2011-07-01,1
+Cape Town,Private room,2011-08-01,1
+Cape Town,Private room,2011-10-01,1
+Cape Town,Private room,2011-11-01,6
+Cape Town,Private room,2011-12-01,5
+Cape Town,Private room,2012-01-01,3
+Cape Town,Private room,2012-02-01,4
+Cape Town,Private room,2012-03-01,9
+Cape Town,Private room,2012-04-01,3
+Cape Town,Private room,2012-05-01,1
+Cape Town,Private room,2012-06-01,2
+Cape Town,Private room,2012-07-01,3
+Cape Town,Private room,2012-08-01,3
+Cape Town,Private room,2012-09-01,1
+Cape Town,Private room,2012-10-01,5
+Cape Town,Private room,2012-11-01,8
+Cape Town,Private room,2012-12-01,7
+Cape Town,Private room,2013-01-01,11
+Cape Town,Private room,2013-02-01,13
+Cape Town,Private room,2013-03-01,7
+Cape Town,Private room,2013-04-01,4
+Cape Town,Private room,2013-05-01,4
+Cape Town,Private room,2013-06-01,4
+Cape Town,Private room,2013-07-01,7
+Cape Town,Private room,2013-08-01,5
+Cape Town,Private room,2013-09-01,7
+Cape Town,Private room,2013-10-01,9
+Cape Town,Private room,2013-11-01,18
+Cape Town,Private room,2013-12-01,20
+Cape Town,Private room,2014-01-01,42
+Cape Town,Private room,2014-02-01,40
+Cape Town,Private room,2014-03-01,38
+Cape Town,Private room,2014-04-01,27
+Cape Town,Private room,2014-05-01,9
+Cape Town,Private room,2014-06-01,11
+Cape Town,Private room,2014-07-01,16
+Cape Town,Private room,2014-08-01,16
+Cape Town,Private room,2014-09-01,24
+Cape Town,Private room,2014-10-01,49
+Cape Town,Private room,2014-11-01,88
+Cape Town,Private room,2014-12-01,82
+Cape Town,Private room,2015-01-01,135
+Cape Town,Private room,2015-02-01,135
+Cape Town,Private room,2015-03-01,156
+Cape Town,Private room,2015-04-01,108
+Cape Town,Private room,2015-05-01,47
+Cape Town,Private room,2015-06-01,51
+Cape Town,Private room,2015-07-01,46
+Cape Town,Private room,2015-08-01,63
+Cape Town,Private room,2015-09-01,85
+Cape Town,Private room,2015-10-01,140
+Cape Town,Private room,2015-11-01,211
+Cape Town,Private room,2015-12-01,252
+Cape Town,Private room,2016-01-01,297
+Cape Town,Private room,2016-02-01,360
+Cape Town,Private room,2016-03-01,334
+Cape Town,Private room,2016-04-01,234
+Cape Town,Private room,2016-05-01,145
+Cape Town,Private room,2016-06-01,104
+Cape Town,Private room,2016-07-01,116
+Cape Town,Private room,2016-08-01,167
+Cape Town,Private room,2016-09-01,212
+Cape Town,Private room,2016-10-01,342
+Cape Town,Private room,2016-11-01,485
+Cape Town,Private room,2016-12-01,565
+Cape Town,Private room,2017-01-01,769
+Cape Town,Private room,2017-02-01,811
+Cape Town,Private room,2017-03-01,817
+Cape Town,Private room,2017-04-01,641
+Cape Town,Private room,2017-05-01,359
+Cape Town,Private room,2017-06-01,239
+Cape Town,Private room,2017-07-01,280
+Cape Town,Private room,2017-08-01,337
+Cape Town,Private room,2017-09-01,397
+Cape Town,Private room,2017-10-01,519
+Cape Town,Private room,2017-11-01,712
+Cape Town,Private room,2017-12-01,778
+Cape Town,Private room,2018-01-01,871
+Cape Town,Private room,2018-02-01,1041
+Cape Town,Private room,2018-03-01,850
+Cape Town,Private room,2018-04-01,584
+Cape Town,Private room,2018-05-01,350
+Cape Town,Private room,2018-06-01,298
+Cape Town,Private room,2018-07-01,336
+Cape Town,Private room,2018-08-01,424
+Cape Town,Private room,2018-09-01,496
+Cape Town,Private room,2018-10-01,650
+Cape Town,Private room,2018-11-01,903
+Cape Town,Private room,2018-12-01,1038
+Cape Town,Private room,2019-01-01,1120
+Cape Town,Private room,2019-02-01,1323
+Cape Town,Private room,2019-03-01,1298
+Cape Town,Private room,2019-04-01,950
+Cape Town,Private room,2019-05-01,537
+Cape Town,Private room,2019-06-01,425
+Cape Town,Private room,2019-07-01,419
+Cape Town,Private room,2019-08-01,562
+Cape Town,Private room,2019-09-01,693
+Cape Town,Private room,2019-10-01,748
+Cape Town,Private room,2019-11-01,1076
+Cape Town,Private room,2019-12-01,1211
+Cape Town,Private room,2020-01-01,1424
+Cape Town,Private room,2020-02-01,1649
+Cape Town,Private room,2020-03-01,1087
+Cape Town,Private room,2020-04-01,47
+Cape Town,Private room,2020-05-01,32
+Cape Town,Private room,2020-06-01,47
+Cape Town,Private room,2020-07-01,87
+Cape Town,Private room,2020-08-01,139
+Cape Town,Private room,2020-09-01,230
+Cape Town,Private room,2020-10-01,293
+Cape Town,Private room,2020-11-01,391
+Cape Town,Private room,2020-12-01,671
+Cape Town,Private room,2021-01-01,558
+Cape Town,Private room,2021-02-01,256
+Cape Town,Shared room,2015-05-01,1
+Cape Town,Shared room,2015-08-01,2
+Cape Town,Shared room,2015-09-01,2
+Cape Town,Shared room,2015-10-01,2
+Cape Town,Shared room,2015-11-01,2
+Cape Town,Shared room,2015-12-01,5
+Cape Town,Shared room,2016-01-01,2
+Cape Town,Shared room,2016-02-01,3
+Cape Town,Shared room,2016-03-01,1
+Cape Town,Shared room,2016-04-01,1
+Cape Town,Shared room,2016-06-01,1
+Cape Town,Shared room,2016-09-01,1
+Cape Town,Shared room,2016-10-01,1
+Cape Town,Shared room,2016-11-01,2
+Cape Town,Shared room,2016-12-01,6
+Cape Town,Shared room,2017-01-01,6
+Cape Town,Shared room,2017-02-01,5
+Cape Town,Shared room,2017-03-01,5
+Cape Town,Shared room,2017-04-01,4
+Cape Town,Shared room,2017-05-01,3
+Cape Town,Shared room,2017-08-01,3
+Cape Town,Shared room,2017-09-01,1
+Cape Town,Shared room,2017-11-01,1
+Cape Town,Shared room,2017-12-01,8
+Cape Town,Shared room,2018-01-01,12
+Cape Town,Shared room,2018-02-01,7
+Cape Town,Shared room,2018-03-01,10
+Cape Town,Shared room,2018-04-01,6
+Cape Town,Shared room,2018-05-01,5
+Cape Town,Shared room,2018-06-01,1
+Cape Town,Shared room,2018-07-01,3
+Cape Town,Shared room,2018-08-01,2
+Cape Town,Shared room,2018-09-01,3
+Cape Town,Shared room,2018-10-01,3
+Cape Town,Shared room,2018-11-01,6
+Cape Town,Shared room,2018-12-01,13
+Cape Town,Shared room,2019-01-01,13
+Cape Town,Shared room,2019-02-01,12
+Cape Town,Shared room,2019-03-01,11
+Cape Town,Shared room,2019-04-01,7
+Cape Town,Shared room,2019-05-01,4
+Cape Town,Shared room,2019-06-01,2
+Cape Town,Shared room,2019-07-01,5
+Cape Town,Shared room,2019-08-01,5
+Cape Town,Shared room,2019-09-01,4
+Cape Town,Shared room,2019-10-01,1
+Cape Town,Shared room,2019-11-01,7
+Cape Town,Shared room,2019-12-01,13
+Cape Town,Shared room,2020-01-01,16
+Cape Town,Shared room,2020-02-01,18
+Cape Town,Shared room,2020-03-01,20
+Cape Town,Shared room,2020-04-01,1
+Cape Town,Shared room,2020-07-01,1
+Cape Town,Shared room,2020-08-01,2
+Cape Town,Shared room,2020-10-01,2
+Cape Town,Shared room,2020-11-01,3
+Cape Town,Shared room,2020-12-01,7
+Cape Town,Shared room,2021-01-01,8
+Cape Town,Shared room,2021-02-01,4
+Hong Kong,Entire place,2011-02-01,1
+Hong Kong,Entire place,2011-03-01,3
+Hong Kong,Entire place,2011-04-01,4
+Hong Kong,Entire place,2011-05-01,4
+Hong Kong,Entire place,2011-06-01,2
+Hong Kong,Entire place,2011-07-01,12
+Hong Kong,Entire place,2011-08-01,15
+Hong Kong,Entire place,2011-09-01,18
+Hong Kong,Entire place,2011-10-01,15
+Hong Kong,Entire place,2011-11-01,19
+Hong Kong,Entire place,2011-12-01,15
+Hong Kong,Entire place,2012-01-01,16
+Hong Kong,Entire place,2012-02-01,11
+Hong Kong,Entire place,2012-03-01,13
+Hong Kong,Entire place,2012-04-01,22
+Hong Kong,Entire place,2012-05-01,12
+Hong Kong,Entire place,2012-06-01,21
+Hong Kong,Entire place,2012-07-01,15
+Hong Kong,Entire place,2012-08-01,39
+Hong Kong,Entire place,2012-09-01,26
+Hong Kong,Entire place,2012-10-01,41
+Hong Kong,Entire place,2012-11-01,39
+Hong Kong,Entire place,2012-12-01,39
+Hong Kong,Entire place,2013-01-01,44
+Hong Kong,Entire place,2013-02-01,36
+Hong Kong,Entire place,2013-03-01,40
+Hong Kong,Entire place,2013-04-01,55
+Hong Kong,Entire place,2013-05-01,61
+Hong Kong,Entire place,2013-06-01,48
+Hong Kong,Entire place,2013-07-01,66
+Hong Kong,Entire place,2013-08-01,74
+Hong Kong,Entire place,2013-09-01,66
+Hong Kong,Entire place,2013-10-01,90
+Hong Kong,Entire place,2013-11-01,100
+Hong Kong,Entire place,2013-12-01,97
+Hong Kong,Entire place,2014-01-01,94
+Hong Kong,Entire place,2014-02-01,64
+Hong Kong,Entire place,2014-03-01,102
+Hong Kong,Entire place,2014-04-01,117
+Hong Kong,Entire place,2014-05-01,85
+Hong Kong,Entire place,2014-06-01,111
+Hong Kong,Entire place,2014-07-01,127
+Hong Kong,Entire place,2014-08-01,151
+Hong Kong,Entire place,2014-09-01,145
+Hong Kong,Entire place,2014-10-01,192
+Hong Kong,Entire place,2014-11-01,184
+Hong Kong,Entire place,2014-12-01,183
+Hong Kong,Entire place,2015-01-01,170
+Hong Kong,Entire place,2015-02-01,183
+Hong Kong,Entire place,2015-03-01,181
+Hong Kong,Entire place,2015-04-01,191
+Hong Kong,Entire place,2015-05-01,183
+Hong Kong,Entire place,2015-06-01,192
+Hong Kong,Entire place,2015-07-01,206
+Hong Kong,Entire place,2015-08-01,216
+Hong Kong,Entire place,2015-09-01,220
+Hong Kong,Entire place,2015-10-01,290
+Hong Kong,Entire place,2015-11-01,279
+Hong Kong,Entire place,2015-12-01,317
+Hong Kong,Entire place,2016-01-01,360
+Hong Kong,Entire place,2016-02-01,354
+Hong Kong,Entire place,2016-03-01,346
+Hong Kong,Entire place,2016-04-01,390
+Hong Kong,Entire place,2016-05-01,356
+Hong Kong,Entire place,2016-06-01,348
+Hong Kong,Entire place,2016-07-01,354
+Hong Kong,Entire place,2016-08-01,452
+Hong Kong,Entire place,2016-09-01,465
+Hong Kong,Entire place,2016-10-01,624
+Hong Kong,Entire place,2016-11-01,574
+Hong Kong,Entire place,2016-12-01,687
+Hong Kong,Entire place,2017-01-01,771
+Hong Kong,Entire place,2017-02-01,639
+Hong Kong,Entire place,2017-03-01,707
+Hong Kong,Entire place,2017-04-01,825
+Hong Kong,Entire place,2017-05-01,752
+Hong Kong,Entire place,2017-06-01,590
+Hong Kong,Entire place,2017-07-01,776
+Hong Kong,Entire place,2017-08-01,930
+Hong Kong,Entire place,2017-09-01,664
+Hong Kong,Entire place,2017-10-01,982
+Hong Kong,Entire place,2017-11-01,821
+Hong Kong,Entire place,2017-12-01,948
+Hong Kong,Entire place,2018-01-01,1019
+Hong Kong,Entire place,2018-02-01,764
+Hong Kong,Entire place,2018-03-01,940
+Hong Kong,Entire place,2018-04-01,1181
+Hong Kong,Entire place,2018-05-01,986
+Hong Kong,Entire place,2018-06-01,999
+Hong Kong,Entire place,2018-07-01,1242
+Hong Kong,Entire place,2018-08-01,1397
+Hong Kong,Entire place,2018-09-01,1138
+Hong Kong,Entire place,2018-10-01,1514
+Hong Kong,Entire place,2018-11-01,1500
+Hong Kong,Entire place,2018-12-01,1633
+Hong Kong,Entire place,2019-01-01,1728
+Hong Kong,Entire place,2019-02-01,1643
+Hong Kong,Entire place,2019-03-01,1827
+Hong Kong,Entire place,2019-04-01,1838
+Hong Kong,Entire place,2019-05-01,1801
+Hong Kong,Entire place,2019-06-01,1593
+Hong Kong,Entire place,2019-07-01,1783
+Hong Kong,Entire place,2019-08-01,1329
+Hong Kong,Entire place,2019-09-01,1013
+Hong Kong,Entire place,2019-10-01,1325
+Hong Kong,Entire place,2019-11-01,1181
+Hong Kong,Entire place,2019-12-01,1169
+Hong Kong,Entire place,2020-01-01,1134
+Hong Kong,Entire place,2020-02-01,544
+Hong Kong,Entire place,2020-03-01,455
+Hong Kong,Entire place,2020-04-01,502
+Hong Kong,Entire place,2020-05-01,518
+Hong Kong,Entire place,2020-06-01,574
+Hong Kong,Entire place,2020-07-01,693
+Hong Kong,Entire place,2020-08-01,686
+Hong Kong,Entire place,2020-09-01,623
+Hong Kong,Entire place,2020-10-01,767
+Hong Kong,Entire place,2020-11-01,628
+Hong Kong,Entire place,2020-12-01,1005
+Hong Kong,Entire place,2021-01-01,764
+Hong Kong,Entire place,2021-02-01,376
+Hong Kong,Hotel room,2012-09-01,2
+Hong Kong,Hotel room,2012-10-01,1
+Hong Kong,Hotel room,2012-11-01,3
+Hong Kong,Hotel room,2012-12-01,3
+Hong Kong,Hotel room,2013-03-01,1
+Hong Kong,Hotel room,2013-05-01,2
+Hong Kong,Hotel room,2013-07-01,1
+Hong Kong,Hotel room,2013-08-01,1
+Hong Kong,Hotel room,2013-09-01,1
+Hong Kong,Hotel room,2013-10-01,2
+Hong Kong,Hotel room,2013-12-01,2
+Hong Kong,Hotel room,2014-01-01,2
+Hong Kong,Hotel room,2014-03-01,2
+Hong Kong,Hotel room,2014-04-01,2
+Hong Kong,Hotel room,2014-05-01,2
+Hong Kong,Hotel room,2014-07-01,2
+Hong Kong,Hotel room,2014-08-01,4
+Hong Kong,Hotel room,2014-09-01,1
+Hong Kong,Hotel room,2014-10-01,5
+Hong Kong,Hotel room,2014-12-01,4
+Hong Kong,Hotel room,2015-01-01,7
+Hong Kong,Hotel room,2015-03-01,3
+Hong Kong,Hotel room,2015-04-01,3
+Hong Kong,Hotel room,2015-05-01,2
+Hong Kong,Hotel room,2015-06-01,7
+Hong Kong,Hotel room,2015-07-01,5
+Hong Kong,Hotel room,2015-08-01,8
+Hong Kong,Hotel room,2015-09-01,10
+Hong Kong,Hotel room,2015-10-01,12
+Hong Kong,Hotel room,2015-11-01,10
+Hong Kong,Hotel room,2015-12-01,32
+Hong Kong,Hotel room,2016-01-01,55
+Hong Kong,Hotel room,2016-02-01,60
+Hong Kong,Hotel room,2016-03-01,64
+Hong Kong,Hotel room,2016-04-01,74
+Hong Kong,Hotel room,2016-05-01,63
+Hong Kong,Hotel room,2016-06-01,29
+Hong Kong,Hotel room,2016-07-01,41
+Hong Kong,Hotel room,2016-08-01,40
+Hong Kong,Hotel room,2016-09-01,56
+Hong Kong,Hotel room,2016-10-01,66
+Hong Kong,Hotel room,2016-11-01,48
+Hong Kong,Hotel room,2016-12-01,75
+Hong Kong,Hotel room,2017-01-01,96
+Hong Kong,Hotel room,2017-02-01,91
+Hong Kong,Hotel room,2017-03-01,103
+Hong Kong,Hotel room,2017-04-01,117
+Hong Kong,Hotel room,2017-05-01,121
+Hong Kong,Hotel room,2017-06-01,103
+Hong Kong,Hotel room,2017-07-01,121
+Hong Kong,Hotel room,2017-08-01,175
+Hong Kong,Hotel room,2017-09-01,131
+Hong Kong,Hotel room,2017-10-01,141
+Hong Kong,Hotel room,2017-11-01,103
+Hong Kong,Hotel room,2017-12-01,116
+Hong Kong,Hotel room,2018-01-01,145
+Hong Kong,Hotel room,2018-02-01,138
+Hong Kong,Hotel room,2018-03-01,122
+Hong Kong,Hotel room,2018-04-01,137
+Hong Kong,Hotel room,2018-05-01,136
+Hong Kong,Hotel room,2018-06-01,142
+Hong Kong,Hotel room,2018-07-01,200
+Hong Kong,Hotel room,2018-08-01,172
+Hong Kong,Hotel room,2018-09-01,107
+Hong Kong,Hotel room,2018-10-01,122
+Hong Kong,Hotel room,2018-11-01,141
+Hong Kong,Hotel room,2018-12-01,116
+Hong Kong,Hotel room,2019-01-01,179
+Hong Kong,Hotel room,2019-02-01,206
+Hong Kong,Hotel room,2019-03-01,217
+Hong Kong,Hotel room,2019-04-01,222
+Hong Kong,Hotel room,2019-05-01,195
+Hong Kong,Hotel room,2019-06-01,160
+Hong Kong,Hotel room,2019-07-01,149
+Hong Kong,Hotel room,2019-08-01,88
+Hong Kong,Hotel room,2019-09-01,66
+Hong Kong,Hotel room,2019-10-01,129
+Hong Kong,Hotel room,2019-11-01,86
+Hong Kong,Hotel room,2019-12-01,69
+Hong Kong,Hotel room,2020-01-01,74
+Hong Kong,Hotel room,2020-02-01,20
+Hong Kong,Hotel room,2020-03-01,18
+Hong Kong,Hotel room,2020-04-01,18
+Hong Kong,Hotel room,2020-05-01,14
+Hong Kong,Hotel room,2020-06-01,11
+Hong Kong,Hotel room,2020-07-01,8
+Hong Kong,Hotel room,2020-08-01,11
+Hong Kong,Hotel room,2020-09-01,12
+Hong Kong,Hotel room,2020-10-01,2
+Hong Kong,Hotel room,2020-11-01,14
+Hong Kong,Hotel room,2020-12-01,10
+Hong Kong,Hotel room,2021-01-01,5
+Hong Kong,Hotel room,2021-02-01,1
+Hong Kong,Private room,2011-10-01,2
+Hong Kong,Private room,2012-01-01,1
+Hong Kong,Private room,2012-03-01,1
+Hong Kong,Private room,2012-07-01,2
+Hong Kong,Private room,2012-08-01,4
+Hong Kong,Private room,2012-09-01,3
+Hong Kong,Private room,2012-10-01,3
+Hong Kong,Private room,2012-11-01,7
+Hong Kong,Private room,2012-12-01,8
+Hong Kong,Private room,2013-01-01,13
+Hong Kong,Private room,2013-02-01,9
+Hong Kong,Private room,2013-03-01,13
+Hong Kong,Private room,2013-04-01,15
+Hong Kong,Private room,2013-05-01,9
+Hong Kong,Private room,2013-06-01,7
+Hong Kong,Private room,2013-07-01,10
+Hong Kong,Private room,2013-08-01,12
+Hong Kong,Private room,2013-09-01,17
+Hong Kong,Private room,2013-10-01,19
+Hong Kong,Private room,2013-11-01,22
+Hong Kong,Private room,2013-12-01,20
+Hong Kong,Private room,2014-01-01,26
+Hong Kong,Private room,2014-02-01,33
+Hong Kong,Private room,2014-03-01,43
+Hong Kong,Private room,2014-04-01,33
+Hong Kong,Private room,2014-05-01,35
+Hong Kong,Private room,2014-06-01,31
+Hong Kong,Private room,2014-07-01,37
+Hong Kong,Private room,2014-08-01,59
+Hong Kong,Private room,2014-09-01,52
+Hong Kong,Private room,2014-10-01,68
+Hong Kong,Private room,2014-11-01,72
+Hong Kong,Private room,2014-12-01,95
+Hong Kong,Private room,2015-01-01,129
+Hong Kong,Private room,2015-02-01,165
+Hong Kong,Private room,2015-03-01,159
+Hong Kong,Private room,2015-04-01,159
+Hong Kong,Private room,2015-05-01,196
+Hong Kong,Private room,2015-06-01,197
+Hong Kong,Private room,2015-07-01,203
+Hong Kong,Private room,2015-08-01,280
+Hong Kong,Private room,2015-09-01,275
+Hong Kong,Private room,2015-10-01,407
+Hong Kong,Private room,2015-11-01,372
+Hong Kong,Private room,2015-12-01,398
+Hong Kong,Private room,2016-01-01,521
+Hong Kong,Private room,2016-02-01,370
+Hong Kong,Private room,2016-03-01,321
+Hong Kong,Private room,2016-04-01,408
+Hong Kong,Private room,2016-05-01,429
+Hong Kong,Private room,2016-06-01,366
+Hong Kong,Private room,2016-07-01,466
+Hong Kong,Private room,2016-08-01,548
+Hong Kong,Private room,2016-09-01,535
+Hong Kong,Private room,2016-10-01,794
+Hong Kong,Private room,2016-11-01,704
+Hong Kong,Private room,2016-12-01,871
+Hong Kong,Private room,2017-01-01,939
+Hong Kong,Private room,2017-02-01,730
+Hong Kong,Private room,2017-03-01,789
+Hong Kong,Private room,2017-04-01,899
+Hong Kong,Private room,2017-05-01,911
+Hong Kong,Private room,2017-06-01,826
+Hong Kong,Private room,2017-07-01,1201
+Hong Kong,Private room,2017-08-01,1455
+Hong Kong,Private room,2017-09-01,1071
+Hong Kong,Private room,2017-10-01,1483
+Hong Kong,Private room,2017-11-01,1279
+Hong Kong,Private room,2017-12-01,1440
+Hong Kong,Private room,2018-01-01,1393
+Hong Kong,Private room,2018-02-01,1247
+Hong Kong,Private room,2018-03-01,1289
+Hong Kong,Private room,2018-04-01,1538
+Hong Kong,Private room,2018-05-01,1337
+Hong Kong,Private room,2018-06-01,1388
+Hong Kong,Private room,2018-07-01,1642
+Hong Kong,Private room,2018-08-01,1985
+Hong Kong,Private room,2018-09-01,1389
+Hong Kong,Private room,2018-10-01,1963
+Hong Kong,Private room,2018-11-01,1980
+Hong Kong,Private room,2018-12-01,1858
+Hong Kong,Private room,2019-01-01,2087
+Hong Kong,Private room,2019-02-01,2006
+Hong Kong,Private room,2019-03-01,2116
+Hong Kong,Private room,2019-04-01,1952
+Hong Kong,Private room,2019-05-01,2058
+Hong Kong,Private room,2019-06-01,1560
+Hong Kong,Private room,2019-07-01,1650
+Hong Kong,Private room,2019-08-01,1153
+Hong Kong,Private room,2019-09-01,717
+Hong Kong,Private room,2019-10-01,833
+Hong Kong,Private room,2019-11-01,831
+Hong Kong,Private room,2019-12-01,717
+Hong Kong,Private room,2020-01-01,772
+Hong Kong,Private room,2020-02-01,239
+Hong Kong,Private room,2020-03-01,172
+Hong Kong,Private room,2020-04-01,140
+Hong Kong,Private room,2020-05-01,129
+Hong Kong,Private room,2020-06-01,117
+Hong Kong,Private room,2020-07-01,158
+Hong Kong,Private room,2020-08-01,162
+Hong Kong,Private room,2020-09-01,134
+Hong Kong,Private room,2020-10-01,180
+Hong Kong,Private room,2020-11-01,99
+Hong Kong,Private room,2020-12-01,115
+Hong Kong,Private room,2021-01-01,117
+Hong Kong,Private room,2021-02-01,49
+Hong Kong,Shared room,2012-07-01,1
+Hong Kong,Shared room,2012-08-01,1
+Hong Kong,Shared room,2012-10-01,2
+Hong Kong,Shared room,2012-12-01,1
+Hong Kong,Shared room,2013-04-01,3
+Hong Kong,Shared room,2013-05-01,2
+Hong Kong,Shared room,2013-06-01,4
+Hong Kong,Shared room,2013-07-01,6
+Hong Kong,Shared room,2013-09-01,1
+Hong Kong,Shared room,2013-10-01,3
+Hong Kong,Shared room,2013-11-01,3
+Hong Kong,Shared room,2013-12-01,6
+Hong Kong,Shared room,2014-01-01,12
+Hong Kong,Shared room,2014-02-01,10
+Hong Kong,Shared room,2014-03-01,8
+Hong Kong,Shared room,2014-04-01,11
+Hong Kong,Shared room,2014-05-01,7
+Hong Kong,Shared room,2014-06-01,5
+Hong Kong,Shared room,2014-07-01,16
+Hong Kong,Shared room,2014-08-01,7
+Hong Kong,Shared room,2014-09-01,4
+Hong Kong,Shared room,2014-10-01,7
+Hong Kong,Shared room,2014-11-01,4
+Hong Kong,Shared room,2014-12-01,18
+Hong Kong,Shared room,2015-01-01,39
+Hong Kong,Shared room,2015-02-01,46
+Hong Kong,Shared room,2015-03-01,37
+Hong Kong,Shared room,2015-04-01,40
+Hong Kong,Shared room,2015-05-01,39
+Hong Kong,Shared room,2015-06-01,47
+Hong Kong,Shared room,2015-07-01,49
+Hong Kong,Shared room,2015-08-01,52
+Hong Kong,Shared room,2015-09-01,44
+Hong Kong,Shared room,2015-10-01,65
+Hong Kong,Shared room,2015-11-01,39
+Hong Kong,Shared room,2015-12-01,75
+Hong Kong,Shared room,2016-01-01,66
+Hong Kong,Shared room,2016-02-01,41
+Hong Kong,Shared room,2016-03-01,37
+Hong Kong,Shared room,2016-04-01,49
+Hong Kong,Shared room,2016-05-01,61
+Hong Kong,Shared room,2016-06-01,57
+Hong Kong,Shared room,2016-07-01,67
+Hong Kong,Shared room,2016-08-01,61
+Hong Kong,Shared room,2016-09-01,70
+Hong Kong,Shared room,2016-10-01,88
+Hong Kong,Shared room,2016-11-01,68
+Hong Kong,Shared room,2016-12-01,57
+Hong Kong,Shared room,2017-01-01,81
+Hong Kong,Shared room,2017-02-01,55
+Hong Kong,Shared room,2017-03-01,34
+Hong Kong,Shared room,2017-04-01,36
+Hong Kong,Shared room,2017-05-01,49
+Hong Kong,Shared room,2017-06-01,48
+Hong Kong,Shared room,2017-07-01,71
+Hong Kong,Shared room,2017-08-01,111
+Hong Kong,Shared room,2017-09-01,74
+Hong Kong,Shared room,2017-10-01,103
+Hong Kong,Shared room,2017-11-01,97
+Hong Kong,Shared room,2017-12-01,60
+Hong Kong,Shared room,2018-01-01,66
+Hong Kong,Shared room,2018-02-01,65
+Hong Kong,Shared room,2018-03-01,59
+Hong Kong,Shared room,2018-04-01,84
+Hong Kong,Shared room,2018-05-01,54
+Hong Kong,Shared room,2018-06-01,49
+Hong Kong,Shared room,2018-07-01,72
+Hong Kong,Shared room,2018-08-01,96
+Hong Kong,Shared room,2018-09-01,64
+Hong Kong,Shared room,2018-10-01,98
+Hong Kong,Shared room,2018-11-01,112
+Hong Kong,Shared room,2018-12-01,74
+Hong Kong,Shared room,2019-01-01,97
+Hong Kong,Shared room,2019-02-01,102
+Hong Kong,Shared room,2019-03-01,115
+Hong Kong,Shared room,2019-04-01,109
+Hong Kong,Shared room,2019-05-01,116
+Hong Kong,Shared room,2019-06-01,85
+Hong Kong,Shared room,2019-07-01,79
+Hong Kong,Shared room,2019-08-01,63
+Hong Kong,Shared room,2019-09-01,33
+Hong Kong,Shared room,2019-10-01,37
+Hong Kong,Shared room,2019-11-01,35
+Hong Kong,Shared room,2019-12-01,21
+Hong Kong,Shared room,2020-01-01,22
+Hong Kong,Shared room,2020-02-01,8
+Hong Kong,Shared room,2020-03-01,8
+Hong Kong,Shared room,2020-04-01,2
+Hong Kong,Shared room,2020-05-01,2
+Hong Kong,Shared room,2020-06-01,2
+Hong Kong,Shared room,2020-07-01,5
+Hong Kong,Shared room,2020-10-01,2
+Hong Kong,Shared room,2020-11-01,1
+Hong Kong,Shared room,2020-12-01,2
+Hong Kong,Shared room,2021-01-01,3
+Istanbul,Entire place,2010-03-01,1
+Istanbul,Entire place,2010-05-01,1
+Istanbul,Entire place,2010-06-01,1
+Istanbul,Entire place,2010-08-01,1
+Istanbul,Entire place,2010-09-01,1
+Istanbul,Entire place,2010-10-01,2
+Istanbul,Entire place,2011-03-01,1
+Istanbul,Entire place,2011-04-01,3
+Istanbul,Entire place,2011-05-01,5
+Istanbul,Entire place,2011-06-01,1
+Istanbul,Entire place,2011-07-01,7
+Istanbul,Entire place,2011-08-01,9
+Istanbul,Entire place,2011-09-01,18
+Istanbul,Entire place,2011-10-01,18
+Istanbul,Entire place,2011-11-01,11
+Istanbul,Entire place,2011-12-01,9
+Istanbul,Entire place,2012-01-01,18
+Istanbul,Entire place,2012-02-01,4
+Istanbul,Entire place,2012-03-01,18
+Istanbul,Entire place,2012-04-01,32
+Istanbul,Entire place,2012-05-01,57
+Istanbul,Entire place,2012-06-01,33
+Istanbul,Entire place,2012-07-01,34
+Istanbul,Entire place,2012-08-01,46
+Istanbul,Entire place,2012-09-01,58
+Istanbul,Entire place,2012-10-01,73
+Istanbul,Entire place,2012-11-01,57
+Istanbul,Entire place,2012-12-01,38
+Istanbul,Entire place,2013-01-01,54
+Istanbul,Entire place,2013-02-01,38
+Istanbul,Entire place,2013-03-01,82
+Istanbul,Entire place,2013-04-01,133
+Istanbul,Entire place,2013-05-01,179
+Istanbul,Entire place,2013-06-01,116
+Istanbul,Entire place,2013-07-01,110
+Istanbul,Entire place,2013-08-01,144
+Istanbul,Entire place,2013-09-01,207
+Istanbul,Entire place,2013-10-01,179
+Istanbul,Entire place,2013-11-01,161
+Istanbul,Entire place,2013-12-01,132
+Istanbul,Entire place,2014-01-01,163
+Istanbul,Entire place,2014-02-01,153
+Istanbul,Entire place,2014-03-01,254
+Istanbul,Entire place,2014-04-01,353
+Istanbul,Entire place,2014-05-01,391
+Istanbul,Entire place,2014-06-01,369
+Istanbul,Entire place,2014-07-01,360
+Istanbul,Entire place,2014-08-01,470
+Istanbul,Entire place,2014-09-01,565
+Istanbul,Entire place,2014-10-01,534
+Istanbul,Entire place,2014-11-01,425
+Istanbul,Entire place,2014-12-01,309
+Istanbul,Entire place,2015-01-01,395
+Istanbul,Entire place,2015-02-01,295
+Istanbul,Entire place,2015-03-01,544
+Istanbul,Entire place,2015-04-01,817
+Istanbul,Entire place,2015-05-01,979
+Istanbul,Entire place,2015-06-01,790
+Istanbul,Entire place,2015-07-01,797
+Istanbul,Entire place,2015-08-01,948
+Istanbul,Entire place,2015-09-01,974
+Istanbul,Entire place,2015-10-01,983
+Istanbul,Entire place,2015-11-01,622
+Istanbul,Entire place,2015-12-01,536
+Istanbul,Entire place,2016-01-01,578
+Istanbul,Entire place,2016-02-01,416
+Istanbul,Entire place,2016-03-01,534
+Istanbul,Entire place,2016-04-01,547
+Istanbul,Entire place,2016-05-01,815
+Istanbul,Entire place,2016-06-01,603
+Istanbul,Entire place,2016-07-01,462
+Istanbul,Entire place,2016-08-01,417
+Istanbul,Entire place,2016-09-01,473
+Istanbul,Entire place,2016-10-01,543
+Istanbul,Entire place,2016-11-01,492
+Istanbul,Entire place,2016-12-01,455
+Istanbul,Entire place,2017-01-01,443
+Istanbul,Entire place,2017-02-01,359
+Istanbul,Entire place,2017-03-01,469
+Istanbul,Entire place,2017-04-01,737
+Istanbul,Entire place,2017-05-01,813
+Istanbul,Entire place,2017-06-01,720
+Istanbul,Entire place,2017-07-01,980
+Istanbul,Entire place,2017-08-01,1015
+Istanbul,Entire place,2017-09-01,1059
+Istanbul,Entire place,2017-10-01,1064
+Istanbul,Entire place,2017-11-01,897
+Istanbul,Entire place,2017-12-01,885
+Istanbul,Entire place,2018-01-01,1079
+Istanbul,Entire place,2018-02-01,969
+Istanbul,Entire place,2018-03-01,1278
+Istanbul,Entire place,2018-04-01,1650
+Istanbul,Entire place,2018-05-01,1778
+Istanbul,Entire place,2018-06-01,1559
+Istanbul,Entire place,2018-07-01,2140
+Istanbul,Entire place,2018-08-01,2478
+Istanbul,Entire place,2018-09-01,2636
+Istanbul,Entire place,2018-10-01,2863
+Istanbul,Entire place,2018-11-01,2475
+Istanbul,Entire place,2018-12-01,2228
+Istanbul,Entire place,2019-01-01,2421
+Istanbul,Entire place,2019-02-01,2079
+Istanbul,Entire place,2019-03-01,2914
+Istanbul,Entire place,2019-04-01,3775
+Istanbul,Entire place,2019-05-01,3680
+Istanbul,Entire place,2019-06-01,4112
+Istanbul,Entire place,2019-07-01,4517
+Istanbul,Entire place,2019-08-01,5338
+Istanbul,Entire place,2019-09-01,5400
+Istanbul,Entire place,2019-10-01,5265
+Istanbul,Entire place,2019-11-01,4442
+Istanbul,Entire place,2019-12-01,4180
+Istanbul,Entire place,2020-01-01,4768
+Istanbul,Entire place,2020-02-01,4190
+Istanbul,Entire place,2020-03-01,3174
+Istanbul,Entire place,2020-04-01,369
+Istanbul,Entire place,2020-05-01,380
+Istanbul,Entire place,2020-06-01,971
+Istanbul,Entire place,2020-07-01,2177
+Istanbul,Entire place,2020-08-01,4072
+Istanbul,Entire place,2020-09-01,4732
+Istanbul,Entire place,2020-10-01,5017
+Istanbul,Entire place,2020-11-01,4536
+Istanbul,Entire place,2020-12-01,3670
+Istanbul,Entire place,2021-01-01,4020
+Istanbul,Entire place,2021-02-01,2953
+Istanbul,Entire place,2021-03-01,1
+Istanbul,Hotel room,2013-03-01,2
+Istanbul,Hotel room,2013-04-01,4
+Istanbul,Hotel room,2013-05-01,7
+Istanbul,Hotel room,2013-06-01,5
+Istanbul,Hotel room,2013-07-01,2
+Istanbul,Hotel room,2013-08-01,2
+Istanbul,Hotel room,2013-09-01,4
+Istanbul,Hotel room,2013-10-01,3
+Istanbul,Hotel room,2013-11-01,5
+Istanbul,Hotel room,2013-12-01,3
+Istanbul,Hotel room,2014-01-01,8
+Istanbul,Hotel room,2014-02-01,6
+Istanbul,Hotel room,2014-03-01,5
+Istanbul,Hotel room,2014-04-01,8
+Istanbul,Hotel room,2014-05-01,13
+Istanbul,Hotel room,2014-06-01,8
+Istanbul,Hotel room,2014-07-01,8
+Istanbul,Hotel room,2014-08-01,13
+Istanbul,Hotel room,2014-09-01,21
+Istanbul,Hotel room,2014-10-01,13
+Istanbul,Hotel room,2014-11-01,15
+Istanbul,Hotel room,2014-12-01,17
+Istanbul,Hotel room,2015-01-01,14
+Istanbul,Hotel room,2015-02-01,10
+Istanbul,Hotel room,2015-03-01,26
+Istanbul,Hotel room,2015-04-01,47
+Istanbul,Hotel room,2015-05-01,88
+Istanbul,Hotel room,2015-06-01,79
+Istanbul,Hotel room,2015-07-01,113
+Istanbul,Hotel room,2015-08-01,102
+Istanbul,Hotel room,2015-09-01,114
+Istanbul,Hotel room,2015-10-01,116
+Istanbul,Hotel room,2015-11-01,93
+Istanbul,Hotel room,2015-12-01,92
+Istanbul,Hotel room,2016-01-01,83
+Istanbul,Hotel room,2016-02-01,58
+Istanbul,Hotel room,2016-03-01,63
+Istanbul,Hotel room,2016-04-01,53
+Istanbul,Hotel room,2016-05-01,91
+Istanbul,Hotel room,2016-06-01,111
+Istanbul,Hotel room,2016-07-01,52
+Istanbul,Hotel room,2016-08-01,66
+Istanbul,Hotel room,2016-09-01,94
+Istanbul,Hotel room,2016-10-01,117
+Istanbul,Hotel room,2016-11-01,73
+Istanbul,Hotel room,2016-12-01,93
+Istanbul,Hotel room,2017-01-01,71
+Istanbul,Hotel room,2017-02-01,56
+Istanbul,Hotel room,2017-03-01,64
+Istanbul,Hotel room,2017-04-01,102
+Istanbul,Hotel room,2017-05-01,137
+Istanbul,Hotel room,2017-06-01,147
+Istanbul,Hotel room,2017-07-01,129
+Istanbul,Hotel room,2017-08-01,142
+Istanbul,Hotel room,2017-09-01,151
+Istanbul,Hotel room,2017-10-01,165
+Istanbul,Hotel room,2017-11-01,107
+Istanbul,Hotel room,2017-12-01,125
+Istanbul,Hotel room,2018-01-01,175
+Istanbul,Hotel room,2018-02-01,163
+Istanbul,Hotel room,2018-03-01,169
+Istanbul,Hotel room,2018-04-01,207
+Istanbul,Hotel room,2018-05-01,226
+Istanbul,Hotel room,2018-06-01,196
+Istanbul,Hotel room,2018-07-01,151
+Istanbul,Hotel room,2018-08-01,157
+Istanbul,Hotel room,2018-09-01,202
+Istanbul,Hotel room,2018-10-01,197
+Istanbul,Hotel room,2018-11-01,186
+Istanbul,Hotel room,2018-12-01,179
+Istanbul,Hotel room,2019-01-01,213
+Istanbul,Hotel room,2019-02-01,223
+Istanbul,Hotel room,2019-03-01,243
+Istanbul,Hotel room,2019-04-01,306
+Istanbul,Hotel room,2019-05-01,335
+Istanbul,Hotel room,2019-06-01,309
+Istanbul,Hotel room,2019-07-01,276
+Istanbul,Hotel room,2019-08-01,361
+Istanbul,Hotel room,2019-09-01,349
+Istanbul,Hotel room,2019-10-01,329
+Istanbul,Hotel room,2019-11-01,217
+Istanbul,Hotel room,2019-12-01,236
+Istanbul,Hotel room,2020-01-01,208
+Istanbul,Hotel room,2020-02-01,210
+Istanbul,Hotel room,2020-03-01,128
+Istanbul,Hotel room,2020-04-01,1
+Istanbul,Hotel room,2020-05-01,3
+Istanbul,Hotel room,2020-06-01,22
+Istanbul,Hotel room,2020-07-01,62
+Istanbul,Hotel room,2020-08-01,151
+Istanbul,Hotel room,2020-09-01,168
+Istanbul,Hotel room,2020-10-01,207
+Istanbul,Hotel room,2020-11-01,174
+Istanbul,Hotel room,2020-12-01,110
+Istanbul,Hotel room,2021-01-01,96
+Istanbul,Hotel room,2021-02-01,75
+Istanbul,Private room,2010-06-01,1
+Istanbul,Private room,2010-09-01,2
+Istanbul,Private room,2010-10-01,1
+Istanbul,Private room,2010-12-01,2
+Istanbul,Private room,2011-01-01,2
+Istanbul,Private room,2011-02-01,2
+Istanbul,Private room,2011-03-01,1
+Istanbul,Private room,2011-04-01,3
+Istanbul,Private room,2011-05-01,2
+Istanbul,Private room,2011-06-01,3
+Istanbul,Private room,2011-07-01,4
+Istanbul,Private room,2011-08-01,7
+Istanbul,Private room,2011-09-01,9
+Istanbul,Private room,2011-10-01,14
+Istanbul,Private room,2011-11-01,6
+Istanbul,Private room,2011-12-01,3
+Istanbul,Private room,2012-01-01,5
+Istanbul,Private room,2012-02-01,2
+Istanbul,Private room,2012-03-01,2
+Istanbul,Private room,2012-04-01,19
+Istanbul,Private room,2012-05-01,26
+Istanbul,Private room,2012-06-01,17
+Istanbul,Private room,2012-07-01,23
+Istanbul,Private room,2012-08-01,25
+Istanbul,Private room,2012-09-01,32
+Istanbul,Private room,2012-10-01,39
+Istanbul,Private room,2012-11-01,25
+Istanbul,Private room,2012-12-01,20
+Istanbul,Private room,2013-01-01,13
+Istanbul,Private room,2013-02-01,13
+Istanbul,Private room,2013-03-01,26
+Istanbul,Private room,2013-04-01,46
+Istanbul,Private room,2013-05-01,67
+Istanbul,Private room,2013-06-01,39
+Istanbul,Private room,2013-07-01,26
+Istanbul,Private room,2013-08-01,28
+Istanbul,Private room,2013-09-01,43
+Istanbul,Private room,2013-10-01,32
+Istanbul,Private room,2013-11-01,35
+Istanbul,Private room,2013-12-01,28
+Istanbul,Private room,2014-01-01,43
+Istanbul,Private room,2014-02-01,25
+Istanbul,Private room,2014-03-01,51
+Istanbul,Private room,2014-04-01,67
+Istanbul,Private room,2014-05-01,85
+Istanbul,Private room,2014-06-01,83
+Istanbul,Private room,2014-07-01,79
+Istanbul,Private room,2014-08-01,93
+Istanbul,Private room,2014-09-01,110
+Istanbul,Private room,2014-10-01,113
+Istanbul,Private room,2014-11-01,80
+Istanbul,Private room,2014-12-01,66
+Istanbul,Private room,2015-01-01,75
+Istanbul,Private room,2015-02-01,46
+Istanbul,Private room,2015-03-01,90
+Istanbul,Private room,2015-04-01,176
+Istanbul,Private room,2015-05-01,232
+Istanbul,Private room,2015-06-01,218
+Istanbul,Private room,2015-07-01,207
+Istanbul,Private room,2015-08-01,253
+Istanbul,Private room,2015-09-01,302
+Istanbul,Private room,2015-10-01,240
+Istanbul,Private room,2015-11-01,149
+Istanbul,Private room,2015-12-01,116
+Istanbul,Private room,2016-01-01,138
+Istanbul,Private room,2016-02-01,114
+Istanbul,Private room,2016-03-01,126
+Istanbul,Private room,2016-04-01,133
+Istanbul,Private room,2016-05-01,159
+Istanbul,Private room,2016-06-01,133
+Istanbul,Private room,2016-07-01,98
+Istanbul,Private room,2016-08-01,104
+Istanbul,Private room,2016-09-01,119
+Istanbul,Private room,2016-10-01,146
+Istanbul,Private room,2016-11-01,120
+Istanbul,Private room,2016-12-01,115
+Istanbul,Private room,2017-01-01,97
+Istanbul,Private room,2017-02-01,70
+Istanbul,Private room,2017-03-01,120
+Istanbul,Private room,2017-04-01,131
+Istanbul,Private room,2017-05-01,208
+Istanbul,Private room,2017-06-01,190
+Istanbul,Private room,2017-07-01,212
+Istanbul,Private room,2017-08-01,277
+Istanbul,Private room,2017-09-01,287
+Istanbul,Private room,2017-10-01,271
+Istanbul,Private room,2017-11-01,197
+Istanbul,Private room,2017-12-01,170
+Istanbul,Private room,2018-01-01,243
+Istanbul,Private room,2018-02-01,204
+Istanbul,Private room,2018-03-01,319
+Istanbul,Private room,2018-04-01,423
+Istanbul,Private room,2018-05-01,458
+Istanbul,Private room,2018-06-01,412
+Istanbul,Private room,2018-07-01,541
+Istanbul,Private room,2018-08-01,694
+Istanbul,Private room,2018-09-01,805
+Istanbul,Private room,2018-10-01,806
+Istanbul,Private room,2018-11-01,611
+Istanbul,Private room,2018-12-01,565
+Istanbul,Private room,2019-01-01,619
+Istanbul,Private room,2019-02-01,549
+Istanbul,Private room,2019-03-01,686
+Istanbul,Private room,2019-04-01,992
+Istanbul,Private room,2019-05-01,937
+Istanbul,Private room,2019-06-01,982
+Istanbul,Private room,2019-07-01,1134
+Istanbul,Private room,2019-08-01,1429
+Istanbul,Private room,2019-09-01,1582
+Istanbul,Private room,2019-10-01,1442
+Istanbul,Private room,2019-11-01,985
+Istanbul,Private room,2019-12-01,976
+Istanbul,Private room,2020-01-01,1219
+Istanbul,Private room,2020-02-01,924
+Istanbul,Private room,2020-03-01,624
+Istanbul,Private room,2020-04-01,51
+Istanbul,Private room,2020-05-01,36
+Istanbul,Private room,2020-06-01,118
+Istanbul,Private room,2020-07-01,320
+Istanbul,Private room,2020-08-01,731
+Istanbul,Private room,2020-09-01,1108
+Istanbul,Private room,2020-10-01,1287
+Istanbul,Private room,2020-11-01,1078
+Istanbul,Private room,2020-12-01,812
+Istanbul,Private room,2021-01-01,646
+Istanbul,Private room,2021-02-01,507
+Istanbul,Shared room,2012-05-01,1
+Istanbul,Shared room,2012-08-01,2
+Istanbul,Shared room,2012-09-01,2
+Istanbul,Shared room,2012-12-01,1
+Istanbul,Shared room,2013-01-01,1
+Istanbul,Shared room,2013-03-01,1
+Istanbul,Shared room,2013-04-01,3
+Istanbul,Shared room,2013-05-01,1
+Istanbul,Shared room,2013-09-01,5
+Istanbul,Shared room,2013-10-01,3
+Istanbul,Shared room,2013-11-01,1
+Istanbul,Shared room,2013-12-01,4
+Istanbul,Shared room,2014-01-01,5
+Istanbul,Shared room,2014-02-01,4
+Istanbul,Shared room,2014-03-01,5
+Istanbul,Shared room,2014-04-01,6
+Istanbul,Shared room,2014-05-01,10
+Istanbul,Shared room,2014-06-01,12
+Istanbul,Shared room,2014-07-01,4
+Istanbul,Shared room,2014-08-01,11
+Istanbul,Shared room,2014-09-01,12
+Istanbul,Shared room,2014-10-01,11
+Istanbul,Shared room,2014-11-01,6
+Istanbul,Shared room,2014-12-01,7
+Istanbul,Shared room,2015-01-01,8
+Istanbul,Shared room,2015-02-01,6
+Istanbul,Shared room,2015-03-01,8
+Istanbul,Shared room,2015-04-01,11
+Istanbul,Shared room,2015-05-01,12
+Istanbul,Shared room,2015-06-01,9
+Istanbul,Shared room,2015-07-01,8
+Istanbul,Shared room,2015-08-01,10
+Istanbul,Shared room,2015-09-01,8
+Istanbul,Shared room,2015-10-01,13
+Istanbul,Shared room,2015-11-01,10
+Istanbul,Shared room,2015-12-01,5
+Istanbul,Shared room,2016-01-01,12
+Istanbul,Shared room,2016-02-01,4
+Istanbul,Shared room,2016-03-01,11
+Istanbul,Shared room,2016-04-01,7
+Istanbul,Shared room,2016-05-01,12
+Istanbul,Shared room,2016-06-01,9
+Istanbul,Shared room,2016-07-01,3
+Istanbul,Shared room,2016-08-01,18
+Istanbul,Shared room,2016-09-01,13
+Istanbul,Shared room,2016-10-01,7
+Istanbul,Shared room,2016-11-01,7
+Istanbul,Shared room,2016-12-01,13
+Istanbul,Shared room,2017-01-01,7
+Istanbul,Shared room,2017-02-01,4
+Istanbul,Shared room,2017-04-01,5
+Istanbul,Shared room,2017-05-01,7
+Istanbul,Shared room,2017-06-01,4
+Istanbul,Shared room,2017-07-01,13
+Istanbul,Shared room,2017-08-01,9
+Istanbul,Shared room,2017-09-01,29
+Istanbul,Shared room,2017-10-01,14
+Istanbul,Shared room,2017-11-01,12
+Istanbul,Shared room,2017-12-01,6
+Istanbul,Shared room,2018-01-01,11
+Istanbul,Shared room,2018-02-01,9
+Istanbul,Shared room,2018-03-01,14
+Istanbul,Shared room,2018-04-01,9
+Istanbul,Shared room,2018-05-01,12
+Istanbul,Shared room,2018-06-01,13
+Istanbul,Shared room,2018-07-01,9
+Istanbul,Shared room,2018-08-01,17
+Istanbul,Shared room,2018-09-01,10
+Istanbul,Shared room,2018-10-01,9
+Istanbul,Shared room,2018-11-01,6
+Istanbul,Shared room,2018-12-01,4
+Istanbul,Shared room,2019-01-01,6
+Istanbul,Shared room,2019-02-01,6
+Istanbul,Shared room,2019-03-01,24
+Istanbul,Shared room,2019-04-01,17
+Istanbul,Shared room,2019-05-01,17
+Istanbul,Shared room,2019-06-01,17
+Istanbul,Shared room,2019-07-01,15
+Istanbul,Shared room,2019-08-01,26
+Istanbul,Shared room,2019-09-01,27
+Istanbul,Shared room,2019-10-01,23
+Istanbul,Shared room,2019-11-01,13
+Istanbul,Shared room,2019-12-01,6
+Istanbul,Shared room,2020-01-01,28
+Istanbul,Shared room,2020-02-01,8
+Istanbul,Shared room,2020-03-01,12
+Istanbul,Shared room,2020-04-01,1
+Istanbul,Shared room,2020-06-01,1
+Istanbul,Shared room,2020-07-01,6
+Istanbul,Shared room,2020-08-01,7
+Istanbul,Shared room,2020-09-01,15
+Istanbul,Shared room,2020-10-01,18
+Istanbul,Shared room,2020-11-01,22
+Istanbul,Shared room,2020-12-01,16
+Istanbul,Shared room,2021-01-01,7
+Istanbul,Shared room,2021-02-01,2
+Mexico City,Entire place,2011-04-01,1
+Mexico City,Entire place,2011-05-01,2
+Mexico City,Entire place,2011-07-01,2
+Mexico City,Entire place,2011-08-01,1
+Mexico City,Entire place,2011-09-01,4
+Mexico City,Entire place,2011-10-01,7
+Mexico City,Entire place,2011-11-01,19
+Mexico City,Entire place,2011-12-01,20
+Mexico City,Entire place,2012-01-01,19
+Mexico City,Entire place,2012-02-01,10
+Mexico City,Entire place,2012-03-01,23
+Mexico City,Entire place,2012-04-01,27
+Mexico City,Entire place,2012-05-01,15
+Mexico City,Entire place,2012-06-01,21
+Mexico City,Entire place,2012-07-01,21
+Mexico City,Entire place,2012-08-01,29
+Mexico City,Entire place,2012-09-01,28
+Mexico City,Entire place,2012-10-01,30
+Mexico City,Entire place,2012-11-01,38
+Mexico City,Entire place,2012-12-01,51
+Mexico City,Entire place,2013-01-01,70
+Mexico City,Entire place,2013-02-01,44
+Mexico City,Entire place,2013-03-01,66
+Mexico City,Entire place,2013-04-01,55
+Mexico City,Entire place,2013-05-01,40
+Mexico City,Entire place,2013-06-01,42
+Mexico City,Entire place,2013-07-01,49
+Mexico City,Entire place,2013-08-01,61
+Mexico City,Entire place,2013-09-01,60
+Mexico City,Entire place,2013-10-01,75
+Mexico City,Entire place,2013-11-01,85
+Mexico City,Entire place,2013-12-01,106
+Mexico City,Entire place,2014-01-01,124
+Mexico City,Entire place,2014-02-01,102
+Mexico City,Entire place,2014-03-01,118
+Mexico City,Entire place,2014-04-01,109
+Mexico City,Entire place,2014-05-01,125
+Mexico City,Entire place,2014-06-01,110
+Mexico City,Entire place,2014-07-01,145
+Mexico City,Entire place,2014-08-01,180
+Mexico City,Entire place,2014-09-01,152
+Mexico City,Entire place,2014-10-01,180
+Mexico City,Entire place,2014-11-01,225
+Mexico City,Entire place,2014-12-01,193
+Mexico City,Entire place,2015-01-01,277
+Mexico City,Entire place,2015-02-01,212
+Mexico City,Entire place,2015-03-01,327
+Mexico City,Entire place,2015-04-01,298
+Mexico City,Entire place,2015-05-01,331
+Mexico City,Entire place,2015-06-01,318
+Mexico City,Entire place,2015-07-01,401
+Mexico City,Entire place,2015-08-01,456
+Mexico City,Entire place,2015-09-01,441
+Mexico City,Entire place,2015-10-01,543
+Mexico City,Entire place,2015-11-01,694
+Mexico City,Entire place,2015-12-01,721
+Mexico City,Entire place,2016-01-01,820
+Mexico City,Entire place,2016-02-01,880
+Mexico City,Entire place,2016-03-01,1059
+Mexico City,Entire place,2016-04-01,1014
+Mexico City,Entire place,2016-05-01,992
+Mexico City,Entire place,2016-06-01,935
+Mexico City,Entire place,2016-07-01,1184
+Mexico City,Entire place,2016-08-01,1195
+Mexico City,Entire place,2016-09-01,1232
+Mexico City,Entire place,2016-10-01,1701
+Mexico City,Entire place,2016-11-01,2219
+Mexico City,Entire place,2016-12-01,1724
+Mexico City,Entire place,2017-01-01,2214
+Mexico City,Entire place,2017-02-01,2207
+Mexico City,Entire place,2017-03-01,2702
+Mexico City,Entire place,2017-04-01,2671
+Mexico City,Entire place,2017-05-01,2568
+Mexico City,Entire place,2017-06-01,2582
+Mexico City,Entire place,2017-07-01,2998
+Mexico City,Entire place,2017-08-01,3003
+Mexico City,Entire place,2017-09-01,2849
+Mexico City,Entire place,2017-10-01,3424
+Mexico City,Entire place,2017-11-01,3951
+Mexico City,Entire place,2017-12-01,3722
+Mexico City,Entire place,2018-01-01,4261
+Mexico City,Entire place,2018-02-01,4869
+Mexico City,Entire place,2018-03-01,5547
+Mexico City,Entire place,2018-04-01,5114
+Mexico City,Entire place,2018-05-01,5363
+Mexico City,Entire place,2018-06-01,5079
+Mexico City,Entire place,2018-07-01,5906
+Mexico City,Entire place,2018-08-01,5978
+Mexico City,Entire place,2018-09-01,5932
+Mexico City,Entire place,2018-10-01,7409
+Mexico City,Entire place,2018-11-01,8175
+Mexico City,Entire place,2018-12-01,7231
+Mexico City,Entire place,2019-01-01,7900
+Mexico City,Entire place,2019-02-01,8254
+Mexico City,Entire place,2019-03-01,9869
+Mexico City,Entire place,2019-04-01,9029
+Mexico City,Entire place,2019-05-01,8720
+Mexico City,Entire place,2019-06-01,8854
+Mexico City,Entire place,2019-07-01,10167
+Mexico City,Entire place,2019-08-01,10050
+Mexico City,Entire place,2019-09-01,10653
+Mexico City,Entire place,2019-10-01,12414
+Mexico City,Entire place,2019-11-01,14618
+Mexico City,Entire place,2019-12-01,12744
+Mexico City,Entire place,2020-01-01,12534
+Mexico City,Entire place,2020-02-01,13528
+Mexico City,Entire place,2020-03-01,11295
+Mexico City,Entire place,2020-04-01,1982
+Mexico City,Entire place,2020-05-01,581
+Mexico City,Entire place,2020-06-01,2764
+Mexico City,Entire place,2020-07-01,4473
+Mexico City,Entire place,2020-08-01,6053
+Mexico City,Entire place,2020-09-01,6822
+Mexico City,Entire place,2020-10-01,7544
+Mexico City,Entire place,2020-11-01,8980
+Mexico City,Entire place,2020-12-01,8071
+Mexico City,Entire place,2021-01-01,7202
+Mexico City,Entire place,2021-02-01,4019
+Mexico City,Hotel room,2013-01-01,5
+Mexico City,Hotel room,2013-02-01,1
+Mexico City,Hotel room,2013-03-01,3
+Mexico City,Hotel room,2013-05-01,1
+Mexico City,Hotel room,2013-08-01,1
+Mexico City,Hotel room,2013-09-01,1
+Mexico City,Hotel room,2013-10-01,3
+Mexico City,Hotel room,2013-11-01,1
+Mexico City,Hotel room,2014-02-01,2
+Mexico City,Hotel room,2014-03-01,3
+Mexico City,Hotel room,2014-04-01,4
+Mexico City,Hotel room,2014-05-01,1
+Mexico City,Hotel room,2014-06-01,2
+Mexico City,Hotel room,2014-07-01,1
+Mexico City,Hotel room,2014-08-01,2
+Mexico City,Hotel room,2014-09-01,2
+Mexico City,Hotel room,2014-10-01,1
+Mexico City,Hotel room,2014-11-01,1
+Mexico City,Hotel room,2015-01-01,2
+Mexico City,Hotel room,2015-02-01,1
+Mexico City,Hotel room,2015-04-01,1
+Mexico City,Hotel room,2015-06-01,1
+Mexico City,Hotel room,2015-07-01,2
+Mexico City,Hotel room,2015-09-01,3
+Mexico City,Hotel room,2015-10-01,3
+Mexico City,Hotel room,2015-11-01,9
+Mexico City,Hotel room,2015-12-01,6
+Mexico City,Hotel room,2016-01-01,7
+Mexico City,Hotel room,2016-02-01,3
+Mexico City,Hotel room,2016-03-01,2
+Mexico City,Hotel room,2016-04-01,6
+Mexico City,Hotel room,2016-05-01,6
+Mexico City,Hotel room,2016-06-01,6
+Mexico City,Hotel room,2016-07-01,2
+Mexico City,Hotel room,2016-08-01,6
+Mexico City,Hotel room,2016-09-01,5
+Mexico City,Hotel room,2016-10-01,4
+Mexico City,Hotel room,2016-11-01,8
+Mexico City,Hotel room,2016-12-01,7
+Mexico City,Hotel room,2017-01-01,7
+Mexico City,Hotel room,2017-02-01,11
+Mexico City,Hotel room,2017-03-01,8
+Mexico City,Hotel room,2017-04-01,10
+Mexico City,Hotel room,2017-05-01,3
+Mexico City,Hotel room,2017-06-01,12
+Mexico City,Hotel room,2017-07-01,7
+Mexico City,Hotel room,2017-08-01,4
+Mexico City,Hotel room,2017-09-01,14
+Mexico City,Hotel room,2017-10-01,13
+Mexico City,Hotel room,2017-11-01,17
+Mexico City,Hotel room,2017-12-01,13
+Mexico City,Hotel room,2018-01-01,17
+Mexico City,Hotel room,2018-02-01,42
+Mexico City,Hotel room,2018-03-01,55
+Mexico City,Hotel room,2018-04-01,40
+Mexico City,Hotel room,2018-05-01,33
+Mexico City,Hotel room,2018-06-01,25
+Mexico City,Hotel room,2018-07-01,33
+Mexico City,Hotel room,2018-08-01,46
+Mexico City,Hotel room,2018-09-01,44
+Mexico City,Hotel room,2018-10-01,68
+Mexico City,Hotel room,2018-11-01,85
+Mexico City,Hotel room,2018-12-01,62
+Mexico City,Hotel room,2019-01-01,48
+Mexico City,Hotel room,2019-02-01,71
+Mexico City,Hotel room,2019-03-01,89
+Mexico City,Hotel room,2019-04-01,62
+Mexico City,Hotel room,2019-05-01,57
+Mexico City,Hotel room,2019-06-01,102
+Mexico City,Hotel room,2019-07-01,139
+Mexico City,Hotel room,2019-08-01,100
+Mexico City,Hotel room,2019-09-01,71
+Mexico City,Hotel room,2019-10-01,97
+Mexico City,Hotel room,2019-11-01,137
+Mexico City,Hotel room,2019-12-01,72
+Mexico City,Hotel room,2020-01-01,71
+Mexico City,Hotel room,2020-02-01,66
+Mexico City,Hotel room,2020-03-01,63
+Mexico City,Hotel room,2020-04-01,10
+Mexico City,Hotel room,2020-05-01,2
+Mexico City,Hotel room,2020-06-01,2
+Mexico City,Hotel room,2020-07-01,9
+Mexico City,Hotel room,2020-08-01,19
+Mexico City,Hotel room,2020-09-01,29
+Mexico City,Hotel room,2020-10-01,24
+Mexico City,Hotel room,2020-11-01,25
+Mexico City,Hotel room,2020-12-01,24
+Mexico City,Hotel room,2021-01-01,22
+Mexico City,Hotel room,2021-02-01,21
+Mexico City,Private room,2011-12-01,4
+Mexico City,Private room,2012-01-01,2
+Mexico City,Private room,2012-04-01,2
+Mexico City,Private room,2012-05-01,1
+Mexico City,Private room,2012-06-01,3
+Mexico City,Private room,2012-07-01,2
+Mexico City,Private room,2012-08-01,1
+Mexico City,Private room,2012-11-01,1
+Mexico City,Private room,2012-12-01,3
+Mexico City,Private room,2013-01-01,6
+Mexico City,Private room,2013-02-01,6
+Mexico City,Private room,2013-03-01,9
+Mexico City,Private room,2013-04-01,10
+Mexico City,Private room,2013-05-01,9
+Mexico City,Private room,2013-06-01,12
+Mexico City,Private room,2013-07-01,6
+Mexico City,Private room,2013-08-01,10
+Mexico City,Private room,2013-09-01,18
+Mexico City,Private room,2013-10-01,7
+Mexico City,Private room,2013-11-01,19
+Mexico City,Private room,2013-12-01,28
+Mexico City,Private room,2014-01-01,24
+Mexico City,Private room,2014-02-01,38
+Mexico City,Private room,2014-03-01,39
+Mexico City,Private room,2014-04-01,36
+Mexico City,Private room,2014-05-01,29
+Mexico City,Private room,2014-06-01,37
+Mexico City,Private room,2014-07-01,46
+Mexico City,Private room,2014-08-01,73
+Mexico City,Private room,2014-09-01,54
+Mexico City,Private room,2014-10-01,55
+Mexico City,Private room,2014-11-01,66
+Mexico City,Private room,2014-12-01,78
+Mexico City,Private room,2015-01-01,82
+Mexico City,Private room,2015-02-01,81
+Mexico City,Private room,2015-03-01,96
+Mexico City,Private room,2015-04-01,82
+Mexico City,Private room,2015-05-01,90
+Mexico City,Private room,2015-06-01,119
+Mexico City,Private room,2015-07-01,126
+Mexico City,Private room,2015-08-01,143
+Mexico City,Private room,2015-09-01,160
+Mexico City,Private room,2015-10-01,202
+Mexico City,Private room,2015-11-01,233
+Mexico City,Private room,2015-12-01,246
+Mexico City,Private room,2016-01-01,263
+Mexico City,Private room,2016-02-01,266
+Mexico City,Private room,2016-03-01,342
+Mexico City,Private room,2016-04-01,347
+Mexico City,Private room,2016-05-01,329
+Mexico City,Private room,2016-06-01,303
+Mexico City,Private room,2016-07-01,437
+Mexico City,Private room,2016-08-01,469
+Mexico City,Private room,2016-09-01,483
+Mexico City,Private room,2016-10-01,733
+Mexico City,Private room,2016-11-01,855
+Mexico City,Private room,2016-12-01,716
+Mexico City,Private room,2017-01-01,744
+Mexico City,Private room,2017-02-01,909
+Mexico City,Private room,2017-03-01,1245
+Mexico City,Private room,2017-04-01,1077
+Mexico City,Private room,2017-05-01,915
+Mexico City,Private room,2017-06-01,962
+Mexico City,Private room,2017-07-01,1174
+Mexico City,Private room,2017-08-01,1237
+Mexico City,Private room,2017-09-01,1147
+Mexico City,Private room,2017-10-01,1355
+Mexico City,Private room,2017-11-01,1600
+Mexico City,Private room,2017-12-01,1421
+Mexico City,Private room,2018-01-01,1515
+Mexico City,Private room,2018-02-01,1885
+Mexico City,Private room,2018-03-01,2255
+Mexico City,Private room,2018-04-01,1944
+Mexico City,Private room,2018-05-01,2080
+Mexico City,Private room,2018-06-01,1970
+Mexico City,Private room,2018-07-01,2161
+Mexico City,Private room,2018-08-01,2412
+Mexico City,Private room,2018-09-01,2531
+Mexico City,Private room,2018-10-01,3132
+Mexico City,Private room,2018-11-01,3590
+Mexico City,Private room,2018-12-01,2763
+Mexico City,Private room,2019-01-01,2855
+Mexico City,Private room,2019-02-01,3141
+Mexico City,Private room,2019-03-01,3814
+Mexico City,Private room,2019-04-01,3276
+Mexico City,Private room,2019-05-01,3281
+Mexico City,Private room,2019-06-01,3250
+Mexico City,Private room,2019-07-01,3601
+Mexico City,Private room,2019-08-01,3850
+Mexico City,Private room,2019-09-01,4130
+Mexico City,Private room,2019-10-01,4866
+Mexico City,Private room,2019-11-01,5711
+Mexico City,Private room,2019-12-01,4485
+Mexico City,Private room,2020-01-01,4459
+Mexico City,Private room,2020-02-01,5127
+Mexico City,Private room,2020-03-01,4184
+Mexico City,Private room,2020-04-01,489
+Mexico City,Private room,2020-05-01,102
+Mexico City,Private room,2020-06-01,475
+Mexico City,Private room,2020-07-01,987
+Mexico City,Private room,2020-08-01,1505
+Mexico City,Private room,2020-09-01,1725
+Mexico City,Private room,2020-10-01,2196
+Mexico City,Private room,2020-11-01,2644
+Mexico City,Private room,2020-12-01,2195
+Mexico City,Private room,2021-01-01,1994
+Mexico City,Private room,2021-02-01,1245
+Mexico City,Shared room,2012-07-01,1
+Mexico City,Shared room,2012-08-01,1
+Mexico City,Shared room,2012-09-01,2
+Mexico City,Shared room,2012-10-01,5
+Mexico City,Shared room,2012-11-01,4
+Mexico City,Shared room,2012-12-01,5
+Mexico City,Shared room,2013-01-01,3
+Mexico City,Shared room,2013-02-01,2
+Mexico City,Shared room,2013-03-01,2
+Mexico City,Shared room,2013-04-01,4
+Mexico City,Shared room,2013-05-01,3
+Mexico City,Shared room,2013-06-01,4
+Mexico City,Shared room,2013-07-01,2
+Mexico City,Shared room,2013-08-01,4
+Mexico City,Shared room,2013-09-01,1
+Mexico City,Shared room,2013-10-01,4
+Mexico City,Shared room,2013-11-01,2
+Mexico City,Shared room,2014-01-01,3
+Mexico City,Shared room,2014-02-01,2
+Mexico City,Shared room,2014-03-01,5
+Mexico City,Shared room,2014-04-01,3
+Mexico City,Shared room,2014-05-01,1
+Mexico City,Shared room,2014-07-01,4
+Mexico City,Shared room,2014-08-01,1
+Mexico City,Shared room,2014-09-01,1
+Mexico City,Shared room,2014-10-01,1
+Mexico City,Shared room,2014-11-01,3
+Mexico City,Shared room,2014-12-01,6
+Mexico City,Shared room,2015-01-01,5
+Mexico City,Shared room,2015-02-01,2
+Mexico City,Shared room,2015-03-01,2
+Mexico City,Shared room,2015-04-01,5
+Mexico City,Shared room,2015-05-01,6
+Mexico City,Shared room,2015-06-01,6
+Mexico City,Shared room,2015-07-01,10
+Mexico City,Shared room,2015-08-01,8
+Mexico City,Shared room,2015-09-01,7
+Mexico City,Shared room,2015-10-01,5
+Mexico City,Shared room,2015-11-01,4
+Mexico City,Shared room,2015-12-01,9
+Mexico City,Shared room,2016-01-01,11
+Mexico City,Shared room,2016-02-01,12
+Mexico City,Shared room,2016-03-01,12
+Mexico City,Shared room,2016-04-01,5
+Mexico City,Shared room,2016-05-01,19
+Mexico City,Shared room,2016-06-01,10
+Mexico City,Shared room,2016-07-01,18
+Mexico City,Shared room,2016-08-01,16
+Mexico City,Shared room,2016-09-01,10
+Mexico City,Shared room,2016-10-01,15
+Mexico City,Shared room,2016-11-01,19
+Mexico City,Shared room,2016-12-01,16
+Mexico City,Shared room,2017-01-01,19
+Mexico City,Shared room,2017-02-01,20
+Mexico City,Shared room,2017-03-01,32
+Mexico City,Shared room,2017-04-01,25
+Mexico City,Shared room,2017-05-01,22
+Mexico City,Shared room,2017-06-01,22
+Mexico City,Shared room,2017-07-01,26
+Mexico City,Shared room,2017-08-01,27
+Mexico City,Shared room,2017-09-01,13
+Mexico City,Shared room,2017-10-01,9
+Mexico City,Shared room,2017-11-01,32
+Mexico City,Shared room,2017-12-01,24
+Mexico City,Shared room,2018-01-01,16
+Mexico City,Shared room,2018-02-01,48
+Mexico City,Shared room,2018-03-01,33
+Mexico City,Shared room,2018-04-01,39
+Mexico City,Shared room,2018-05-01,30
+Mexico City,Shared room,2018-06-01,12
+Mexico City,Shared room,2018-07-01,21
+Mexico City,Shared room,2018-08-01,25
+Mexico City,Shared room,2018-09-01,26
+Mexico City,Shared room,2018-10-01,50
+Mexico City,Shared room,2018-11-01,62
+Mexico City,Shared room,2018-12-01,29
+Mexico City,Shared room,2019-01-01,28
+Mexico City,Shared room,2019-02-01,49
+Mexico City,Shared room,2019-03-01,67
+Mexico City,Shared room,2019-04-01,20
+Mexico City,Shared room,2019-05-01,43
+Mexico City,Shared room,2019-06-01,47
+Mexico City,Shared room,2019-07-01,54
+Mexico City,Shared room,2019-08-01,73
+Mexico City,Shared room,2019-09-01,62
+Mexico City,Shared room,2019-10-01,68
+Mexico City,Shared room,2019-11-01,112
+Mexico City,Shared room,2019-12-01,82
+Mexico City,Shared room,2020-01-01,80
+Mexico City,Shared room,2020-02-01,94
+Mexico City,Shared room,2020-03-01,81
+Mexico City,Shared room,2020-04-01,3
+Mexico City,Shared room,2020-06-01,2
+Mexico City,Shared room,2020-07-01,4
+Mexico City,Shared room,2020-08-01,14
+Mexico City,Shared room,2020-09-01,22
+Mexico City,Shared room,2020-10-01,19
+Mexico City,Shared room,2020-11-01,25
+Mexico City,Shared room,2020-12-01,27
+Mexico City,Shared room,2021-01-01,16
+Mexico City,Shared room,2021-02-01,12
+New York,Entire place,2009-05-01,2
+New York,Entire place,2009-06-01,2
+New York,Entire place,2009-07-01,4
+New York,Entire place,2009-08-01,5
+New York,Entire place,2009-09-01,1
+New York,Entire place,2009-10-01,3
+New York,Entire place,2009-11-01,5
+New York,Entire place,2009-12-01,11
+New York,Entire place,2010-01-01,10
+New York,Entire place,2010-02-01,5
+New York,Entire place,2010-03-01,10
+New York,Entire place,2010-04-01,13
+New York,Entire place,2010-05-01,23
+New York,Entire place,2010-06-01,15
+New York,Entire place,2010-07-01,18
+New York,Entire place,2010-08-01,31
+New York,Entire place,2010-09-01,60
+New York,Entire place,2010-10-01,59
+New York,Entire place,2010-11-01,49
+New York,Entire place,2010-12-01,47
+New York,Entire place,2011-01-01,37
+New York,Entire place,2011-02-01,32
+New York,Entire place,2011-03-01,50
+New York,Entire place,2011-04-01,89
+New York,Entire place,2011-05-01,131
+New York,Entire place,2011-06-01,128
+New York,Entire place,2011-07-01,94
+New York,Entire place,2011-08-01,147
+New York,Entire place,2011-09-01,233
+New York,Entire place,2011-10-01,259
+New York,Entire place,2011-11-01,226
+New York,Entire place,2011-12-01,181
+New York,Entire place,2012-01-01,169
+New York,Entire place,2012-02-01,103
+New York,Entire place,2012-03-01,166
+New York,Entire place,2012-04-01,306
+New York,Entire place,2012-05-01,388
+New York,Entire place,2012-06-01,301
+New York,Entire place,2012-07-01,297
+New York,Entire place,2012-08-01,342
+New York,Entire place,2012-09-01,438
+New York,Entire place,2012-10-01,507
+New York,Entire place,2012-11-01,296
+New York,Entire place,2012-12-01,311
+New York,Entire place,2013-01-01,308
+New York,Entire place,2013-02-01,207
+New York,Entire place,2013-03-01,359
+New York,Entire place,2013-04-01,535
+New York,Entire place,2013-05-01,697
+New York,Entire place,2013-06-01,557
+New York,Entire place,2013-07-01,546
+New York,Entire place,2013-08-01,650
+New York,Entire place,2013-09-01,814
+New York,Entire place,2013-10-01,843
+New York,Entire place,2013-11-01,630
+New York,Entire place,2013-12-01,669
+New York,Entire place,2014-01-01,540
+New York,Entire place,2014-02-01,350
+New York,Entire place,2014-03-01,606
+New York,Entire place,2014-04-01,1006
+New York,Entire place,2014-05-01,1193
+New York,Entire place,2014-06-01,1037
+New York,Entire place,2014-07-01,1061
+New York,Entire place,2014-08-01,1480
+New York,Entire place,2014-09-01,1722
+New York,Entire place,2014-10-01,1881
+New York,Entire place,2014-11-01,1473
+New York,Entire place,2014-12-01,1371
+New York,Entire place,2015-01-01,1147
+New York,Entire place,2015-02-01,803
+New York,Entire place,2015-03-01,1190
+New York,Entire place,2015-04-01,1823
+New York,Entire place,2015-05-01,2563
+New York,Entire place,2015-06-01,2333
+New York,Entire place,2015-07-01,2283
+New York,Entire place,2015-08-01,2731
+New York,Entire place,2015-09-01,3233
+New York,Entire place,2015-10-01,3436
+New York,Entire place,2015-11-01,2299
+New York,Entire place,2015-12-01,2549
+New York,Entire place,2016-01-01,2138
+New York,Entire place,2016-02-01,1552
+New York,Entire place,2016-03-01,2450
+New York,Entire place,2016-04-01,3352
+New York,Entire place,2016-05-01,4327
+New York,Entire place,2016-06-01,3905
+New York,Entire place,2016-07-01,4042
+New York,Entire place,2016-08-01,4353
+New York,Entire place,2016-09-01,5202
+New York,Entire place,2016-10-01,5429
+New York,Entire place,2016-11-01,4122
+New York,Entire place,2016-12-01,3955
+New York,Entire place,2017-01-01,3249
+New York,Entire place,2017-02-01,2128
+New York,Entire place,2017-03-01,3389
+New York,Entire place,2017-04-01,5043
+New York,Entire place,2017-05-01,5974
+New York,Entire place,2017-06-01,5194
+New York,Entire place,2017-07-01,5649
+New York,Entire place,2017-08-01,5817
+New York,Entire place,2017-09-01,6717
+New York,Entire place,2017-10-01,6767
+New York,Entire place,2017-11-01,5281
+New York,Entire place,2017-12-01,5930
+New York,Entire place,2018-01-01,4552
+New York,Entire place,2018-02-01,3385
+New York,Entire place,2018-03-01,5501
+New York,Entire place,2018-04-01,7253
+New York,Entire place,2018-05-01,8345
+New York,Entire place,2018-06-01,8032
+New York,Entire place,2018-07-01,8456
+New York,Entire place,2018-08-01,8659
+New York,Entire place,2018-09-01,9719
+New York,Entire place,2018-10-01,10195
+New York,Entire place,2018-11-01,8651
+New York,Entire place,2018-12-01,9285
+New York,Entire place,2019-01-01,6491
+New York,Entire place,2019-02-01,5231
+New York,Entire place,2019-03-01,8382
+New York,Entire place,2019-04-01,10471
+New York,Entire place,2019-05-01,11891
+New York,Entire place,2019-06-01,11713
+New York,Entire place,2019-07-01,11538
+New York,Entire place,2019-08-01,11844
+New York,Entire place,2019-09-01,13902
+New York,Entire place,2019-10-01,13579
+New York,Entire place,2019-11-01,11415
+New York,Entire place,2019-12-01,12946
+New York,Entire place,2020-01-01,9201
+New York,Entire place,2020-02-01,7945
+New York,Entire place,2020-03-01,5870
+New York,Entire place,2020-04-01,1118
+New York,Entire place,2020-05-01,1974
+New York,Entire place,2020-06-01,2951
+New York,Entire place,2020-07-01,4336
+New York,Entire place,2020-08-01,5490
+New York,Entire place,2020-09-01,5333
+New York,Entire place,2020-10-01,6013
+New York,Entire place,2020-11-01,6065
+New York,Entire place,2020-12-01,5363
+New York,Entire place,2021-01-01,5397
+New York,Entire place,2021-02-01,252
+New York,Hotel room,2011-03-01,1
+New York,Hotel room,2011-04-01,1
+New York,Hotel room,2011-06-01,3
+New York,Hotel room,2011-07-01,1
+New York,Hotel room,2011-10-01,3
+New York,Hotel room,2011-11-01,4
+New York,Hotel room,2011-12-01,1
+New York,Hotel room,2012-01-01,2
+New York,Hotel room,2012-04-01,1
+New York,Hotel room,2012-06-01,1
+New York,Hotel room,2012-09-01,1
+New York,Hotel room,2012-10-01,1
+New York,Hotel room,2012-12-01,1
+New York,Hotel room,2013-05-01,1
+New York,Hotel room,2014-05-01,2
+New York,Hotel room,2014-07-01,2
+New York,Hotel room,2014-09-01,2
+New York,Hotel room,2014-10-01,4
+New York,Hotel room,2014-11-01,4
+New York,Hotel room,2014-12-01,5
+New York,Hotel room,2015-01-01,4
+New York,Hotel room,2015-02-01,5
+New York,Hotel room,2015-03-01,4
+New York,Hotel room,2015-04-01,6
+New York,Hotel room,2015-05-01,6
+New York,Hotel room,2015-06-01,3
+New York,Hotel room,2015-07-01,7
+New York,Hotel room,2015-08-01,10
+New York,Hotel room,2015-09-01,12
+New York,Hotel room,2015-10-01,11
+New York,Hotel room,2015-11-01,8
+New York,Hotel room,2015-12-01,9
+New York,Hotel room,2016-01-01,5
+New York,Hotel room,2016-02-01,6
+New York,Hotel room,2016-03-01,14
+New York,Hotel room,2016-04-01,9
+New York,Hotel room,2016-05-01,9
+New York,Hotel room,2016-06-01,14
+New York,Hotel room,2016-07-01,9
+New York,Hotel room,2016-08-01,11
+New York,Hotel room,2016-09-01,9
+New York,Hotel room,2016-10-01,8
+New York,Hotel room,2016-11-01,3
+New York,Hotel room,2016-12-01,19
+New York,Hotel room,2017-01-01,7
+New York,Hotel room,2017-02-01,12
+New York,Hotel room,2017-03-01,16
+New York,Hotel room,2017-04-01,17
+New York,Hotel room,2017-05-01,13
+New York,Hotel room,2017-06-01,19
+New York,Hotel room,2017-07-01,25
+New York,Hotel room,2017-08-01,11
+New York,Hotel room,2017-09-01,23
+New York,Hotel room,2017-10-01,11
+New York,Hotel room,2017-11-01,19
+New York,Hotel room,2017-12-01,53
+New York,Hotel room,2018-01-01,26
+New York,Hotel room,2018-02-01,16
+New York,Hotel room,2018-03-01,28
+New York,Hotel room,2018-04-01,38
+New York,Hotel room,2018-05-01,38
+New York,Hotel room,2018-06-01,50
+New York,Hotel room,2018-07-01,58
+New York,Hotel room,2018-08-01,62
+New York,Hotel room,2018-09-01,83
+New York,Hotel room,2018-10-01,77
+New York,Hotel room,2018-11-01,69
+New York,Hotel room,2018-12-01,69
+New York,Hotel room,2019-01-01,55
+New York,Hotel room,2019-02-01,87
+New York,Hotel room,2019-03-01,103
+New York,Hotel room,2019-04-01,176
+New York,Hotel room,2019-05-01,405
+New York,Hotel room,2019-06-01,354
+New York,Hotel room,2019-07-01,480
+New York,Hotel room,2019-08-01,431
+New York,Hotel room,2019-09-01,378
+New York,Hotel room,2019-10-01,325
+New York,Hotel room,2019-11-01,365
+New York,Hotel room,2019-12-01,342
+New York,Hotel room,2020-01-01,657
+New York,Hotel room,2020-02-01,551
+New York,Hotel room,2020-03-01,358
+New York,Hotel room,2020-04-01,70
+New York,Hotel room,2020-05-01,118
+New York,Hotel room,2020-06-01,130
+New York,Hotel room,2020-07-01,433
+New York,Hotel room,2020-08-01,558
+New York,Hotel room,2020-09-01,468
+New York,Hotel room,2020-10-01,521
+New York,Hotel room,2020-11-01,410
+New York,Hotel room,2020-12-01,462
+New York,Hotel room,2021-01-01,452
+New York,Hotel room,2021-02-01,8
+New York,Private room,2009-04-01,1
+New York,Private room,2009-05-01,4
+New York,Private room,2009-06-01,2
+New York,Private room,2009-07-01,4
+New York,Private room,2009-08-01,2
+New York,Private room,2009-09-01,6
+New York,Private room,2009-10-01,12
+New York,Private room,2009-11-01,18
+New York,Private room,2009-12-01,11
+New York,Private room,2010-01-01,12
+New York,Private room,2010-02-01,6
+New York,Private room,2010-03-01,18
+New York,Private room,2010-04-01,19
+New York,Private room,2010-05-01,16
+New York,Private room,2010-06-01,19
+New York,Private room,2010-07-01,24
+New York,Private room,2010-08-01,40
+New York,Private room,2010-09-01,62
+New York,Private room,2010-10-01,67
+New York,Private room,2010-11-01,47
+New York,Private room,2010-12-01,41
+New York,Private room,2011-01-01,50
+New York,Private room,2011-02-01,23
+New York,Private room,2011-03-01,48
+New York,Private room,2011-04-01,73
+New York,Private room,2011-05-01,108
+New York,Private room,2011-06-01,125
+New York,Private room,2011-07-01,114
+New York,Private room,2011-08-01,138
+New York,Private room,2011-09-01,197
+New York,Private room,2011-10-01,213
+New York,Private room,2011-11-01,181
+New York,Private room,2011-12-01,117
+New York,Private room,2012-01-01,97
+New York,Private room,2012-02-01,61
+New York,Private room,2012-03-01,111
+New York,Private room,2012-04-01,180
+New York,Private room,2012-05-01,240
+New York,Private room,2012-06-01,241
+New York,Private room,2012-07-01,195
+New York,Private room,2012-08-01,238
+New York,Private room,2012-09-01,327
+New York,Private room,2012-10-01,395
+New York,Private room,2012-11-01,290
+New York,Private room,2012-12-01,251
+New York,Private room,2013-01-01,211
+New York,Private room,2013-02-01,104
+New York,Private room,2013-03-01,277
+New York,Private room,2013-04-01,414
+New York,Private room,2013-05-01,548
+New York,Private room,2013-06-01,453
+New York,Private room,2013-07-01,406
+New York,Private room,2013-08-01,481
+New York,Private room,2013-09-01,672
+New York,Private room,2013-10-01,740
+New York,Private room,2013-11-01,498
+New York,Private room,2013-12-01,421
+New York,Private room,2014-01-01,345
+New York,Private room,2014-02-01,185
+New York,Private room,2014-03-01,441
+New York,Private room,2014-04-01,654
+New York,Private room,2014-05-01,930
+New York,Private room,2014-06-01,861
+New York,Private room,2014-07-01,709
+New York,Private room,2014-08-01,1093
+New York,Private room,2014-09-01,1311
+New York,Private room,2014-10-01,1448
+New York,Private room,2014-11-01,972
+New York,Private room,2014-12-01,860
+New York,Private room,2015-01-01,680
+New York,Private room,2015-02-01,481
+New York,Private room,2015-03-01,812
+New York,Private room,2015-04-01,1167
+New York,Private room,2015-05-01,1970
+New York,Private room,2015-06-01,1883
+New York,Private room,2015-07-01,1744
+New York,Private room,2015-08-01,2168
+New York,Private room,2015-09-01,2830
+New York,Private room,2015-10-01,3052
+New York,Private room,2015-11-01,1972
+New York,Private room,2015-12-01,1990
+New York,Private room,2016-01-01,1623
+New York,Private room,2016-02-01,1164
+New York,Private room,2016-03-01,1905
+New York,Private room,2016-04-01,2296
+New York,Private room,2016-05-01,3483
+New York,Private room,2016-06-01,3120
+New York,Private room,2016-07-01,2973
+New York,Private room,2016-08-01,3644
+New York,Private room,2016-09-01,4678
+New York,Private room,2016-10-01,4671
+New York,Private room,2016-11-01,3487
+New York,Private room,2016-12-01,3466
+New York,Private room,2017-01-01,2705
+New York,Private room,2017-02-01,1885
+New York,Private room,2017-03-01,3197
+New York,Private room,2017-04-01,4301
+New York,Private room,2017-05-01,5520
+New York,Private room,2017-06-01,4896
+New York,Private room,2017-07-01,4998
+New York,Private room,2017-08-01,5497
+New York,Private room,2017-09-01,6861
+New York,Private room,2017-10-01,6541
+New York,Private room,2017-11-01,4688
+New York,Private room,2017-12-01,5381
+New York,Private room,2018-01-01,4171
+New York,Private room,2018-02-01,2852
+New York,Private room,2018-03-01,4985
+New York,Private room,2018-04-01,6022
+New York,Private room,2018-05-01,7809
+New York,Private room,2018-06-01,7233
+New York,Private room,2018-07-01,7281
+New York,Private room,2018-08-01,7721
+New York,Private room,2018-09-01,9270
+New York,Private room,2018-10-01,9641
+New York,Private room,2018-11-01,7410
+New York,Private room,2018-12-01,7787
+New York,Private room,2019-01-01,5678
+New York,Private room,2019-02-01,4468
+New York,Private room,2019-03-01,7264
+New York,Private room,2019-04-01,8894
+New York,Private room,2019-05-01,10936
+New York,Private room,2019-06-01,10160
+New York,Private room,2019-07-01,9230
+New York,Private room,2019-08-01,10141
+New York,Private room,2019-09-01,12590
+New York,Private room,2019-10-01,12528
+New York,Private room,2019-11-01,10233
+New York,Private room,2019-12-01,10652
+New York,Private room,2020-01-01,7803
+New York,Private room,2020-02-01,6516
+New York,Private room,2020-03-01,5045
+New York,Private room,2020-04-01,1055
+New York,Private room,2020-05-01,1307
+New York,Private room,2020-06-01,2042
+New York,Private room,2020-07-01,2921
+New York,Private room,2020-08-01,3358
+New York,Private room,2020-09-01,3446
+New York,Private room,2020-10-01,3731
+New York,Private room,2020-11-01,3583
+New York,Private room,2020-12-01,3368
+New York,Private room,2021-01-01,3742
+New York,Private room,2021-02-01,164
+New York,Shared room,2012-03-01,2
+New York,Shared room,2012-04-01,4
+New York,Shared room,2012-05-01,1
+New York,Shared room,2012-06-01,1
+New York,Shared room,2012-07-01,4
+New York,Shared room,2012-08-01,6
+New York,Shared room,2012-09-01,3
+New York,Shared room,2012-10-01,7
+New York,Shared room,2012-11-01,7
+New York,Shared room,2012-12-01,1
+New York,Shared room,2013-01-01,1
+New York,Shared room,2013-02-01,2
+New York,Shared room,2013-03-01,8
+New York,Shared room,2013-04-01,12
+New York,Shared room,2013-05-01,17
+New York,Shared room,2013-06-01,10
+New York,Shared room,2013-07-01,12
+New York,Shared room,2013-08-01,11
+New York,Shared room,2013-09-01,31
+New York,Shared room,2013-10-01,23
+New York,Shared room,2013-11-01,19
+New York,Shared room,2013-12-01,15
+New York,Shared room,2014-01-01,14
+New York,Shared room,2014-02-01,8
+New York,Shared room,2014-03-01,21
+New York,Shared room,2014-04-01,34
+New York,Shared room,2014-05-01,44
+New York,Shared room,2014-06-01,36
+New York,Shared room,2014-07-01,43
+New York,Shared room,2014-08-01,68
+New York,Shared room,2014-09-01,58
+New York,Shared room,2014-10-01,54
+New York,Shared room,2014-11-01,27
+New York,Shared room,2014-12-01,21
+New York,Shared room,2015-01-01,18
+New York,Shared room,2015-02-01,12
+New York,Shared room,2015-03-01,31
+New York,Shared room,2015-04-01,40
+New York,Shared room,2015-05-01,74
+New York,Shared room,2015-06-01,74
+New York,Shared room,2015-07-01,61
+New York,Shared room,2015-08-01,90
+New York,Shared room,2015-09-01,103
+New York,Shared room,2015-10-01,87
+New York,Shared room,2015-11-01,78
+New York,Shared room,2015-12-01,70
+New York,Shared room,2016-01-01,54
+New York,Shared room,2016-02-01,42
+New York,Shared room,2016-03-01,96
+New York,Shared room,2016-04-01,107
+New York,Shared room,2016-05-01,148
+New York,Shared room,2016-06-01,135
+New York,Shared room,2016-07-01,103
+New York,Shared room,2016-08-01,163
+New York,Shared room,2016-09-01,200
+New York,Shared room,2016-10-01,207
+New York,Shared room,2016-11-01,122
+New York,Shared room,2016-12-01,128
+New York,Shared room,2017-01-01,96
+New York,Shared room,2017-02-01,76
+New York,Shared room,2017-03-01,150
+New York,Shared room,2017-04-01,145
+New York,Shared room,2017-05-01,181
+New York,Shared room,2017-06-01,184
+New York,Shared room,2017-07-01,195
+New York,Shared room,2017-08-01,194
+New York,Shared room,2017-09-01,261
+New York,Shared room,2017-10-01,235
+New York,Shared room,2017-11-01,163
+New York,Shared room,2017-12-01,212
+New York,Shared room,2018-01-01,150
+New York,Shared room,2018-02-01,107
+New York,Shared room,2018-03-01,208
+New York,Shared room,2018-04-01,225
+New York,Shared room,2018-05-01,245
+New York,Shared room,2018-06-01,267
+New York,Shared room,2018-07-01,260
+New York,Shared room,2018-08-01,289
+New York,Shared room,2018-09-01,335
+New York,Shared room,2018-10-01,362
+New York,Shared room,2018-11-01,290
+New York,Shared room,2018-12-01,279
+New York,Shared room,2019-01-01,256
+New York,Shared room,2019-02-01,200
+New York,Shared room,2019-03-01,323
+New York,Shared room,2019-04-01,395
+New York,Shared room,2019-05-01,450
+New York,Shared room,2019-06-01,465
+New York,Shared room,2019-07-01,424
+New York,Shared room,2019-08-01,446
+New York,Shared room,2019-09-01,536
+New York,Shared room,2019-10-01,473
+New York,Shared room,2019-11-01,419
+New York,Shared room,2019-12-01,404
+New York,Shared room,2020-01-01,351
+New York,Shared room,2020-02-01,261
+New York,Shared room,2020-03-01,190
+New York,Shared room,2020-04-01,34
+New York,Shared room,2020-05-01,44
+New York,Shared room,2020-06-01,63
+New York,Shared room,2020-07-01,114
+New York,Shared room,2020-08-01,108
+New York,Shared room,2020-09-01,100
+New York,Shared room,2020-10-01,126
+New York,Shared room,2020-11-01,114
+New York,Shared room,2020-12-01,98
+New York,Shared room,2021-01-01,94
+New York,Shared room,2021-02-01,1
+Paris,Entire place,2009-06-01,1
+Paris,Entire place,2009-07-01,2
+Paris,Entire place,2009-09-01,2
+Paris,Entire place,2009-10-01,1
+Paris,Entire place,2009-11-01,1
+Paris,Entire place,2009-12-01,4
+Paris,Entire place,2010-01-01,5
+Paris,Entire place,2010-02-01,3
+Paris,Entire place,2010-03-01,8
+Paris,Entire place,2010-04-01,17
+Paris,Entire place,2010-05-01,28
+Paris,Entire place,2010-06-01,23
+Paris,Entire place,2010-07-01,29
+Paris,Entire place,2010-08-01,36
+Paris,Entire place,2010-09-01,58
+Paris,Entire place,2010-10-01,51
+Paris,Entire place,2010-11-01,35
+Paris,Entire place,2010-12-01,28
+Paris,Entire place,2011-01-01,36
+Paris,Entire place,2011-02-01,28
+Paris,Entire place,2011-03-01,59
+Paris,Entire place,2011-04-01,83
+Paris,Entire place,2011-05-01,116
+Paris,Entire place,2011-06-01,140
+Paris,Entire place,2011-07-01,124
+Paris,Entire place,2011-08-01,106
+Paris,Entire place,2011-09-01,160
+Paris,Entire place,2011-10-01,179
+Paris,Entire place,2011-11-01,156
+Paris,Entire place,2011-12-01,106
+Paris,Entire place,2012-01-01,181
+Paris,Entire place,2012-02-01,101
+Paris,Entire place,2012-03-01,166
+Paris,Entire place,2012-04-01,268
+Paris,Entire place,2012-05-01,345
+Paris,Entire place,2012-06-01,385
+Paris,Entire place,2012-07-01,522
+Paris,Entire place,2012-08-01,438
+Paris,Entire place,2012-09-01,568
+Paris,Entire place,2012-10-01,644
+Paris,Entire place,2012-11-01,448
+Paris,Entire place,2012-12-01,377
+Paris,Entire place,2013-01-01,566
+Paris,Entire place,2013-02-01,359
+Paris,Entire place,2013-03-01,590
+Paris,Entire place,2013-04-01,808
+Paris,Entire place,2013-05-01,989
+Paris,Entire place,2013-06-01,1189
+Paris,Entire place,2013-07-01,1268
+Paris,Entire place,2013-08-01,924
+Paris,Entire place,2013-09-01,1386
+Paris,Entire place,2013-10-01,1377
+Paris,Entire place,2013-11-01,986
+Paris,Entire place,2013-12-01,1055
+Paris,Entire place,2014-01-01,1246
+Paris,Entire place,2014-02-01,859
+Paris,Entire place,2014-03-01,1311
+Paris,Entire place,2014-04-01,2084
+Paris,Entire place,2014-05-01,2282
+Paris,Entire place,2014-06-01,2919
+Paris,Entire place,2014-07-01,2988
+Paris,Entire place,2014-08-01,2791
+Paris,Entire place,2014-09-01,3643
+Paris,Entire place,2014-10-01,4049
+Paris,Entire place,2014-11-01,2715
+Paris,Entire place,2014-12-01,2772
+Paris,Entire place,2015-01-01,3305
+Paris,Entire place,2015-02-01,2307
+Paris,Entire place,2015-03-01,3217
+Paris,Entire place,2015-04-01,4700
+Paris,Entire place,2015-05-01,5789
+Paris,Entire place,2015-06-01,6775
+Paris,Entire place,2015-07-01,7778
+Paris,Entire place,2015-08-01,6676
+Paris,Entire place,2015-09-01,7839
+Paris,Entire place,2015-10-01,8155
+Paris,Entire place,2015-11-01,5212
+Paris,Entire place,2015-12-01,5279
+Paris,Entire place,2016-01-01,5513
+Paris,Entire place,2016-02-01,4453
+Paris,Entire place,2016-03-01,6106
+Paris,Entire place,2016-04-01,7069
+Paris,Entire place,2016-05-01,9146
+Paris,Entire place,2016-06-01,11830
+Paris,Entire place,2016-07-01,11546
+Paris,Entire place,2016-08-01,8334
+Paris,Entire place,2016-09-01,9997
+Paris,Entire place,2016-10-01,11731
+Paris,Entire place,2016-11-01,8255
+Paris,Entire place,2016-12-01,8412
+Paris,Entire place,2017-01-01,9768
+Paris,Entire place,2017-02-01,7185
+Paris,Entire place,2017-03-01,10135
+Paris,Entire place,2017-04-01,13112
+Paris,Entire place,2017-05-01,14198
+Paris,Entire place,2017-06-01,16237
+Paris,Entire place,2017-07-01,17512
+Paris,Entire place,2017-08-01,12663
+Paris,Entire place,2017-09-01,14878
+Paris,Entire place,2017-10-01,15545
+Paris,Entire place,2017-11-01,11303
+Paris,Entire place,2017-12-01,11811
+Paris,Entire place,2018-01-01,13514
+Paris,Entire place,2018-02-01,10629
+Paris,Entire place,2018-03-01,14659
+Paris,Entire place,2018-04-01,17694
+Paris,Entire place,2018-05-01,18833
+Paris,Entire place,2018-06-01,21488
+Paris,Entire place,2018-07-01,23603
+Paris,Entire place,2018-08-01,19342
+Paris,Entire place,2018-09-01,22213
+Paris,Entire place,2018-10-01,23511
+Paris,Entire place,2018-11-01,18342
+Paris,Entire place,2018-12-01,16533
+Paris,Entire place,2019-01-01,17919
+Paris,Entire place,2019-02-01,14685
+Paris,Entire place,2019-03-01,20119
+Paris,Entire place,2019-04-01,24527
+Paris,Entire place,2019-05-01,24140
+Paris,Entire place,2019-06-01,32100
+Paris,Entire place,2019-07-01,29049
+Paris,Entire place,2019-08-01,23559
+Paris,Entire place,2019-09-01,29156
+Paris,Entire place,2019-10-01,27926
+Paris,Entire place,2019-11-01,22889
+Paris,Entire place,2019-12-01,20095
+Paris,Entire place,2020-01-01,23620
+Paris,Entire place,2020-02-01,21001
+Paris,Entire place,2020-03-01,11560
+Paris,Entire place,2020-04-01,817
+Paris,Entire place,2020-05-01,1913
+Paris,Entire place,2020-06-01,4493
+Paris,Entire place,2020-07-01,10357
+Paris,Entire place,2020-08-01,11690
+Paris,Entire place,2020-09-01,8869
+Paris,Entire place,2020-10-01,9949
+Paris,Entire place,2020-11-01,3382
+Paris,Entire place,2020-12-01,6550
+Paris,Entire place,2021-01-01,7902
+Paris,Entire place,2021-02-01,1482
+Paris,Hotel room,2011-04-01,1
+Paris,Hotel room,2012-05-01,1
+Paris,Hotel room,2013-09-01,3
+Paris,Hotel room,2013-11-01,1
+Paris,Hotel room,2013-12-01,1
+Paris,Hotel room,2014-01-01,2
+Paris,Hotel room,2014-02-01,3
+Paris,Hotel room,2014-03-01,5
+Paris,Hotel room,2014-04-01,5
+Paris,Hotel room,2014-05-01,5
+Paris,Hotel room,2014-06-01,5
+Paris,Hotel room,2014-07-01,6
+Paris,Hotel room,2014-08-01,4
+Paris,Hotel room,2014-09-01,8
+Paris,Hotel room,2014-10-01,6
+Paris,Hotel room,2014-11-01,8
+Paris,Hotel room,2014-12-01,11
+Paris,Hotel room,2015-01-01,7
+Paris,Hotel room,2015-02-01,6
+Paris,Hotel room,2015-03-01,8
+Paris,Hotel room,2015-04-01,11
+Paris,Hotel room,2015-05-01,10
+Paris,Hotel room,2015-06-01,12
+Paris,Hotel room,2015-07-01,8
+Paris,Hotel room,2015-08-01,1
+Paris,Hotel room,2015-09-01,6
+Paris,Hotel room,2015-10-01,5
+Paris,Hotel room,2015-11-01,2
+Paris,Hotel room,2015-12-01,4
+Paris,Hotel room,2016-01-01,7
+Paris,Hotel room,2016-02-01,2
+Paris,Hotel room,2016-03-01,4
+Paris,Hotel room,2016-04-01,6
+Paris,Hotel room,2016-05-01,12
+Paris,Hotel room,2016-06-01,24
+Paris,Hotel room,2016-07-01,39
+Paris,Hotel room,2016-08-01,35
+Paris,Hotel room,2016-09-01,47
+Paris,Hotel room,2016-10-01,74
+Paris,Hotel room,2016-11-01,54
+Paris,Hotel room,2016-12-01,73
+Paris,Hotel room,2017-01-01,68
+Paris,Hotel room,2017-02-01,104
+Paris,Hotel room,2017-03-01,99
+Paris,Hotel room,2017-04-01,104
+Paris,Hotel room,2017-05-01,120
+Paris,Hotel room,2017-06-01,131
+Paris,Hotel room,2017-07-01,161
+Paris,Hotel room,2017-08-01,142
+Paris,Hotel room,2017-09-01,148
+Paris,Hotel room,2017-10-01,155
+Paris,Hotel room,2017-11-01,113
+Paris,Hotel room,2017-12-01,154
+Paris,Hotel room,2018-01-01,158
+Paris,Hotel room,2018-02-01,129
+Paris,Hotel room,2018-03-01,190
+Paris,Hotel room,2018-04-01,233
+Paris,Hotel room,2018-05-01,291
+Paris,Hotel room,2018-06-01,371
+Paris,Hotel room,2018-07-01,460
+Paris,Hotel room,2018-08-01,459
+Paris,Hotel room,2018-09-01,577
+Paris,Hotel room,2018-10-01,715
+Paris,Hotel room,2018-11-01,710
+Paris,Hotel room,2018-12-01,724
+Paris,Hotel room,2019-01-01,881
+Paris,Hotel room,2019-02-01,740
+Paris,Hotel room,2019-03-01,988
+Paris,Hotel room,2019-04-01,1007
+Paris,Hotel room,2019-05-01,977
+Paris,Hotel room,2019-06-01,887
+Paris,Hotel room,2019-07-01,1197
+Paris,Hotel room,2019-08-01,1569
+Paris,Hotel room,2019-09-01,939
+Paris,Hotel room,2019-10-01,1152
+Paris,Hotel room,2019-11-01,1365
+Paris,Hotel room,2019-12-01,1368
+Paris,Hotel room,2020-01-01,1288
+Paris,Hotel room,2020-02-01,1203
+Paris,Hotel room,2020-03-01,750
+Paris,Hotel room,2020-04-01,4
+Paris,Hotel room,2020-05-01,69
+Paris,Hotel room,2020-06-01,342
+Paris,Hotel room,2020-07-01,808
+Paris,Hotel room,2020-08-01,874
+Paris,Hotel room,2020-09-01,1013
+Paris,Hotel room,2020-10-01,1063
+Paris,Hotel room,2020-11-01,231
+Paris,Hotel room,2020-12-01,567
+Paris,Hotel room,2021-01-01,787
+Paris,Hotel room,2021-02-01,129
+Paris,Private room,2010-02-01,1
+Paris,Private room,2010-04-01,1
+Paris,Private room,2010-05-01,5
+Paris,Private room,2010-06-01,3
+Paris,Private room,2010-07-01,8
+Paris,Private room,2010-08-01,3
+Paris,Private room,2010-09-01,13
+Paris,Private room,2010-10-01,11
+Paris,Private room,2010-11-01,8
+Paris,Private room,2010-12-01,7
+Paris,Private room,2011-01-01,4
+Paris,Private room,2011-02-01,7
+Paris,Private room,2011-03-01,13
+Paris,Private room,2011-04-01,11
+Paris,Private room,2011-05-01,9
+Paris,Private room,2011-06-01,14
+Paris,Private room,2011-07-01,16
+Paris,Private room,2011-08-01,12
+Paris,Private room,2011-09-01,29
+Paris,Private room,2011-10-01,43
+Paris,Private room,2011-11-01,24
+Paris,Private room,2011-12-01,25
+Paris,Private room,2012-01-01,18
+Paris,Private room,2012-02-01,25
+Paris,Private room,2012-03-01,36
+Paris,Private room,2012-04-01,57
+Paris,Private room,2012-05-01,52
+Paris,Private room,2012-06-01,78
+Paris,Private room,2012-07-01,80
+Paris,Private room,2012-08-01,56
+Paris,Private room,2012-09-01,107
+Paris,Private room,2012-10-01,99
+Paris,Private room,2012-11-01,69
+Paris,Private room,2012-12-01,65
+Paris,Private room,2013-01-01,87
+Paris,Private room,2013-02-01,68
+Paris,Private room,2013-03-01,108
+Paris,Private room,2013-04-01,138
+Paris,Private room,2013-05-01,164
+Paris,Private room,2013-06-01,243
+Paris,Private room,2013-07-01,209
+Paris,Private room,2013-08-01,168
+Paris,Private room,2013-09-01,267
+Paris,Private room,2013-10-01,263
+Paris,Private room,2013-11-01,206
+Paris,Private room,2013-12-01,209
+Paris,Private room,2014-01-01,215
+Paris,Private room,2014-02-01,214
+Paris,Private room,2014-03-01,264
+Paris,Private room,2014-04-01,315
+Paris,Private room,2014-05-01,412
+Paris,Private room,2014-06-01,528
+Paris,Private room,2014-07-01,462
+Paris,Private room,2014-08-01,414
+Paris,Private room,2014-09-01,677
+Paris,Private room,2014-10-01,740
+Paris,Private room,2014-11-01,590
+Paris,Private room,2014-12-01,543
+Paris,Private room,2015-01-01,550
+Paris,Private room,2015-02-01,477
+Paris,Private room,2015-03-01,691
+Paris,Private room,2015-04-01,929
+Paris,Private room,2015-05-01,1135
+Paris,Private room,2015-06-01,1384
+Paris,Private room,2015-07-01,1262
+Paris,Private room,2015-08-01,975
+Paris,Private room,2015-09-01,1547
+Paris,Private room,2015-10-01,1571
+Paris,Private room,2015-11-01,1107
+Paris,Private room,2015-12-01,1011
+Paris,Private room,2016-01-01,1011
+Paris,Private room,2016-02-01,896
+Paris,Private room,2016-03-01,1198
+Paris,Private room,2016-04-01,1297
+Paris,Private room,2016-05-01,1782
+Paris,Private room,2016-06-01,2368
+Paris,Private room,2016-07-01,1930
+Paris,Private room,2016-08-01,1270
+Paris,Private room,2016-09-01,2073
+Paris,Private room,2016-10-01,2348
+Paris,Private room,2016-11-01,1686
+Paris,Private room,2016-12-01,1581
+Paris,Private room,2017-01-01,1726
+Paris,Private room,2017-02-01,1489
+Paris,Private room,2017-03-01,2101
+Paris,Private room,2017-04-01,2140
+Paris,Private room,2017-05-01,2652
+Paris,Private room,2017-06-01,3135
+Paris,Private room,2017-07-01,2723
+Paris,Private room,2017-08-01,1606
+Paris,Private room,2017-09-01,2867
+Paris,Private room,2017-10-01,3032
+Paris,Private room,2017-11-01,2440
+Paris,Private room,2017-12-01,2139
+Paris,Private room,2018-01-01,2312
+Paris,Private room,2018-02-01,2071
+Paris,Private room,2018-03-01,3032
+Paris,Private room,2018-04-01,3042
+Paris,Private room,2018-05-01,3442
+Paris,Private room,2018-06-01,4305
+Paris,Private room,2018-07-01,3543
+Paris,Private room,2018-08-01,2326
+Paris,Private room,2018-09-01,4092
+Paris,Private room,2018-10-01,4260
+Paris,Private room,2018-11-01,3498
+Paris,Private room,2018-12-01,2804
+Paris,Private room,2019-01-01,2987
+Paris,Private room,2019-02-01,2879
+Paris,Private room,2019-03-01,3858
+Paris,Private room,2019-04-01,4276
+Paris,Private room,2019-05-01,4394
+Paris,Private room,2019-06-01,5475
+Paris,Private room,2019-07-01,4138
+Paris,Private room,2019-08-01,2762
+Paris,Private room,2019-09-01,5226
+Paris,Private room,2019-10-01,5286
+Paris,Private room,2019-11-01,4388
+Paris,Private room,2019-12-01,3368
+Paris,Private room,2020-01-01,3835
+Paris,Private room,2020-02-01,3709
+Paris,Private room,2020-03-01,1983
+Paris,Private room,2020-04-01,59
+Paris,Private room,2020-05-01,151
+Paris,Private room,2020-06-01,598
+Paris,Private room,2020-07-01,1298
+Paris,Private room,2020-08-01,1195
+Paris,Private room,2020-09-01,1613
+Paris,Private room,2020-10-01,1522
+Paris,Private room,2020-11-01,397
+Paris,Private room,2020-12-01,836
+Paris,Private room,2021-01-01,1132
+Paris,Private room,2021-02-01,158
+Paris,Shared room,2012-04-01,2
+Paris,Shared room,2012-05-01,3
+Paris,Shared room,2012-06-01,4
+Paris,Shared room,2012-08-01,4
+Paris,Shared room,2012-09-01,7
+Paris,Shared room,2012-10-01,6
+Paris,Shared room,2012-11-01,8
+Paris,Shared room,2012-12-01,6
+Paris,Shared room,2013-01-01,7
+Paris,Shared room,2013-02-01,2
+Paris,Shared room,2013-03-01,6
+Paris,Shared room,2013-04-01,7
+Paris,Shared room,2013-05-01,9
+Paris,Shared room,2013-06-01,13
+Paris,Shared room,2013-07-01,15
+Paris,Shared room,2013-08-01,13
+Paris,Shared room,2013-09-01,13
+Paris,Shared room,2013-10-01,17
+Paris,Shared room,2013-11-01,8
+Paris,Shared room,2013-12-01,17
+Paris,Shared room,2014-01-01,12
+Paris,Shared room,2014-02-01,12
+Paris,Shared room,2014-03-01,15
+Paris,Shared room,2014-04-01,12
+Paris,Shared room,2014-05-01,15
+Paris,Shared room,2014-06-01,24
+Paris,Shared room,2014-07-01,26
+Paris,Shared room,2014-08-01,11
+Paris,Shared room,2014-09-01,18
+Paris,Shared room,2014-10-01,25
+Paris,Shared room,2014-11-01,15
+Paris,Shared room,2014-12-01,27
+Paris,Shared room,2015-01-01,22
+Paris,Shared room,2015-02-01,12
+Paris,Shared room,2015-03-01,24
+Paris,Shared room,2015-04-01,33
+Paris,Shared room,2015-05-01,34
+Paris,Shared room,2015-06-01,58
+Paris,Shared room,2015-07-01,71
+Paris,Shared room,2015-08-01,41
+Paris,Shared room,2015-09-01,57
+Paris,Shared room,2015-10-01,36
+Paris,Shared room,2015-11-01,38
+Paris,Shared room,2015-12-01,35
+Paris,Shared room,2016-01-01,33
+Paris,Shared room,2016-02-01,29
+Paris,Shared room,2016-03-01,55
+Paris,Shared room,2016-04-01,52
+Paris,Shared room,2016-05-01,77
+Paris,Shared room,2016-06-01,108
+Paris,Shared room,2016-07-01,84
+Paris,Shared room,2016-08-01,40
+Paris,Shared room,2016-09-01,97
+Paris,Shared room,2016-10-01,87
+Paris,Shared room,2016-11-01,55
+Paris,Shared room,2016-12-01,61
+Paris,Shared room,2017-01-01,62
+Paris,Shared room,2017-02-01,42
+Paris,Shared room,2017-03-01,61
+Paris,Shared room,2017-04-01,63
+Paris,Shared room,2017-05-01,89
+Paris,Shared room,2017-06-01,112
+Paris,Shared room,2017-07-01,101
+Paris,Shared room,2017-08-01,39
+Paris,Shared room,2017-09-01,98
+Paris,Shared room,2017-10-01,97
+Paris,Shared room,2017-11-01,62
+Paris,Shared room,2017-12-01,53
+Paris,Shared room,2018-01-01,57
+Paris,Shared room,2018-02-01,70
+Paris,Shared room,2018-03-01,112
+Paris,Shared room,2018-04-01,101
+Paris,Shared room,2018-05-01,124
+Paris,Shared room,2018-06-01,156
+Paris,Shared room,2018-07-01,144
+Paris,Shared room,2018-08-01,108
+Paris,Shared room,2018-09-01,187
+Paris,Shared room,2018-10-01,214
+Paris,Shared room,2018-11-01,193
+Paris,Shared room,2018-12-01,174
+Paris,Shared room,2019-01-01,154
+Paris,Shared room,2019-02-01,145
+Paris,Shared room,2019-03-01,227
+Paris,Shared room,2019-04-01,253
+Paris,Shared room,2019-05-01,221
+Paris,Shared room,2019-06-01,312
+Paris,Shared room,2019-07-01,221
+Paris,Shared room,2019-08-01,219
+Paris,Shared room,2019-09-01,375
+Paris,Shared room,2019-10-01,393
+Paris,Shared room,2019-11-01,303
+Paris,Shared room,2019-12-01,294
+Paris,Shared room,2020-01-01,312
+Paris,Shared room,2020-02-01,268
+Paris,Shared room,2020-03-01,128
+Paris,Shared room,2020-05-01,1
+Paris,Shared room,2020-06-01,26
+Paris,Shared room,2020-07-01,76
+Paris,Shared room,2020-08-01,82
+Paris,Shared room,2020-09-01,183
+Paris,Shared room,2020-10-01,108
+Paris,Shared room,2020-11-01,9
+Paris,Shared room,2020-12-01,19
+Paris,Shared room,2021-01-01,15
+Paris,Shared room,2021-02-01,3
+Rio de Janeiro,Entire place,2010-06-01,1
+Rio de Janeiro,Entire place,2010-07-01,2
+Rio de Janeiro,Entire place,2010-08-01,3
+Rio de Janeiro,Entire place,2010-09-01,6
+Rio de Janeiro,Entire place,2010-10-01,5
+Rio de Janeiro,Entire place,2010-11-01,6
+Rio de Janeiro,Entire place,2010-12-01,7
+Rio de Janeiro,Entire place,2011-01-01,6
+Rio de Janeiro,Entire place,2011-02-01,5
+Rio de Janeiro,Entire place,2011-03-01,13
+Rio de Janeiro,Entire place,2011-04-01,10
+Rio de Janeiro,Entire place,2011-05-01,12
+Rio de Janeiro,Entire place,2011-06-01,11
+Rio de Janeiro,Entire place,2011-07-01,19
+Rio de Janeiro,Entire place,2011-08-01,25
+Rio de Janeiro,Entire place,2011-09-01,37
+Rio de Janeiro,Entire place,2011-10-01,40
+Rio de Janeiro,Entire place,2011-11-01,61
+Rio de Janeiro,Entire place,2011-12-01,51
+Rio de Janeiro,Entire place,2012-01-01,83
+Rio de Janeiro,Entire place,2012-02-01,93
+Rio de Janeiro,Entire place,2012-03-01,95
+Rio de Janeiro,Entire place,2012-04-01,89
+Rio de Janeiro,Entire place,2012-05-01,84
+Rio de Janeiro,Entire place,2012-06-01,115
+Rio de Janeiro,Entire place,2012-07-01,89
+Rio de Janeiro,Entire place,2012-08-01,94
+Rio de Janeiro,Entire place,2012-09-01,97
+Rio de Janeiro,Entire place,2012-10-01,141
+Rio de Janeiro,Entire place,2012-11-01,185
+Rio de Janeiro,Entire place,2012-12-01,158
+Rio de Janeiro,Entire place,2013-01-01,279
+Rio de Janeiro,Entire place,2013-02-01,266
+Rio de Janeiro,Entire place,2013-03-01,273
+Rio de Janeiro,Entire place,2013-04-01,252
+Rio de Janeiro,Entire place,2013-05-01,185
+Rio de Janeiro,Entire place,2013-06-01,217
+Rio de Janeiro,Entire place,2013-07-01,307
+Rio de Janeiro,Entire place,2013-08-01,313
+Rio de Janeiro,Entire place,2013-09-01,335
+Rio de Janeiro,Entire place,2013-10-01,327
+Rio de Janeiro,Entire place,2013-11-01,352
+Rio de Janeiro,Entire place,2013-12-01,329
+Rio de Janeiro,Entire place,2014-01-01,517
+Rio de Janeiro,Entire place,2014-02-01,382
+Rio de Janeiro,Entire place,2014-03-01,593
+Rio de Janeiro,Entire place,2014-04-01,470
+Rio de Janeiro,Entire place,2014-05-01,298
+Rio de Janeiro,Entire place,2014-06-01,1007
+Rio de Janeiro,Entire place,2014-07-01,1133
+Rio de Janeiro,Entire place,2014-08-01,505
+Rio de Janeiro,Entire place,2014-09-01,501
+Rio de Janeiro,Entire place,2014-10-01,565
+Rio de Janeiro,Entire place,2014-11-01,704
+Rio de Janeiro,Entire place,2014-12-01,591
+Rio de Janeiro,Entire place,2015-01-01,1104
+Rio de Janeiro,Entire place,2015-02-01,1036
+Rio de Janeiro,Entire place,2015-03-01,929
+Rio de Janeiro,Entire place,2015-04-01,928
+Rio de Janeiro,Entire place,2015-05-01,874
+Rio de Janeiro,Entire place,2015-06-01,784
+Rio de Janeiro,Entire place,2015-07-01,1042
+Rio de Janeiro,Entire place,2015-08-01,1133
+Rio de Janeiro,Entire place,2015-09-01,1408
+Rio de Janeiro,Entire place,2015-10-01,1170
+Rio de Janeiro,Entire place,2015-11-01,1292
+Rio de Janeiro,Entire place,2015-12-01,1271
+Rio de Janeiro,Entire place,2016-01-01,2241
+Rio de Janeiro,Entire place,2016-02-01,2261
+Rio de Janeiro,Entire place,2016-03-01,1801
+Rio de Janeiro,Entire place,2016-04-01,1634
+Rio de Janeiro,Entire place,2016-05-01,1486
+Rio de Janeiro,Entire place,2016-06-01,1146
+Rio de Janeiro,Entire place,2016-07-01,1482
+Rio de Janeiro,Entire place,2016-08-01,4387
+Rio de Janeiro,Entire place,2016-09-01,1774
+Rio de Janeiro,Entire place,2016-10-01,1915
+Rio de Janeiro,Entire place,2016-11-01,1919
+Rio de Janeiro,Entire place,2016-12-01,1603
+Rio de Janeiro,Entire place,2017-01-01,3596
+Rio de Janeiro,Entire place,2017-02-01,2469
+Rio de Janeiro,Entire place,2017-03-01,3207
+Rio de Janeiro,Entire place,2017-04-01,2574
+Rio de Janeiro,Entire place,2017-05-01,2051
+Rio de Janeiro,Entire place,2017-06-01,1835
+Rio de Janeiro,Entire place,2017-07-01,2337
+Rio de Janeiro,Entire place,2017-08-01,2098
+Rio de Janeiro,Entire place,2017-09-01,4389
+Rio de Janeiro,Entire place,2017-10-01,2544
+Rio de Janeiro,Entire place,2017-11-01,2407
+Rio de Janeiro,Entire place,2017-12-01,2321
+Rio de Janeiro,Entire place,2018-01-01,5011
+Rio de Janeiro,Entire place,2018-02-01,4186
+Rio de Janeiro,Entire place,2018-03-01,3249
+Rio de Janeiro,Entire place,2018-04-01,2792
+Rio de Janeiro,Entire place,2018-05-01,2349
+Rio de Janeiro,Entire place,2018-06-01,2255
+Rio de Janeiro,Entire place,2018-07-01,3052
+Rio de Janeiro,Entire place,2018-08-01,3060
+Rio de Janeiro,Entire place,2018-09-01,3280
+Rio de Janeiro,Entire place,2018-10-01,3464
+Rio de Janeiro,Entire place,2018-11-01,4027
+Rio de Janeiro,Entire place,2018-12-01,3778
+Rio de Janeiro,Entire place,2019-01-01,7383
+Rio de Janeiro,Entire place,2019-02-01,5060
+Rio de Janeiro,Entire place,2019-03-01,6693
+Rio de Janeiro,Entire place,2019-04-01,5078
+Rio de Janeiro,Entire place,2019-05-01,3868
+Rio de Janeiro,Entire place,2019-06-01,5241
+Rio de Janeiro,Entire place,2019-07-01,5692
+Rio de Janeiro,Entire place,2019-08-01,4620
+Rio de Janeiro,Entire place,2019-09-01,6430
+Rio de Janeiro,Entire place,2019-10-01,9123
+Rio de Janeiro,Entire place,2019-11-01,6707
+Rio de Janeiro,Entire place,2019-12-01,6140
+Rio de Janeiro,Entire place,2020-01-01,11272
+Rio de Janeiro,Entire place,2020-02-01,9725
+Rio de Janeiro,Entire place,2020-03-01,5753
+Rio de Janeiro,Entire place,2020-04-01,761
+Rio de Janeiro,Entire place,2020-05-01,779
+Rio de Janeiro,Entire place,2020-06-01,1222
+Rio de Janeiro,Entire place,2020-07-01,1864
+Rio de Janeiro,Entire place,2020-08-01,2864
+Rio de Janeiro,Entire place,2020-09-01,4410
+Rio de Janeiro,Entire place,2020-10-01,5691
+Rio de Janeiro,Entire place,2020-11-01,6662
+Rio de Janeiro,Entire place,2020-12-01,6059
+Rio de Janeiro,Entire place,2021-01-01,10081
+Rio de Janeiro,Entire place,2021-02-01,4525
+Rio de Janeiro,Hotel room,2014-05-01,1
+Rio de Janeiro,Hotel room,2014-06-01,1
+Rio de Janeiro,Hotel room,2014-07-01,5
+Rio de Janeiro,Hotel room,2014-08-01,1
+Rio de Janeiro,Hotel room,2014-10-01,2
+Rio de Janeiro,Hotel room,2014-11-01,5
+Rio de Janeiro,Hotel room,2014-12-01,2
+Rio de Janeiro,Hotel room,2015-01-01,2
+Rio de Janeiro,Hotel room,2015-02-01,2
+Rio de Janeiro,Hotel room,2015-03-01,2
+Rio de Janeiro,Hotel room,2015-04-01,2
+Rio de Janeiro,Hotel room,2015-05-01,2
+Rio de Janeiro,Hotel room,2015-06-01,3
+Rio de Janeiro,Hotel room,2015-07-01,4
+Rio de Janeiro,Hotel room,2015-08-01,6
+Rio de Janeiro,Hotel room,2015-09-01,3
+Rio de Janeiro,Hotel room,2015-10-01,4
+Rio de Janeiro,Hotel room,2015-11-01,4
+Rio de Janeiro,Hotel room,2015-12-01,2
+Rio de Janeiro,Hotel room,2016-01-01,6
+Rio de Janeiro,Hotel room,2016-02-01,8
+Rio de Janeiro,Hotel room,2016-03-01,8
+Rio de Janeiro,Hotel room,2016-04-01,9
+Rio de Janeiro,Hotel room,2016-05-01,7
+Rio de Janeiro,Hotel room,2016-06-01,2
+Rio de Janeiro,Hotel room,2016-07-01,13
+Rio de Janeiro,Hotel room,2016-08-01,23
+Rio de Janeiro,Hotel room,2016-09-01,18
+Rio de Janeiro,Hotel room,2016-10-01,27
+Rio de Janeiro,Hotel room,2016-11-01,29
+Rio de Janeiro,Hotel room,2016-12-01,19
+Rio de Janeiro,Hotel room,2017-01-01,26
+Rio de Janeiro,Hotel room,2017-02-01,20
+Rio de Janeiro,Hotel room,2017-03-01,23
+Rio de Janeiro,Hotel room,2017-04-01,21
+Rio de Janeiro,Hotel room,2017-05-01,15
+Rio de Janeiro,Hotel room,2017-06-01,25
+Rio de Janeiro,Hotel room,2017-07-01,33
+Rio de Janeiro,Hotel room,2017-08-01,29
+Rio de Janeiro,Hotel room,2017-09-01,36
+Rio de Janeiro,Hotel room,2017-10-01,19
+Rio de Janeiro,Hotel room,2017-11-01,19
+Rio de Janeiro,Hotel room,2017-12-01,21
+Rio de Janeiro,Hotel room,2018-01-01,40
+Rio de Janeiro,Hotel room,2018-02-01,31
+Rio de Janeiro,Hotel room,2018-03-01,36
+Rio de Janeiro,Hotel room,2018-04-01,34
+Rio de Janeiro,Hotel room,2018-05-01,49
+Rio de Janeiro,Hotel room,2018-06-01,34
+Rio de Janeiro,Hotel room,2018-07-01,46
+Rio de Janeiro,Hotel room,2018-08-01,37
+Rio de Janeiro,Hotel room,2018-09-01,48
+Rio de Janeiro,Hotel room,2018-10-01,42
+Rio de Janeiro,Hotel room,2018-11-01,50
+Rio de Janeiro,Hotel room,2018-12-01,44
+Rio de Janeiro,Hotel room,2019-01-01,46
+Rio de Janeiro,Hotel room,2019-02-01,40
+Rio de Janeiro,Hotel room,2019-03-01,58
+Rio de Janeiro,Hotel room,2019-04-01,65
+Rio de Janeiro,Hotel room,2019-05-01,59
+Rio de Janeiro,Hotel room,2019-06-01,60
+Rio de Janeiro,Hotel room,2019-07-01,63
+Rio de Janeiro,Hotel room,2019-08-01,67
+Rio de Janeiro,Hotel room,2019-09-01,85
+Rio de Janeiro,Hotel room,2019-10-01,94
+Rio de Janeiro,Hotel room,2019-11-01,56
+Rio de Janeiro,Hotel room,2019-12-01,62
+Rio de Janeiro,Hotel room,2020-01-01,64
+Rio de Janeiro,Hotel room,2020-02-01,54
+Rio de Janeiro,Hotel room,2020-03-01,45
+Rio de Janeiro,Hotel room,2020-04-01,1
+Rio de Janeiro,Hotel room,2020-05-01,4
+Rio de Janeiro,Hotel room,2020-06-01,6
+Rio de Janeiro,Hotel room,2020-07-01,9
+Rio de Janeiro,Hotel room,2020-08-01,26
+Rio de Janeiro,Hotel room,2020-09-01,28
+Rio de Janeiro,Hotel room,2020-10-01,35
+Rio de Janeiro,Hotel room,2020-11-01,42
+Rio de Janeiro,Hotel room,2020-12-01,37
+Rio de Janeiro,Hotel room,2021-01-01,60
+Rio de Janeiro,Hotel room,2021-02-01,27
+Rio de Janeiro,Private room,2011-01-01,1
+Rio de Janeiro,Private room,2011-03-01,2
+Rio de Janeiro,Private room,2011-04-01,1
+Rio de Janeiro,Private room,2011-06-01,1
+Rio de Janeiro,Private room,2011-07-01,2
+Rio de Janeiro,Private room,2011-08-01,3
+Rio de Janeiro,Private room,2011-09-01,9
+Rio de Janeiro,Private room,2011-10-01,6
+Rio de Janeiro,Private room,2011-11-01,8
+Rio de Janeiro,Private room,2011-12-01,6
+Rio de Janeiro,Private room,2012-01-01,14
+Rio de Janeiro,Private room,2012-02-01,33
+Rio de Janeiro,Private room,2012-03-01,26
+Rio de Janeiro,Private room,2012-04-01,22
+Rio de Janeiro,Private room,2012-05-01,20
+Rio de Janeiro,Private room,2012-06-01,30
+Rio de Janeiro,Private room,2012-07-01,35
+Rio de Janeiro,Private room,2012-08-01,37
+Rio de Janeiro,Private room,2012-09-01,31
+Rio de Janeiro,Private room,2012-10-01,44
+Rio de Janeiro,Private room,2012-11-01,58
+Rio de Janeiro,Private room,2012-12-01,32
+Rio de Janeiro,Private room,2013-01-01,87
+Rio de Janeiro,Private room,2013-02-01,106
+Rio de Janeiro,Private room,2013-03-01,66
+Rio de Janeiro,Private room,2013-04-01,62
+Rio de Janeiro,Private room,2013-05-01,36
+Rio de Janeiro,Private room,2013-06-01,51
+Rio de Janeiro,Private room,2013-07-01,53
+Rio de Janeiro,Private room,2013-08-01,59
+Rio de Janeiro,Private room,2013-09-01,76
+Rio de Janeiro,Private room,2013-10-01,69
+Rio de Janeiro,Private room,2013-11-01,104
+Rio de Janeiro,Private room,2013-12-01,78
+Rio de Janeiro,Private room,2014-01-01,150
+Rio de Janeiro,Private room,2014-02-01,87
+Rio de Janeiro,Private room,2014-03-01,163
+Rio de Janeiro,Private room,2014-04-01,88
+Rio de Janeiro,Private room,2014-05-01,79
+Rio de Janeiro,Private room,2014-06-01,321
+Rio de Janeiro,Private room,2014-07-01,350
+Rio de Janeiro,Private room,2014-08-01,117
+Rio de Janeiro,Private room,2014-09-01,109
+Rio de Janeiro,Private room,2014-10-01,125
+Rio de Janeiro,Private room,2014-11-01,133
+Rio de Janeiro,Private room,2014-12-01,118
+Rio de Janeiro,Private room,2015-01-01,250
+Rio de Janeiro,Private room,2015-02-01,263
+Rio de Janeiro,Private room,2015-03-01,169
+Rio de Janeiro,Private room,2015-04-01,168
+Rio de Janeiro,Private room,2015-05-01,177
+Rio de Janeiro,Private room,2015-06-01,170
+Rio de Janeiro,Private room,2015-07-01,194
+Rio de Janeiro,Private room,2015-08-01,256
+Rio de Janeiro,Private room,2015-09-01,317
+Rio de Janeiro,Private room,2015-10-01,236
+Rio de Janeiro,Private room,2015-11-01,226
+Rio de Janeiro,Private room,2015-12-01,245
+Rio de Janeiro,Private room,2016-01-01,526
+Rio de Janeiro,Private room,2016-02-01,579
+Rio de Janeiro,Private room,2016-03-01,341
+Rio de Janeiro,Private room,2016-04-01,337
+Rio de Janeiro,Private room,2016-05-01,326
+Rio de Janeiro,Private room,2016-06-01,273
+Rio de Janeiro,Private room,2016-07-01,341
+Rio de Janeiro,Private room,2016-08-01,1545
+Rio de Janeiro,Private room,2016-09-01,388
+Rio de Janeiro,Private room,2016-10-01,388
+Rio de Janeiro,Private room,2016-11-01,423
+Rio de Janeiro,Private room,2016-12-01,354
+Rio de Janeiro,Private room,2017-01-01,754
+Rio de Janeiro,Private room,2017-02-01,617
+Rio de Janeiro,Private room,2017-03-01,708
+Rio de Janeiro,Private room,2017-04-01,492
+Rio de Janeiro,Private room,2017-05-01,387
+Rio de Janeiro,Private room,2017-06-01,380
+Rio de Janeiro,Private room,2017-07-01,445
+Rio de Janeiro,Private room,2017-08-01,473
+Rio de Janeiro,Private room,2017-09-01,1260
+Rio de Janeiro,Private room,2017-10-01,532
+Rio de Janeiro,Private room,2017-11-01,534
+Rio de Janeiro,Private room,2017-12-01,491
+Rio de Janeiro,Private room,2018-01-01,1119
+Rio de Janeiro,Private room,2018-02-01,999
+Rio de Janeiro,Private room,2018-03-01,706
+Rio de Janeiro,Private room,2018-04-01,597
+Rio de Janeiro,Private room,2018-05-01,488
+Rio de Janeiro,Private room,2018-06-01,507
+Rio de Janeiro,Private room,2018-07-01,573
+Rio de Janeiro,Private room,2018-08-01,619
+Rio de Janeiro,Private room,2018-09-01,638
+Rio de Janeiro,Private room,2018-10-01,656
+Rio de Janeiro,Private room,2018-11-01,890
+Rio de Janeiro,Private room,2018-12-01,820
+Rio de Janeiro,Private room,2019-01-01,1631
+Rio de Janeiro,Private room,2019-02-01,946
+Rio de Janeiro,Private room,2019-03-01,1756
+Rio de Janeiro,Private room,2019-04-01,953
+Rio de Janeiro,Private room,2019-05-01,784
+Rio de Janeiro,Private room,2019-06-01,954
+Rio de Janeiro,Private room,2019-07-01,1076
+Rio de Janeiro,Private room,2019-08-01,966
+Rio de Janeiro,Private room,2019-09-01,1521
+Rio de Janeiro,Private room,2019-10-01,2587
+Rio de Janeiro,Private room,2019-11-01,1475
+Rio de Janeiro,Private room,2019-12-01,1263
+Rio de Janeiro,Private room,2020-01-01,2579
+Rio de Janeiro,Private room,2020-02-01,2467
+Rio de Janeiro,Private room,2020-03-01,1084
+Rio de Janeiro,Private room,2020-04-01,66
+Rio de Janeiro,Private room,2020-05-01,46
+Rio de Janeiro,Private room,2020-06-01,72
+Rio de Janeiro,Private room,2020-07-01,135
+Rio de Janeiro,Private room,2020-08-01,246
+Rio de Janeiro,Private room,2020-09-01,483
+Rio de Janeiro,Private room,2020-10-01,649
+Rio de Janeiro,Private room,2020-11-01,822
+Rio de Janeiro,Private room,2020-12-01,729
+Rio de Janeiro,Private room,2021-01-01,1447
+Rio de Janeiro,Private room,2021-02-01,674
+Rio de Janeiro,Shared room,2013-02-01,1
+Rio de Janeiro,Shared room,2013-07-01,1
+Rio de Janeiro,Shared room,2013-08-01,2
+Rio de Janeiro,Shared room,2013-09-01,4
+Rio de Janeiro,Shared room,2013-10-01,3
+Rio de Janeiro,Shared room,2013-11-01,4
+Rio de Janeiro,Shared room,2013-12-01,2
+Rio de Janeiro,Shared room,2014-01-01,5
+Rio de Janeiro,Shared room,2014-03-01,2
+Rio de Janeiro,Shared room,2014-04-01,1
+Rio de Janeiro,Shared room,2014-06-01,18
+Rio de Janeiro,Shared room,2014-07-01,15
+Rio de Janeiro,Shared room,2014-08-01,6
+Rio de Janeiro,Shared room,2014-09-01,5
+Rio de Janeiro,Shared room,2014-10-01,1
+Rio de Janeiro,Shared room,2014-11-01,3
+Rio de Janeiro,Shared room,2014-12-01,2
+Rio de Janeiro,Shared room,2015-01-01,6
+Rio de Janeiro,Shared room,2015-02-01,9
+Rio de Janeiro,Shared room,2015-03-01,4
+Rio de Janeiro,Shared room,2015-04-01,3
+Rio de Janeiro,Shared room,2015-05-01,1
+Rio de Janeiro,Shared room,2015-06-01,1
+Rio de Janeiro,Shared room,2015-07-01,3
+Rio de Janeiro,Shared room,2015-08-01,6
+Rio de Janeiro,Shared room,2015-09-01,12
+Rio de Janeiro,Shared room,2015-10-01,4
+Rio de Janeiro,Shared room,2015-11-01,6
+Rio de Janeiro,Shared room,2015-12-01,4
+Rio de Janeiro,Shared room,2016-01-01,22
+Rio de Janeiro,Shared room,2016-02-01,32
+Rio de Janeiro,Shared room,2016-03-01,12
+Rio de Janeiro,Shared room,2016-04-01,7
+Rio de Janeiro,Shared room,2016-05-01,11
+Rio de Janeiro,Shared room,2016-06-01,7
+Rio de Janeiro,Shared room,2016-07-01,10
+Rio de Janeiro,Shared room,2016-08-01,81
+Rio de Janeiro,Shared room,2016-09-01,10
+Rio de Janeiro,Shared room,2016-10-01,7
+Rio de Janeiro,Shared room,2016-11-01,8
+Rio de Janeiro,Shared room,2016-12-01,12
+Rio de Janeiro,Shared room,2017-01-01,20
+Rio de Janeiro,Shared room,2017-02-01,13
+Rio de Janeiro,Shared room,2017-03-01,16
+Rio de Janeiro,Shared room,2017-04-01,3
+Rio de Janeiro,Shared room,2017-05-01,5
+Rio de Janeiro,Shared room,2017-06-01,3
+Rio de Janeiro,Shared room,2017-07-01,5
+Rio de Janeiro,Shared room,2017-08-01,4
+Rio de Janeiro,Shared room,2017-09-01,38
+Rio de Janeiro,Shared room,2017-10-01,5
+Rio de Janeiro,Shared room,2017-11-01,10
+Rio de Janeiro,Shared room,2017-12-01,10
+Rio de Janeiro,Shared room,2018-01-01,33
+Rio de Janeiro,Shared room,2018-02-01,25
+Rio de Janeiro,Shared room,2018-03-01,11
+Rio de Janeiro,Shared room,2018-04-01,8
+Rio de Janeiro,Shared room,2018-05-01,2
+Rio de Janeiro,Shared room,2018-06-01,8
+Rio de Janeiro,Shared room,2018-07-01,8
+Rio de Janeiro,Shared room,2018-08-01,10
+Rio de Janeiro,Shared room,2018-09-01,10
+Rio de Janeiro,Shared room,2018-10-01,8
+Rio de Janeiro,Shared room,2018-11-01,14
+Rio de Janeiro,Shared room,2018-12-01,19
+Rio de Janeiro,Shared room,2019-01-01,47
+Rio de Janeiro,Shared room,2019-02-01,16
+Rio de Janeiro,Shared room,2019-03-01,39
+Rio de Janeiro,Shared room,2019-04-01,16
+Rio de Janeiro,Shared room,2019-05-01,11
+Rio de Janeiro,Shared room,2019-06-01,23
+Rio de Janeiro,Shared room,2019-07-01,12
+Rio de Janeiro,Shared room,2019-08-01,17
+Rio de Janeiro,Shared room,2019-09-01,47
+Rio de Janeiro,Shared room,2019-10-01,120
+Rio de Janeiro,Shared room,2019-11-01,33
+Rio de Janeiro,Shared room,2019-12-01,35
+Rio de Janeiro,Shared room,2020-01-01,100
+Rio de Janeiro,Shared room,2020-02-01,82
+Rio de Janeiro,Shared room,2020-03-01,23
+Rio de Janeiro,Shared room,2020-04-01,1
+Rio de Janeiro,Shared room,2020-05-01,1
+Rio de Janeiro,Shared room,2020-08-01,4
+Rio de Janeiro,Shared room,2020-09-01,4
+Rio de Janeiro,Shared room,2020-10-01,11
+Rio de Janeiro,Shared room,2020-11-01,12
+Rio de Janeiro,Shared room,2020-12-01,21
+Rio de Janeiro,Shared room,2021-01-01,48
+Rio de Janeiro,Shared room,2021-02-01,23
+Rome,Entire place,2010-04-01,1
+Rome,Entire place,2010-05-01,2
+Rome,Entire place,2010-07-01,1
+Rome,Entire place,2010-08-01,2
+Rome,Entire place,2010-09-01,6
+Rome,Entire place,2010-10-01,7
+Rome,Entire place,2010-11-01,8
+Rome,Entire place,2010-12-01,5
+Rome,Entire place,2011-01-01,6
+Rome,Entire place,2011-02-01,5
+Rome,Entire place,2011-03-01,11
+Rome,Entire place,2011-04-01,31
+Rome,Entire place,2011-05-01,48
+Rome,Entire place,2011-06-01,62
+Rome,Entire place,2011-07-01,54
+Rome,Entire place,2011-08-01,47
+Rome,Entire place,2011-09-01,92
+Rome,Entire place,2011-10-01,101
+Rome,Entire place,2011-11-01,72
+Rome,Entire place,2011-12-01,51
+Rome,Entire place,2012-01-01,76
+Rome,Entire place,2012-02-01,61
+Rome,Entire place,2012-03-01,88
+Rome,Entire place,2012-04-01,187
+Rome,Entire place,2012-05-01,294
+Rome,Entire place,2012-06-01,298
+Rome,Entire place,2012-07-01,262
+Rome,Entire place,2012-08-01,209
+Rome,Entire place,2012-09-01,418
+Rome,Entire place,2012-10-01,447
+Rome,Entire place,2012-11-01,248
+Rome,Entire place,2012-12-01,188
+Rome,Entire place,2013-01-01,279
+Rome,Entire place,2013-02-01,192
+Rome,Entire place,2013-03-01,428
+Rome,Entire place,2013-04-01,729
+Rome,Entire place,2013-05-01,999
+Rome,Entire place,2013-06-01,918
+Rome,Entire place,2013-07-01,937
+Rome,Entire place,2013-08-01,755
+Rome,Entire place,2013-09-01,1216
+Rome,Entire place,2013-10-01,1362
+Rome,Entire place,2013-11-01,774
+Rome,Entire place,2013-12-01,599
+Rome,Entire place,2014-01-01,811
+Rome,Entire place,2014-02-01,652
+Rome,Entire place,2014-03-01,1161
+Rome,Entire place,2014-04-01,1828
+Rome,Entire place,2014-05-01,2306
+Rome,Entire place,2014-06-01,2321
+Rome,Entire place,2014-07-01,2274
+Rome,Entire place,2014-08-01,2021
+Rome,Entire place,2014-09-01,2903
+Rome,Entire place,2014-10-01,3241
+Rome,Entire place,2014-11-01,1940
+Rome,Entire place,2014-12-01,1638
+Rome,Entire place,2015-01-01,1977
+Rome,Entire place,2015-02-01,1819
+Rome,Entire place,2015-03-01,2830
+Rome,Entire place,2015-04-01,4382
+Rome,Entire place,2015-05-01,5872
+Rome,Entire place,2015-06-01,5855
+Rome,Entire place,2015-07-01,5802
+Rome,Entire place,2015-08-01,4854
+Rome,Entire place,2015-09-01,6775
+Rome,Entire place,2015-10-01,7296
+Rome,Entire place,2015-11-01,3911
+Rome,Entire place,2015-12-01,3413
+Rome,Entire place,2016-01-01,4004
+Rome,Entire place,2016-02-01,4143
+Rome,Entire place,2016-03-01,5631
+Rome,Entire place,2016-04-01,8812
+Rome,Entire place,2016-05-01,10657
+Rome,Entire place,2016-06-01,10171
+Rome,Entire place,2016-07-01,10470
+Rome,Entire place,2016-08-01,8995
+Rome,Entire place,2016-09-01,11750
+Rome,Entire place,2016-10-01,12487
+Rome,Entire place,2016-11-01,7155
+Rome,Entire place,2016-12-01,5767
+Rome,Entire place,2017-01-01,7011
+Rome,Entire place,2017-02-01,6517
+Rome,Entire place,2017-03-01,8687
+Rome,Entire place,2017-04-01,13687
+Rome,Entire place,2017-05-01,16186
+Rome,Entire place,2017-06-01,15217
+Rome,Entire place,2017-07-01,14922
+Rome,Entire place,2017-08-01,11826
+Rome,Entire place,2017-09-01,15284
+Rome,Entire place,2017-10-01,15629
+Rome,Entire place,2017-11-01,8966
+Rome,Entire place,2017-12-01,7850
+Rome,Entire place,2018-01-01,9397
+Rome,Entire place,2018-02-01,8956
+Rome,Entire place,2018-03-01,12412
+Rome,Entire place,2018-04-01,17831
+Rome,Entire place,2018-05-01,20128
+Rome,Entire place,2018-06-01,20251
+Rome,Entire place,2018-07-01,19300
+Rome,Entire place,2018-08-01,15713
+Rome,Entire place,2018-09-01,20425
+Rome,Entire place,2018-10-01,22213
+Rome,Entire place,2018-11-01,13435
+Rome,Entire place,2018-12-01,11012
+Rome,Entire place,2019-01-01,12481
+Rome,Entire place,2019-02-01,12433
+Rome,Entire place,2019-03-01,17397
+Rome,Entire place,2019-04-01,23853
+Rome,Entire place,2019-05-01,26913
+Rome,Entire place,2019-06-01,27932
+Rome,Entire place,2019-07-01,25244
+Rome,Entire place,2019-08-01,20499
+Rome,Entire place,2019-09-01,27137
+Rome,Entire place,2019-10-01,28453
+Rome,Entire place,2019-11-01,17048
+Rome,Entire place,2019-12-01,13915
+Rome,Entire place,2020-01-01,15996
+Rome,Entire place,2020-02-01,15230
+Rome,Entire place,2020-03-01,3864
+Rome,Entire place,2020-04-01,213
+Rome,Entire place,2020-05-01,366
+Rome,Entire place,2020-06-01,2011
+Rome,Entire place,2020-07-01,4977
+Rome,Entire place,2020-08-01,7521
+Rome,Entire place,2020-09-01,6525
+Rome,Entire place,2020-10-01,5540
+Rome,Entire place,2020-11-01,1669
+Rome,Entire place,2020-12-01,1473
+Rome,Entire place,2021-01-01,1402
+Rome,Entire place,2021-02-01,281
+Rome,Hotel room,2011-07-01,2
+Rome,Hotel room,2011-09-01,1
+Rome,Hotel room,2011-10-01,4
+Rome,Hotel room,2012-01-01,3
+Rome,Hotel room,2012-02-01,2
+Rome,Hotel room,2012-03-01,1
+Rome,Hotel room,2012-04-01,5
+Rome,Hotel room,2012-05-01,2
+Rome,Hotel room,2012-06-01,6
+Rome,Hotel room,2012-07-01,9
+Rome,Hotel room,2012-08-01,14
+Rome,Hotel room,2012-09-01,20
+Rome,Hotel room,2012-10-01,17
+Rome,Hotel room,2012-11-01,6
+Rome,Hotel room,2012-12-01,3
+Rome,Hotel room,2013-01-01,3
+Rome,Hotel room,2013-02-01,1
+Rome,Hotel room,2013-03-01,8
+Rome,Hotel room,2013-04-01,18
+Rome,Hotel room,2013-05-01,37
+Rome,Hotel room,2013-06-01,36
+Rome,Hotel room,2013-07-01,27
+Rome,Hotel room,2013-08-01,14
+Rome,Hotel room,2013-09-01,42
+Rome,Hotel room,2013-10-01,36
+Rome,Hotel room,2013-11-01,12
+Rome,Hotel room,2013-12-01,16
+Rome,Hotel room,2014-01-01,9
+Rome,Hotel room,2014-02-01,10
+Rome,Hotel room,2014-03-01,23
+Rome,Hotel room,2014-04-01,60
+Rome,Hotel room,2014-05-01,78
+Rome,Hotel room,2014-06-01,75
+Rome,Hotel room,2014-07-01,66
+Rome,Hotel room,2014-08-01,64
+Rome,Hotel room,2014-09-01,80
+Rome,Hotel room,2014-10-01,99
+Rome,Hotel room,2014-11-01,42
+Rome,Hotel room,2014-12-01,34
+Rome,Hotel room,2015-01-01,40
+Rome,Hotel room,2015-02-01,38
+Rome,Hotel room,2015-03-01,66
+Rome,Hotel room,2015-04-01,133
+Rome,Hotel room,2015-05-01,183
+Rome,Hotel room,2015-06-01,178
+Rome,Hotel room,2015-07-01,217
+Rome,Hotel room,2015-08-01,193
+Rome,Hotel room,2015-09-01,224
+Rome,Hotel room,2015-10-01,201
+Rome,Hotel room,2015-11-01,110
+Rome,Hotel room,2015-12-01,117
+Rome,Hotel room,2016-01-01,153
+Rome,Hotel room,2016-02-01,150
+Rome,Hotel room,2016-03-01,200
+Rome,Hotel room,2016-04-01,247
+Rome,Hotel room,2016-05-01,334
+Rome,Hotel room,2016-06-01,359
+Rome,Hotel room,2016-07-01,434
+Rome,Hotel room,2016-08-01,376
+Rome,Hotel room,2016-09-01,440
+Rome,Hotel room,2016-10-01,424
+Rome,Hotel room,2016-11-01,262
+Rome,Hotel room,2016-12-01,249
+Rome,Hotel room,2017-01-01,288
+Rome,Hotel room,2017-02-01,256
+Rome,Hotel room,2017-03-01,317
+Rome,Hotel room,2017-04-01,393
+Rome,Hotel room,2017-05-01,462
+Rome,Hotel room,2017-06-01,520
+Rome,Hotel room,2017-07-01,556
+Rome,Hotel room,2017-08-01,525
+Rome,Hotel room,2017-09-01,517
+Rome,Hotel room,2017-10-01,494
+Rome,Hotel room,2017-11-01,307
+Rome,Hotel room,2017-12-01,267
+Rome,Hotel room,2018-01-01,331
+Rome,Hotel room,2018-02-01,346
+Rome,Hotel room,2018-03-01,425
+Rome,Hotel room,2018-04-01,534
+Rome,Hotel room,2018-05-01,628
+Rome,Hotel room,2018-06-01,708
+Rome,Hotel room,2018-07-01,727
+Rome,Hotel room,2018-08-01,651
+Rome,Hotel room,2018-09-01,681
+Rome,Hotel room,2018-10-01,695
+Rome,Hotel room,2018-11-01,455
+Rome,Hotel room,2018-12-01,419
+Rome,Hotel room,2019-01-01,466
+Rome,Hotel room,2019-02-01,484
+Rome,Hotel room,2019-03-01,560
+Rome,Hotel room,2019-04-01,801
+Rome,Hotel room,2019-05-01,944
+Rome,Hotel room,2019-06-01,1054
+Rome,Hotel room,2019-07-01,1123
+Rome,Hotel room,2019-08-01,1156
+Rome,Hotel room,2019-09-01,1169
+Rome,Hotel room,2019-10-01,1077
+Rome,Hotel room,2019-11-01,799
+Rome,Hotel room,2019-12-01,781
+Rome,Hotel room,2020-01-01,814
+Rome,Hotel room,2020-02-01,779
+Rome,Hotel room,2020-03-01,177
+Rome,Hotel room,2020-04-01,1
+Rome,Hotel room,2020-05-01,6
+Rome,Hotel room,2020-06-01,114
+Rome,Hotel room,2020-07-01,312
+Rome,Hotel room,2020-08-01,490
+Rome,Hotel room,2020-09-01,383
+Rome,Hotel room,2020-10-01,251
+Rome,Hotel room,2020-11-01,61
+Rome,Hotel room,2020-12-01,58
+Rome,Hotel room,2021-01-01,45
+Rome,Hotel room,2021-02-01,12
+Rome,Private room,2008-11-01,2
+Rome,Private room,2009-01-01,1
+Rome,Private room,2009-02-01,1
+Rome,Private room,2009-04-01,1
+Rome,Private room,2009-06-01,1
+Rome,Private room,2009-07-01,4
+Rome,Private room,2009-09-01,1
+Rome,Private room,2009-12-01,1
+Rome,Private room,2010-01-01,1
+Rome,Private room,2010-02-01,1
+Rome,Private room,2010-04-01,1
+Rome,Private room,2010-05-01,2
+Rome,Private room,2010-06-01,2
+Rome,Private room,2010-07-01,2
+Rome,Private room,2010-08-01,8
+Rome,Private room,2010-09-01,10
+Rome,Private room,2010-10-01,5
+Rome,Private room,2010-11-01,3
+Rome,Private room,2010-12-01,1
+Rome,Private room,2011-01-01,3
+Rome,Private room,2011-02-01,2
+Rome,Private room,2011-03-01,6
+Rome,Private room,2011-04-01,10
+Rome,Private room,2011-05-01,29
+Rome,Private room,2011-06-01,26
+Rome,Private room,2011-07-01,20
+Rome,Private room,2011-08-01,20
+Rome,Private room,2011-09-01,31
+Rome,Private room,2011-10-01,51
+Rome,Private room,2011-11-01,24
+Rome,Private room,2011-12-01,16
+Rome,Private room,2012-01-01,26
+Rome,Private room,2012-02-01,14
+Rome,Private room,2012-03-01,35
+Rome,Private room,2012-04-01,100
+Rome,Private room,2012-05-01,147
+Rome,Private room,2012-06-01,148
+Rome,Private room,2012-07-01,147
+Rome,Private room,2012-08-01,90
+Rome,Private room,2012-09-01,181
+Rome,Private room,2012-10-01,183
+Rome,Private room,2012-11-01,78
+Rome,Private room,2012-12-01,52
+Rome,Private room,2013-01-01,83
+Rome,Private room,2013-02-01,53
+Rome,Private room,2013-03-01,119
+Rome,Private room,2013-04-01,272
+Rome,Private room,2013-05-01,377
+Rome,Private room,2013-06-01,344
+Rome,Private room,2013-07-01,301
+Rome,Private room,2013-08-01,178
+Rome,Private room,2013-09-01,380
+Rome,Private room,2013-10-01,415
+Rome,Private room,2013-11-01,194
+Rome,Private room,2013-12-01,148
+Rome,Private room,2014-01-01,198
+Rome,Private room,2014-02-01,132
+Rome,Private room,2014-03-01,276
+Rome,Private room,2014-04-01,677
+Rome,Private room,2014-05-01,805
+Rome,Private room,2014-06-01,838
+Rome,Private room,2014-07-01,725
+Rome,Private room,2014-08-01,645
+Rome,Private room,2014-09-01,960
+Rome,Private room,2014-10-01,1063
+Rome,Private room,2014-11-01,492
+Rome,Private room,2014-12-01,353
+Rome,Private room,2015-01-01,480
+Rome,Private room,2015-02-01,398
+Rome,Private room,2015-03-01,737
+Rome,Private room,2015-04-01,1345
+Rome,Private room,2015-05-01,2019
+Rome,Private room,2015-06-01,2135
+Rome,Private room,2015-07-01,1902
+Rome,Private room,2015-08-01,1404
+Rome,Private room,2015-09-01,2281
+Rome,Private room,2015-10-01,2330
+Rome,Private room,2015-11-01,1038
+Rome,Private room,2015-12-01,785
+Rome,Private room,2016-01-01,1062
+Rome,Private room,2016-02-01,1096
+Rome,Private room,2016-03-01,1564
+Rome,Private room,2016-04-01,2590
+Rome,Private room,2016-05-01,3483
+Rome,Private room,2016-06-01,3425
+Rome,Private room,2016-07-01,3347
+Rome,Private room,2016-08-01,2715
+Rome,Private room,2016-09-01,3724
+Rome,Private room,2016-10-01,3852
+Rome,Private room,2016-11-01,1999
+Rome,Private room,2016-12-01,1593
+Rome,Private room,2017-01-01,1914
+Rome,Private room,2017-02-01,1713
+Rome,Private room,2017-03-01,2516
+Rome,Private room,2017-04-01,4147
+Rome,Private room,2017-05-01,5036
+Rome,Private room,2017-06-01,4644
+Rome,Private room,2017-07-01,4368
+Rome,Private room,2017-08-01,3540
+Rome,Private room,2017-09-01,4767
+Rome,Private room,2017-10-01,4513
+Rome,Private room,2017-11-01,2373
+Rome,Private room,2017-12-01,1971
+Rome,Private room,2018-01-01,2495
+Rome,Private room,2018-02-01,2381
+Rome,Private room,2018-03-01,3374
+Rome,Private room,2018-04-01,5086
+Rome,Private room,2018-05-01,5940
+Rome,Private room,2018-06-01,5823
+Rome,Private room,2018-07-01,5305
+Rome,Private room,2018-08-01,4124
+Rome,Private room,2018-09-01,5699
+Rome,Private room,2018-10-01,5761
+Rome,Private room,2018-11-01,3148
+Rome,Private room,2018-12-01,2626
+Rome,Private room,2019-01-01,3160
+Rome,Private room,2019-02-01,3075
+Rome,Private room,2019-03-01,4203
+Rome,Private room,2019-04-01,6306
+Rome,Private room,2019-05-01,7382
+Rome,Private room,2019-06-01,7790
+Rome,Private room,2019-07-01,6103
+Rome,Private room,2019-08-01,4889
+Rome,Private room,2019-09-01,7401
+Rome,Private room,2019-10-01,7775
+Rome,Private room,2019-11-01,4344
+Rome,Private room,2019-12-01,3671
+Rome,Private room,2020-01-01,4245
+Rome,Private room,2020-02-01,3921
+Rome,Private room,2020-03-01,940
+Rome,Private room,2020-04-01,45
+Rome,Private room,2020-05-01,72
+Rome,Private room,2020-06-01,417
+Rome,Private room,2020-07-01,1263
+Rome,Private room,2020-08-01,1875
+Rome,Private room,2020-09-01,1671
+Rome,Private room,2020-10-01,1348
+Rome,Private room,2020-11-01,385
+Rome,Private room,2020-12-01,293
+Rome,Private room,2021-01-01,277
+Rome,Private room,2021-02-01,61
+Rome,Shared room,2012-07-01,2
+Rome,Shared room,2012-08-01,5
+Rome,Shared room,2012-09-01,2
+Rome,Shared room,2012-10-01,1
+Rome,Shared room,2012-12-01,1
+Rome,Shared room,2013-01-01,1
+Rome,Shared room,2013-03-01,2
+Rome,Shared room,2013-04-01,2
+Rome,Shared room,2013-05-01,7
+Rome,Shared room,2013-06-01,4
+Rome,Shared room,2013-07-01,5
+Rome,Shared room,2013-08-01,3
+Rome,Shared room,2013-09-01,1
+Rome,Shared room,2013-12-01,1
+Rome,Shared room,2014-01-01,2
+Rome,Shared room,2014-02-01,2
+Rome,Shared room,2014-04-01,4
+Rome,Shared room,2014-05-01,6
+Rome,Shared room,2014-06-01,10
+Rome,Shared room,2014-07-01,6
+Rome,Shared room,2014-08-01,7
+Rome,Shared room,2014-09-01,7
+Rome,Shared room,2014-10-01,13
+Rome,Shared room,2014-12-01,5
+Rome,Shared room,2015-01-01,2
+Rome,Shared room,2015-03-01,2
+Rome,Shared room,2015-04-01,6
+Rome,Shared room,2015-05-01,10
+Rome,Shared room,2015-06-01,13
+Rome,Shared room,2015-07-01,14
+Rome,Shared room,2015-08-01,10
+Rome,Shared room,2015-09-01,7
+Rome,Shared room,2015-10-01,8
+Rome,Shared room,2015-11-01,1
+Rome,Shared room,2015-12-01,5
+Rome,Shared room,2016-01-01,1
+Rome,Shared room,2016-02-01,6
+Rome,Shared room,2016-03-01,6
+Rome,Shared room,2016-04-01,9
+Rome,Shared room,2016-05-01,18
+Rome,Shared room,2016-06-01,28
+Rome,Shared room,2016-07-01,23
+Rome,Shared room,2016-08-01,16
+Rome,Shared room,2016-09-01,19
+Rome,Shared room,2016-10-01,12
+Rome,Shared room,2016-11-01,10
+Rome,Shared room,2016-12-01,12
+Rome,Shared room,2017-01-01,8
+Rome,Shared room,2017-02-01,12
+Rome,Shared room,2017-03-01,21
+Rome,Shared room,2017-04-01,16
+Rome,Shared room,2017-05-01,27
+Rome,Shared room,2017-06-01,19
+Rome,Shared room,2017-07-01,39
+Rome,Shared room,2017-08-01,55
+Rome,Shared room,2017-09-01,57
+Rome,Shared room,2017-10-01,71
+Rome,Shared room,2017-11-01,45
+Rome,Shared room,2017-12-01,47
+Rome,Shared room,2018-01-01,37
+Rome,Shared room,2018-02-01,17
+Rome,Shared room,2018-03-01,26
+Rome,Shared room,2018-04-01,58
+Rome,Shared room,2018-05-01,62
+Rome,Shared room,2018-06-01,67
+Rome,Shared room,2018-07-01,65
+Rome,Shared room,2018-08-01,47
+Rome,Shared room,2018-09-01,68
+Rome,Shared room,2018-10-01,73
+Rome,Shared room,2018-11-01,53
+Rome,Shared room,2018-12-01,44
+Rome,Shared room,2019-01-01,64
+Rome,Shared room,2019-02-01,59
+Rome,Shared room,2019-03-01,78
+Rome,Shared room,2019-04-01,129
+Rome,Shared room,2019-05-01,112
+Rome,Shared room,2019-06-01,130
+Rome,Shared room,2019-07-01,127
+Rome,Shared room,2019-08-01,107
+Rome,Shared room,2019-09-01,123
+Rome,Shared room,2019-10-01,143
+Rome,Shared room,2019-11-01,87
+Rome,Shared room,2019-12-01,65
+Rome,Shared room,2020-01-01,84
+Rome,Shared room,2020-02-01,90
+Rome,Shared room,2020-03-01,16
+Rome,Shared room,2020-04-01,1
+Rome,Shared room,2020-05-01,1
+Rome,Shared room,2020-06-01,8
+Rome,Shared room,2020-07-01,14
+Rome,Shared room,2020-08-01,29
+Rome,Shared room,2020-09-01,35
+Rome,Shared room,2020-10-01,17
+Rome,Shared room,2020-11-01,10
+Rome,Shared room,2020-12-01,2
+Rome,Shared room,2021-01-01,3
+Sydney,Entire place,2010-10-01,2
+Sydney,Entire place,2010-11-01,1
+Sydney,Entire place,2010-12-01,1
+Sydney,Entire place,2011-01-01,3
+Sydney,Entire place,2011-02-01,4
+Sydney,Entire place,2011-03-01,4
+Sydney,Entire place,2011-04-01,12
+Sydney,Entire place,2011-05-01,7
+Sydney,Entire place,2011-06-01,3
+Sydney,Entire place,2011-07-01,7
+Sydney,Entire place,2011-08-01,4
+Sydney,Entire place,2011-09-01,11
+Sydney,Entire place,2011-10-01,5
+Sydney,Entire place,2011-11-01,12
+Sydney,Entire place,2011-12-01,10
+Sydney,Entire place,2012-01-01,24
+Sydney,Entire place,2012-02-01,12
+Sydney,Entire place,2012-03-01,14
+Sydney,Entire place,2012-04-01,18
+Sydney,Entire place,2012-05-01,22
+Sydney,Entire place,2012-06-01,23
+Sydney,Entire place,2012-07-01,24
+Sydney,Entire place,2012-08-01,29
+Sydney,Entire place,2012-09-01,38
+Sydney,Entire place,2012-10-01,55
+Sydney,Entire place,2012-11-01,59
+Sydney,Entire place,2012-12-01,66
+Sydney,Entire place,2013-01-01,124
+Sydney,Entire place,2013-02-01,71
+Sydney,Entire place,2013-03-01,117
+Sydney,Entire place,2013-04-01,71
+Sydney,Entire place,2013-05-01,65
+Sydney,Entire place,2013-06-01,68
+Sydney,Entire place,2013-07-01,96
+Sydney,Entire place,2013-08-01,128
+Sydney,Entire place,2013-09-01,136
+Sydney,Entire place,2013-10-01,219
+Sydney,Entire place,2013-11-01,197
+Sydney,Entire place,2013-12-01,239
+Sydney,Entire place,2014-01-01,416
+Sydney,Entire place,2014-02-01,311
+Sydney,Entire place,2014-03-01,364
+Sydney,Entire place,2014-04-01,334
+Sydney,Entire place,2014-05-01,207
+Sydney,Entire place,2014-06-01,245
+Sydney,Entire place,2014-07-01,309
+Sydney,Entire place,2014-08-01,421
+Sydney,Entire place,2014-09-01,420
+Sydney,Entire place,2014-10-01,571
+Sydney,Entire place,2014-11-01,655
+Sydney,Entire place,2014-12-01,656
+Sydney,Entire place,2015-01-01,1055
+Sydney,Entire place,2015-02-01,799
+Sydney,Entire place,2015-03-01,1005
+Sydney,Entire place,2015-04-01,862
+Sydney,Entire place,2015-05-01,720
+Sydney,Entire place,2015-06-01,787
+Sydney,Entire place,2015-07-01,912
+Sydney,Entire place,2015-08-01,1141
+Sydney,Entire place,2015-09-01,1081
+Sydney,Entire place,2015-10-01,1493
+Sydney,Entire place,2015-11-01,1531
+Sydney,Entire place,2015-12-01,1746
+Sydney,Entire place,2016-01-01,2699
+Sydney,Entire place,2016-02-01,2154
+Sydney,Entire place,2016-03-01,2241
+Sydney,Entire place,2016-04-01,1906
+Sydney,Entire place,2016-05-01,1731
+Sydney,Entire place,2016-06-01,1540
+Sydney,Entire place,2016-07-01,2107
+Sydney,Entire place,2016-08-01,2301
+Sydney,Entire place,2016-09-01,2465
+Sydney,Entire place,2016-10-01,3302
+Sydney,Entire place,2016-11-01,3330
+Sydney,Entire place,2016-12-01,3348
+Sydney,Entire place,2017-01-01,4409
+Sydney,Entire place,2017-02-01,3725
+Sydney,Entire place,2017-03-01,4252
+Sydney,Entire place,2017-04-01,4072
+Sydney,Entire place,2017-05-01,3032
+Sydney,Entire place,2017-06-01,3031
+Sydney,Entire place,2017-07-01,3856
+Sydney,Entire place,2017-08-01,3626
+Sydney,Entire place,2017-09-01,4061
+Sydney,Entire place,2017-10-01,5102
+Sydney,Entire place,2017-11-01,5376
+Sydney,Entire place,2017-12-01,5392
+Sydney,Entire place,2018-01-01,7032
+Sydney,Entire place,2018-02-01,6009
+Sydney,Entire place,2018-03-01,6857
+Sydney,Entire place,2018-04-01,5760
+Sydney,Entire place,2018-05-01,4520
+Sydney,Entire place,2018-06-01,4957
+Sydney,Entire place,2018-07-01,5571
+Sydney,Entire place,2018-08-01,5824
+Sydney,Entire place,2018-09-01,6098
+Sydney,Entire place,2018-10-01,7658
+Sydney,Entire place,2018-11-01,8435
+Sydney,Entire place,2018-12-01,8238
+Sydney,Entire place,2019-01-01,9653
+Sydney,Entire place,2019-02-01,8599
+Sydney,Entire place,2019-03-01,9350
+Sydney,Entire place,2019-04-01,8416
+Sydney,Entire place,2019-05-01,6934
+Sydney,Entire place,2019-06-01,6828
+Sydney,Entire place,2019-07-01,7895
+Sydney,Entire place,2019-08-01,8391
+Sydney,Entire place,2019-09-01,8482
+Sydney,Entire place,2019-10-01,10731
+Sydney,Entire place,2019-11-01,11211
+Sydney,Entire place,2019-12-01,10757
+Sydney,Entire place,2020-01-01,12688
+Sydney,Entire place,2020-02-01,10491
+Sydney,Entire place,2020-03-01,7492
+Sydney,Entire place,2020-04-01,1582
+Sydney,Entire place,2020-05-01,1917
+Sydney,Entire place,2020-06-01,3685
+Sydney,Entire place,2020-07-01,4975
+Sydney,Entire place,2020-08-01,3519
+Sydney,Entire place,2020-09-01,3840
+Sydney,Entire place,2020-10-01,5695
+Sydney,Entire place,2020-11-01,5897
+Sydney,Entire place,2020-12-01,6605
+Sydney,Entire place,2021-01-01,5125
+Sydney,Entire place,2021-02-01,796
+Sydney,Hotel room,2014-03-01,1
+Sydney,Hotel room,2014-06-01,1
+Sydney,Hotel room,2014-08-01,1
+Sydney,Hotel room,2014-09-01,1
+Sydney,Hotel room,2014-12-01,1
+Sydney,Hotel room,2015-02-01,1
+Sydney,Hotel room,2015-03-01,2
+Sydney,Hotel room,2015-04-01,1
+Sydney,Hotel room,2015-05-01,1
+Sydney,Hotel room,2015-10-01,1
+Sydney,Hotel room,2016-01-01,1
+Sydney,Hotel room,2016-02-01,2
+Sydney,Hotel room,2016-03-01,4
+Sydney,Hotel room,2016-04-01,2
+Sydney,Hotel room,2016-05-01,3
+Sydney,Hotel room,2016-06-01,2
+Sydney,Hotel room,2016-07-01,2
+Sydney,Hotel room,2016-08-01,2
+Sydney,Hotel room,2016-09-01,3
+Sydney,Hotel room,2016-10-01,1
+Sydney,Hotel room,2016-11-01,6
+Sydney,Hotel room,2016-12-01,3
+Sydney,Hotel room,2017-01-01,2
+Sydney,Hotel room,2017-03-01,4
+Sydney,Hotel room,2017-06-01,2
+Sydney,Hotel room,2017-07-01,1
+Sydney,Hotel room,2017-08-01,2
+Sydney,Hotel room,2017-09-01,2
+Sydney,Hotel room,2017-10-01,3
+Sydney,Hotel room,2017-11-01,2
+Sydney,Hotel room,2017-12-01,1
+Sydney,Hotel room,2018-01-01,1
+Sydney,Hotel room,2018-02-01,1
+Sydney,Hotel room,2018-03-01,9
+Sydney,Hotel room,2018-04-01,7
+Sydney,Hotel room,2018-05-01,12
+Sydney,Hotel room,2018-06-01,10
+Sydney,Hotel room,2018-07-01,9
+Sydney,Hotel room,2018-08-01,26
+Sydney,Hotel room,2018-09-01,34
+Sydney,Hotel room,2018-10-01,46
+Sydney,Hotel room,2018-11-01,52
+Sydney,Hotel room,2018-12-01,41
+Sydney,Hotel room,2019-01-01,51
+Sydney,Hotel room,2019-02-01,75
+Sydney,Hotel room,2019-03-01,121
+Sydney,Hotel room,2019-04-01,149
+Sydney,Hotel room,2019-05-01,155
+Sydney,Hotel room,2019-06-01,132
+Sydney,Hotel room,2019-07-01,146
+Sydney,Hotel room,2019-08-01,141
+Sydney,Hotel room,2019-09-01,148
+Sydney,Hotel room,2019-10-01,191
+Sydney,Hotel room,2019-11-01,217
+Sydney,Hotel room,2019-12-01,179
+Sydney,Hotel room,2020-01-01,214
+Sydney,Hotel room,2020-02-01,178
+Sydney,Hotel room,2020-03-01,150
+Sydney,Hotel room,2020-04-01,34
+Sydney,Hotel room,2020-05-01,65
+Sydney,Hotel room,2020-06-01,94
+Sydney,Hotel room,2020-07-01,121
+Sydney,Hotel room,2020-08-01,91
+Sydney,Hotel room,2020-09-01,107
+Sydney,Hotel room,2020-10-01,196
+Sydney,Hotel room,2020-11-01,203
+Sydney,Hotel room,2020-12-01,206
+Sydney,Hotel room,2021-01-01,63
+Sydney,Hotel room,2021-02-01,31
+Sydney,Private room,2009-12-01,1
+Sydney,Private room,2010-03-01,1
+Sydney,Private room,2010-05-01,1
+Sydney,Private room,2010-07-01,1
+Sydney,Private room,2010-08-01,2
+Sydney,Private room,2010-09-01,3
+Sydney,Private room,2010-10-01,2
+Sydney,Private room,2010-11-01,5
+Sydney,Private room,2010-12-01,6
+Sydney,Private room,2011-01-01,4
+Sydney,Private room,2011-02-01,5
+Sydney,Private room,2011-03-01,14
+Sydney,Private room,2011-04-01,16
+Sydney,Private room,2011-05-01,8
+Sydney,Private room,2011-06-01,9
+Sydney,Private room,2011-07-01,10
+Sydney,Private room,2011-08-01,15
+Sydney,Private room,2011-09-01,13
+Sydney,Private room,2011-10-01,16
+Sydney,Private room,2011-11-01,22
+Sydney,Private room,2011-12-01,16
+Sydney,Private room,2012-01-01,24
+Sydney,Private room,2012-02-01,19
+Sydney,Private room,2012-03-01,26
+Sydney,Private room,2012-04-01,20
+Sydney,Private room,2012-05-01,20
+Sydney,Private room,2012-06-01,22
+Sydney,Private room,2012-07-01,25
+Sydney,Private room,2012-08-01,31
+Sydney,Private room,2012-09-01,19
+Sydney,Private room,2012-10-01,39
+Sydney,Private room,2012-11-01,46
+Sydney,Private room,2012-12-01,40
+Sydney,Private room,2013-01-01,62
+Sydney,Private room,2013-02-01,51
+Sydney,Private room,2013-03-01,68
+Sydney,Private room,2013-04-01,34
+Sydney,Private room,2013-05-01,33
+Sydney,Private room,2013-06-01,28
+Sydney,Private room,2013-07-01,54
+Sydney,Private room,2013-08-01,37
+Sydney,Private room,2013-09-01,52
+Sydney,Private room,2013-10-01,105
+Sydney,Private room,2013-11-01,120
+Sydney,Private room,2013-12-01,105
+Sydney,Private room,2014-01-01,165
+Sydney,Private room,2014-02-01,153
+Sydney,Private room,2014-03-01,157
+Sydney,Private room,2014-04-01,118
+Sydney,Private room,2014-05-01,98
+Sydney,Private room,2014-06-01,78
+Sydney,Private room,2014-07-01,91
+Sydney,Private room,2014-08-01,108
+Sydney,Private room,2014-09-01,130
+Sydney,Private room,2014-10-01,210
+Sydney,Private room,2014-11-01,285
+Sydney,Private room,2014-12-01,259
+Sydney,Private room,2015-01-01,376
+Sydney,Private room,2015-02-01,354
+Sydney,Private room,2015-03-01,464
+Sydney,Private room,2015-04-01,283
+Sydney,Private room,2015-05-01,291
+Sydney,Private room,2015-06-01,299
+Sydney,Private room,2015-07-01,371
+Sydney,Private room,2015-08-01,477
+Sydney,Private room,2015-09-01,468
+Sydney,Private room,2015-10-01,702
+Sydney,Private room,2015-11-01,781
+Sydney,Private room,2015-12-01,723
+Sydney,Private room,2016-01-01,916
+Sydney,Private room,2016-02-01,973
+Sydney,Private room,2016-03-01,965
+Sydney,Private room,2016-04-01,770
+Sydney,Private room,2016-05-01,702
+Sydney,Private room,2016-06-01,598
+Sydney,Private room,2016-07-01,843
+Sydney,Private room,2016-08-01,927
+Sydney,Private room,2016-09-01,1160
+Sydney,Private room,2016-10-01,1443
+Sydney,Private room,2016-11-01,1665
+Sydney,Private room,2016-12-01,1484
+Sydney,Private room,2017-01-01,1545
+Sydney,Private room,2017-02-01,1753
+Sydney,Private room,2017-03-01,1926
+Sydney,Private room,2017-04-01,1511
+Sydney,Private room,2017-05-01,1274
+Sydney,Private room,2017-06-01,1222
+Sydney,Private room,2017-07-01,1506
+Sydney,Private room,2017-08-01,1470
+Sydney,Private room,2017-09-01,1587
+Sydney,Private room,2017-10-01,1954
+Sydney,Private room,2017-11-01,2425
+Sydney,Private room,2017-12-01,2022
+Sydney,Private room,2018-01-01,2340
+Sydney,Private room,2018-02-01,2621
+Sydney,Private room,2018-03-01,2809
+Sydney,Private room,2018-04-01,1993
+Sydney,Private room,2018-05-01,1740
+Sydney,Private room,2018-06-01,1710
+Sydney,Private room,2018-07-01,1923
+Sydney,Private room,2018-08-01,1867
+Sydney,Private room,2018-09-01,2123
+Sydney,Private room,2018-10-01,2569
+Sydney,Private room,2018-11-01,3185
+Sydney,Private room,2018-12-01,2588
+Sydney,Private room,2019-01-01,2804
+Sydney,Private room,2019-02-01,3425
+Sydney,Private room,2019-03-01,3465
+Sydney,Private room,2019-04-01,2590
+Sydney,Private room,2019-05-01,2374
+Sydney,Private room,2019-06-01,2109
+Sydney,Private room,2019-07-01,2276
+Sydney,Private room,2019-08-01,2455
+Sydney,Private room,2019-09-01,2726
+Sydney,Private room,2019-10-01,3469
+Sydney,Private room,2019-11-01,3874
+Sydney,Private room,2019-12-01,3182
+Sydney,Private room,2020-01-01,3584
+Sydney,Private room,2020-02-01,3559
+Sydney,Private room,2020-03-01,2268
+Sydney,Private room,2020-04-01,276
+Sydney,Private room,2020-05-01,286
+Sydney,Private room,2020-06-01,610
+Sydney,Private room,2020-07-01,816
+Sydney,Private room,2020-08-01,480
+Sydney,Private room,2020-09-01,515
+Sydney,Private room,2020-10-01,805
+Sydney,Private room,2020-11-01,950
+Sydney,Private room,2020-12-01,1122
+Sydney,Private room,2021-01-01,687
+Sydney,Private room,2021-02-01,152
+Sydney,Shared room,2011-07-01,1
+Sydney,Shared room,2011-08-01,2
+Sydney,Shared room,2011-11-01,2
+Sydney,Shared room,2011-12-01,2
+Sydney,Shared room,2012-01-01,2
+Sydney,Shared room,2012-02-01,1
+Sydney,Shared room,2012-06-01,1
+Sydney,Shared room,2012-08-01,1
+Sydney,Shared room,2012-12-01,1
+Sydney,Shared room,2013-03-01,1
+Sydney,Shared room,2013-04-01,1
+Sydney,Shared room,2013-08-01,1
+Sydney,Shared room,2013-11-01,1
+Sydney,Shared room,2013-12-01,1
+Sydney,Shared room,2014-03-01,1
+Sydney,Shared room,2014-04-01,1
+Sydney,Shared room,2014-06-01,1
+Sydney,Shared room,2014-10-01,4
+Sydney,Shared room,2014-11-01,2
+Sydney,Shared room,2014-12-01,3
+Sydney,Shared room,2015-02-01,2
+Sydney,Shared room,2015-03-01,9
+Sydney,Shared room,2015-04-01,1
+Sydney,Shared room,2015-05-01,1
+Sydney,Shared room,2015-06-01,2
+Sydney,Shared room,2015-07-01,1
+Sydney,Shared room,2015-08-01,6
+Sydney,Shared room,2015-09-01,9
+Sydney,Shared room,2015-10-01,5
+Sydney,Shared room,2015-11-01,12
+Sydney,Shared room,2015-12-01,12
+Sydney,Shared room,2016-01-01,14
+Sydney,Shared room,2016-02-01,14
+Sydney,Shared room,2016-03-01,13
+Sydney,Shared room,2016-04-01,4
+Sydney,Shared room,2016-05-01,9
+Sydney,Shared room,2016-06-01,8
+Sydney,Shared room,2016-07-01,10
+Sydney,Shared room,2016-08-01,7
+Sydney,Shared room,2016-09-01,10
+Sydney,Shared room,2016-10-01,14
+Sydney,Shared room,2016-11-01,9
+Sydney,Shared room,2016-12-01,17
+Sydney,Shared room,2017-01-01,16
+Sydney,Shared room,2017-02-01,15
+Sydney,Shared room,2017-03-01,12
+Sydney,Shared room,2017-04-01,8
+Sydney,Shared room,2017-05-01,12
+Sydney,Shared room,2017-06-01,9
+Sydney,Shared room,2017-07-01,9
+Sydney,Shared room,2017-08-01,17
+Sydney,Shared room,2017-09-01,9
+Sydney,Shared room,2017-10-01,8
+Sydney,Shared room,2017-11-01,12
+Sydney,Shared room,2017-12-01,33
+Sydney,Shared room,2018-01-01,31
+Sydney,Shared room,2018-02-01,31
+Sydney,Shared room,2018-03-01,20
+Sydney,Shared room,2018-04-01,14
+Sydney,Shared room,2018-05-01,17
+Sydney,Shared room,2018-06-01,20
+Sydney,Shared room,2018-07-01,19
+Sydney,Shared room,2018-08-01,26
+Sydney,Shared room,2018-09-01,28
+Sydney,Shared room,2018-10-01,34
+Sydney,Shared room,2018-11-01,40
+Sydney,Shared room,2018-12-01,27
+Sydney,Shared room,2019-01-01,32
+Sydney,Shared room,2019-02-01,44
+Sydney,Shared room,2019-03-01,42
+Sydney,Shared room,2019-04-01,33
+Sydney,Shared room,2019-05-01,9
+Sydney,Shared room,2019-06-01,24
+Sydney,Shared room,2019-07-01,40
+Sydney,Shared room,2019-08-01,48
+Sydney,Shared room,2019-09-01,80
+Sydney,Shared room,2019-10-01,78
+Sydney,Shared room,2019-11-01,77
+Sydney,Shared room,2019-12-01,72
+Sydney,Shared room,2020-01-01,56
+Sydney,Shared room,2020-02-01,66
+Sydney,Shared room,2020-03-01,41
+Sydney,Shared room,2020-04-01,4
+Sydney,Shared room,2020-05-01,3
+Sydney,Shared room,2020-06-01,9
+Sydney,Shared room,2020-07-01,9
+Sydney,Shared room,2020-08-01,5
+Sydney,Shared room,2020-09-01,3
+Sydney,Shared room,2020-10-01,13
+Sydney,Shared room,2020-11-01,11
+Sydney,Shared room,2020-12-01,16
+Sydney,Shared room,2021-01-01,9
+Sydney,Shared room,2021-02-01,3
